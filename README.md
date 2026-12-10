@@ -1,5 +1,7 @@
 # Job Tracker
 
+[Open the live tracker](https://shoaibshk.com/job-tracker/)
+
 A personal application workspace by [Shoaib Shaikh](https://shoaibshk.com/). I designed it around my job search: shortlist an opening, pair its résumé, track the submission, then check what to do next.
 
 ## What it does
