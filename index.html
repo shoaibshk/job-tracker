@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A personal job-search dashboard for organizing opportunities, applications and role-specific résumés.">
+<meta name="theme-color" content="#f4f5fb"><title>Job Tracker | Application Workspace</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script src="model.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to tracker</a>
+<header class="mast"><div class="frame mast-inner">
+  <a class="brand" href="#top"><img src="mark.svg" alt="" width="38" height="38"><span>Job Tracker<small>APPLICATION WORKSPACE</small></span></a>
+  <div class="mast-right"><span class="private"><i></i> Local workspace</span><a class="quiet-link" href="#about">About this project <span aria-hidden="true">↗</span></a></div>
+</div></header>
+<main id="top" class="frame">
+<section class="hero" aria-labelledby="welcome">
+  <div class="hero-copy">
+    <div class="kicker"><span></span> PERSONAL JOB SEARCH TOOL</div>
+    <h1 id="welcome">Welcome to<br>the <em>tracker.</em></h1>
+    <p>See what’s ready to apply for, what you’ve submitted, and which résumé goes with each role.</p>
+    <div class="hero-actions"><a class="btn primary" href="#workspace">Explore the tracker <span aria-hidden="true">↓</span></a><button type="button" class="btn soft" data-add>Add a job <span aria-hidden="true">+</span></button></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 540 390" fill="none">
+    <defs><pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.25" fill="#c1b9ef"/></pattern><linearGradient id="art-bg" x2="1" y2="1"><stop stop-color="#f3efff"/><stop offset="1" stop-color="#dcd7ff"/></linearGradient><linearGradient id="plate" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#f4f1ff"/></linearGradient><filter id="shadow" x="-.5" y="-.5" width="2" height="2"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3f2a9d" flood-opacity=".14"/></filter></defs>
+    <rect x="10" y="18" width="520" height="345" rx="31" fill="url(#art-bg)" stroke="#d8d0f9"/>
+    <rect x="22" y="30" width="496" height="321" rx="24" fill="url(#dot-grid)" opacity=".75"/>
+    <circle cx="274" cy="189" r="132" stroke="#c9bcf6"/><circle cx="274" cy="189" r="159" stroke="#c9bcf6" stroke-dasharray="4 7"/>
+    <path d="M71 263C146 268 169 229 215 252s61 22 103-15 79-56 141-40" stroke="#9382e5" stroke-width="2" stroke-dasharray="5 7"/>
+    <circle cx="72" cy="263" r="6" fill="#7654de"/><circle cx="459" cy="197" r="6" fill="#7654de"/>
+    <g transform="translate(107 94) rotate(-10 122 85)" filter="url(#shadow)"><rect width="242" height="164" rx="22" fill="url(#plate)" stroke="#c5b9f8"/><rect x="22" y="22" width="34" height="34" rx="10" fill="#e8e1ff"/><path d="M32 45V33h13m-13 5h8m-8 5h5" stroke="#7552de" stroke-width="2" stroke-linecap="round"/><path d="M70 31h78M70 43h47" stroke="#b9aadf" stroke-width="5" stroke-linecap="round"/><path d="M25 126h188M25 105h188M25 84h188" stroke="#e9e4f7"/><path d="M29 129l43-25 32 10 45-39 27 10 35-18" stroke="#7958e4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="211" cy="67" r="6" fill="#7958e4" stroke="white" stroke-width="2"/></g>
+    <g transform="translate(293 149) rotate(11 69 76)" filter="url(#shadow)"><rect width="154" height="160" rx="20" fill="white" stroke="#c5b9f8"/><rect x="20" y="20" width="42" height="45" rx="10" fill="#e9e2ff"/><path d="M32 31h13l7 7v15H32zM44 31v8h8M37 45h10" stroke="#7654de" stroke-width="2" stroke-linejoin="round"/><path d="M21 86h108M21 100h81M21 114h94" stroke="#dcd3f2" stroke-width="5" stroke-linecap="round"/><rect x="20" y="130" width="75" height="12" rx="6" fill="#e4f6ef"/><path d="M28 136l3 3 5-6" stroke="#197d66" stroke-width="1.6" stroke-linecap="round"/><path d="M41 136h43" stroke="#76bca9" stroke-width="2" stroke-linecap="round"/></g>
+    <g transform="translate(392 65)"><rect width="72" height="44" rx="13" fill="#29204a"/><path d="M20 28v-9m11 9V14m11 14v-5m11 5V11" stroke="#c5b6ff" stroke-width="4" stroke-linecap="round"/></g>
+    <path d="M88 83v26m-13-13h26M480 280v24m-12-12h24" stroke="#8863e4" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+<section id="workspace" class="workspace" aria-labelledby="workspace-title">
+ <div class="section-caption"><div><div class="eyebrow">THE WORKSPACE</div><h2 id="workspace-title">Your applications</h2></div><span class="badge" id="sync-badge"><span>●</span> Loading listings…</span></div>
+ <nav class="tabbar" aria-label="Workspace views"><div role="tablist" aria-label="Application tracker">
+  <button id="overview-tab" type="button" role="tab" aria-controls="overview-panel" aria-selected="true"><span aria-hidden="true">◉</span> Overview</button>
+  <button id="jobs-tab" type="button" role="tab" aria-controls="jobs-panel" aria-selected="false" tabindex="-1"><span aria-hidden="true">▤</span> Jobs <span class="tab-count" id="tab-count">0</span></button>
+ </div><button type="button" class="btn small primary" data-add><span aria-hidden="true">+</span> Add job</button></nav>
+ <section role="tabpanel" id="overview-panel" aria-labelledby="overview-tab" tabindex="0">
+  <div class="metric-grid" id="metric-grid"></div>
+  <div class="overview-grid">
+   <article class="surface panel"><div class="panel-head"><div><div class="eyebrow">STATUS BREAKDOWN</div><h3>Application pipeline</h3></div><span class="badge">All tracked roles</span></div><div class="chart-content"><div id="donut" class="donut" role="img" aria-label="Application status chart"><div class="donut-hole"><strong id="donut-total">0</strong><span>tracked jobs</span></div></div><div class="legend" id="legend"></div></div><p class="panel-foot">Applied includes interviews, offers and rejections if you’ve recorded a submission. Closed or skipped roles aren’t in the active queue.</p></article>
+   <article class="surface panel next-panel"><div class="eyebrow">NEXT ACTION</div><h3>Ready to apply</h3><p>Pending roles with a résumé attached or linked in this browser.</p><div id="ready-list"></div><button class="btn soft" type="button" id="view-queue">Open application queue <span aria-hidden="true">→</span></button></article>
+  </div>
+ </section>
+ <section role="tabpanel" id="jobs-panel" aria-labelledby="jobs-tab" tabindex="0" hidden>
+  <article class="surface jobs">
+   <div class="panel-head"><div><div class="eyebrow">OPPORTUNITY LIST</div><h3>Jobs</h3></div><div class="tools"><button class="btn soft small" id="import" type="button">Import JSON</button><button class="btn soft small" id="export" type="button">Export JSON</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></div>
+   <div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search companies or roles" aria-label="Search companies or roles"></label><label><span class="sr-only">Filter by status</span><select id="status-filter"><option value="">All statuses</option><option value="remaining">Remaining queue</option></select></label><label><span class="sr-only">Filter by track</span><select id="track-filter"><option value="">All tracks</option></select></label></div>
+   <div class="table-wrap"><table><thead><tr><th>Company</th><th>Job link</th><th>Résumé</th><th>Hiring contact</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+   <div class="table-foot"><span id="results-count"></span><span>Locally attached PDFs stay on this device.</span></div>
+  </article>
+ </section>
+</section>
+<section id="about" class="about surface defer-render" aria-labelledby="about-title"><div><div class="eyebrow">PORTFOLIO PROJECT</div><h2 id="about-title">A tool built around a real workflow.</h2><p>An AI-assisted build to organize jobs from shortlist to application. The tracker itself runs entirely in the browser; it doesn’t scrape job boards, send emails, or submit applications.</p></div><div class="about-spec"><strong>Built by <a href="https://shoaibshk.com/">Shoaib Shaikh</a></strong><span>HTML · CSS · JavaScript</span><strong>Data controls</strong><span>Local saving · JSON backup · Local PDFs</span></div></section>
+</main>
+<footer class="frame footer"><span>Job Tracker · Personal application workspace</span><button class="link-btn" type="button" id="reset">Clear local changes</button></footer>
+<dialog id="job-dialog" aria-labelledby="dialog-title">
+<form id="job-form">
+ <div class="dialog-head"><div><div class="eyebrow">APPLICATION RECORD</div><h2 id="dialog-title">Add a job</h2></div><button type="button" class="icon-btn" data-close aria-label="Close dialog">×</button></div>
+ <div class="fields">
+ <label>Company <input name="company" required maxlength="100"></label><label>Role title <input name="role" required maxlength="150"></label>
+ <label class="wide">Public job link <input name="url" type="url" placeholder="https://…" maxlength="800"></label>
+ <label>Track <select name="track" required></select></label><label>Status <select name="status" required></select></label>
+ <label>Hiring contact (optional) <input name="contact" maxlength="100"></label><label>Public hiring email (optional) <input name="email" type="email" maxlength="160"></label>
+ <label class="wide">Résumé link (optional) <input name="resumeUrl" type="text" placeholder="https://…" maxlength="800"></label>
+ <label class="wide">Or attach a PDF on this device <input name="resumeFile" type="file" accept=".pdf,application/pdf"><small id="file-hint">PDF up to 10 MB. Files are never uploaded.</small></label>
+ <label id="clear-file-wrap" class="wide check" hidden><input type="checkbox" name="clearFile"> Remove current local PDF</label>
+ </div>
+ <p id="form-error" role="alert"></p>
+ <div class="dialog-actions"><button type="button" class="btn danger" id="delete-job" hidden>Remove job</button><button type="button" class="btn soft" data-close>Cancel</button><button type="submit" class="btn primary">Save job</button></div>
+</form>
+</dialog>
+<div role="status" id="toast" class="toast"></div>
+<noscript><p class="frame">Enable JavaScript to use the tracker.</p></noscript>
+</body></html>

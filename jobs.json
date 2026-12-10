@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09",
+  "jobs": [
+    {
+      "company": "EliseAI",
+      "role": "Implementation Specialist, Housing",
+      "url": "https://jobs.ashbyhq.com/eliseai/1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
+      "track": "AI adoption",
+      "status": "ready",
+      "id": "ashby-1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
+      "resumeUrl": "resumes/eliseai-implementation.pdf"
+    },
+    {
+      "company": "Paymentus",
+      "role": "Client Implementation Specialist",
+      "url": "https://ca.linkedin.com/jobs/view/client-implementation-specialist-at-paymentus-4492211038",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "linkedin-4492211038",
+      "resumeUrl": "resumes/paymentus-implementation.pdf"
+    },
+    {
+      "company": "PCL Graphics",
+      "role": "Production Project Manager",
+      "url": "https://pclgraphics.applytojob.com/apply/ez2U27CIyu/Production-Project-Manager",
+      "track": "Print & production",
+      "status": "ready",
+      "id": "jazzhr-ez2U27CIyu",
+      "resumeUrl": "resumes/pcl-graphics-production.pdf"
+    },
+    {
+      "company": "CIBC",
+      "role": "Senior Project Coordinator, deployment (2624792)",
+      "url": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Senior-Project-Coordinator_2624792",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "role-cibc-Senior-Project-Coordinator_2624792",
+      "resumeUrl": "resumes/role-cibc-Senior-Project-Coordinator_2624792.pdf"
+    },
+    {
+      "company": "Scarborough Health Network",
+      "role": "Business Analyst, IT PMO (JR106229)",
+      "url": "https://shn.wd10.myworkdayjobs.com/en-US/SHN_External_Career_Site/job/Centenary-Hospital/Business-Analyst--IT-PMO_JR106229-1",
+      "track": "Tech delivery / PMO",
+      "status": "skipped",
+      "id": "role-scarborough-health-network-Business-Analyst--IT-PMO_JR106229-1"
+    },
+    {
+      "company": "CIBC",
+      "role": "Senior Project Coordinator, IT",
+      "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Sr-Project-Coordinator--IT_2624979",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "cibc-2624979",
+      "resumeUrl": "resumes/cibc-it-coordination.pdf"
+    },
+    {
+      "company": "Perri’s Corporation",
+      "role": "Creative Project Coordinator",
+      "url": "https://ca.indeed.com/viewjob?jk=b7a6ecb8db351f86",
+      "track": "Print & production",
+      "status": "ready",
+      "id": "role-perri-s-corporation-b7a6ecb8db351f86",
+      "resumeUrl": "resumes/role-perri-s-corporation-b7a6ecb8db351f86.pdf"
+    },
+    {
+      "company": "Guidewire",
+      "role": "Technology Value & Adoption Specialist",
+      "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/AI-Enablement-Specialist-Senior_JR_15335",
+      "track": "AI adoption",
+      "status": "ready",
+      "id": "guidewire-JR_15335",
+      "resumeUrl": "resumes/guidewire-ai-adoption.pdf"
+    },
+    {
+      "company": "Upshop",
+      "role": "Implementation Consultant",
+      "url": "https://job-boards.greenhouse.io/upshop/jobs/5223884007",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "role-upshop-5223884007",
+      "resumeUrl": "resumes/role-upshop-5223884007.pdf"
+    },
+    {
+      "company": "Greenfield Global",
+      "role": "ERP Program Coordinator",
+      "url": "https://ca.indeed.com/m/viewjob?jk=9f0060e9238aa696",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "indeed-9f0060e9238aa696",
+      "resumeUrl": "resumes/indeed-9f0060e9238aa696.pdf"
+    },
+    {
+      "company": "Foodtastic",
+      "role": "Analyst, Restaurant & Digital Technology Operations",
+      "url": "https://ca.indeed.com/viewjob?jk=e403efc665f24558",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "indeed-e403efc665f24558",
+      "resumeUrl": "resumes/foodtastic-digital-operations.pdf"
+    },
+    {
+      "company": "Loblaw",
+      "role": "Specialist, Agency Operations",
+      "url": "https://careers.loblaw.ca/specialist-agency-operations/job/R2000739091",
+      "track": "Print & production",
+      "status": "ready",
+      "id": "loblaw-R2000739091",
+      "resumeUrl": "resumes/loblaw-R2000739091.pdf"
+    },
+    {
+      "company": "Scotiabank",
+      "role": "Project Control Officer",
+      "url": "https://jobs.scotiabank.com/job/Toronto-Project-Control-Officer-ON-M5H-1H1/608510417/",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "role-scotiabank-608510417",
+      "resumeUrl": "resumes/role-scotiabank-608510417.pdf"
+    },
+    {
+      "company": "Spin Master",
+      "role": "Continuous Improvement Project Coordinator",
+      "url": "https://spinmaster.wd3.myworkdayjobs.com/en-US/SpinMaster_Careers/job/Continuous-Improvement-Project-Coordinator_R5136",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "role-spin-master-tinuous-Improvement-Project-Coordinator_R5136",
+      "resumeUrl": "resumes/role-spin-master-tinuous-Improvement-Project-Coordinator_R5136.pdf"
+    },
+    {
+      "company": "First National",
+      "role": "Application Business Analyst",
+      "url": "https://jobs.dayforcehcm.com/en-US/firstnational/CANDIDATEPORTAL/jobs/27074",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "id": "role-first-national-application-business-analyst"
+    },
+    {
+      "company": "Impact Coaches",
+      "role": "Project Manager, Client Programs & Delivery",
+      "url": "https://ca.linkedin.com/jobs/view/project-manager-at-impact-coaches-inc-4496645950",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "id": "role-impact-coaches-ject-manager-at-impact-coaches-inc-4496645950"
+    },
+    {
+      "company": "Agilus",
+      "role": "Print Production Project Manager",
+      "url": "https://en.agilus.ca/jobs/aurora-on-print-production-project-manager/158715",
+      "track": "Print & production",
+      "status": "ready",
+      "id": "role-agilus-158715",
+      "resumeUrl": "resumes/role-agilus-158715.pdf"
+    },
+    {
+      "company": "BDPrint",
+      "role": "Production Supervisor, Afternoon Shift",
+      "url": "https://ca.indeed.com/viewjob?jk=fb7d9826f445af56",
+      "track": "Print & production",
+      "status": "ready",
+      "id": "role-bdprint-fb7d9826f445af56",
+      "resumeUrl": "resumes/role-bdprint-fb7d9826f445af56.pdf"
+    },
+    {
+      "company": "Simon-Kucher",
+      "role": "AI Enablement Specialist",
+      "url": "https://ca.linkedin.com/jobs/view/ai-enablement-specialist-at-simon-kucher-4433982673",
+      "track": "AI adoption",
+      "status": "ready",
+      "id": "role-simon-kucher-blement-specialist-at-simon-kucher-4433982673",
+      "resumeUrl": "resumes/role-simon-kucher-blement-specialist-at-simon-kucher-4433982673.pdf"
+    },
+    {
+      "company": "Adyen",
+      "role": "Project Operations Specialist",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8383647",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "role-adyen-8383647",
+      "resumeUrl": "resumes/role-adyen-8383647.pdf"
+    },
+    {
+      "company": "Global Payments",
+      "role": "Project Coordinator Assistant",
+      "url": "https://jobs.globalpayments.com/jobs/R0078497-0",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "role-global-payments-R0078497-0",
+      "resumeUrl": "resumes/role-global-payments-R0078497-0.pdf"
+    },
+    {
+      "company": "CMiC",
+      "role": "DBA Project Coordinator",
+      "url": "https://ca.indeed.com/viewjob?jk=c65e5f8e0e04ccbe",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "id": "role-cmic-c65e5f8e0e04ccbe",
+      "resumeUrl": "resumes/role-cmic-c65e5f8e0e04ccbe.pdf"
+    },
+    {
+      "company": "Harding Display",
+      "role": "Production Coordinator",
+      "url": "https://jobs.dayforcehcm.com/hardingdis/CANDIDATEPORTAL/jobs/620",
+      "track": "Print & production",
+      "status": "skipped",
+      "id": "role-harding-display-production-coordinator"
+    },
+    {
+      "company": "Cella / Randstad",
+      "role": "Production Coordinator",
+      "url": "https://www.randstad.ca/jobs/production-coordinator_toronto_47863973/",
+      "track": "Print & production",
+      "status": "ready",
+      "id": "role-cella-randstad-production-coordinator_toronto_47863973",
+      "resumeUrl": "resumes/role-cella-randstad-production-coordinator_toronto_47863973.pdf"
+    },
+    {
+      "company": "Reliance Home Comfort",
+      "role": "AI Enablement Specialist",
+      "url": "https://www.jobillico.com/en/job-offer/reliance-comfort-limited-partnership-o-acTphSk/ai-enablement-specialist/17727567",
+      "track": "AI adoption",
+      "status": "ready",
+      "id": "role-reliance-home-comfort-17727567",
+      "resumeUrl": "resumes/role-reliance-home-comfort-17727567.pdf"
+    },
+    {
+      "company": "Konrad",
+      "role": "Project Coordinator",
+      "url": "https://ca.indeed.com/viewjob?jk=8efbf6df17c5405c",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "id": "role-konrad-8efbf6df17c5405c"
+    },
+    {
+      "company": "Incepta Solutions",
+      "role": "Project Control Specialist",
+      "url": "https://ca.indeed.com/viewjob?jk=51a2ddfc3dc6aedf",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "id": "role-incepta-solutions-51a2ddfc3dc6aedf"
+    },
+    {
+      "company": "Hitachi Rail",
+      "role": "Services Associate Project Manager",
+      "url": "https://ca.indeed.com/viewjob?jk=56e5913b7f9de94a",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "id": "role-hitachi-rail-56e5913b7f9de94a"
+    },
+    {
+      "company": "CorGTA",
+      "role": "Project Coordinator, Banking",
+      "url": "https://ca.indeed.com/viewjob?jk=882ee7ac7fb4acf6",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "id": "role-corgta-882ee7ac7fb4acf6"
+    },
+    {
+      "company": "SimCorp",
+      "role": "PMO Analyst",
+      "url": "https://ca.indeed.com/viewjob?jk=b4c9cb5a2fcda573",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "id": "role-simcorp-b4c9cb5a2fcda573"
+    },
+    {
+      "company": "Kyndryl",
+      "role": "Junior Project Control Officer",
+      "url": "https://ca.indeed.com/viewjob?jk=cf6643d37e263689",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "id": "role-kyndryl-cf6643d37e263689"
+    },
+    {
+      "company": "Canadian Tire",
+      "role": "Business Project Analyst",
+      "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/enterprise_external_careers_site/job/Toronto-ON/Business-Project-Analyst_JR162836",
+      "track": "Tech delivery / PMO",
+      "status": "closed",
+      "id": "canadiantire-JR162836"
+    },
+    {
+      "company": "SinaLite",
+      "role": "Account Manager",
+      "url": "https://ca.indeed.com/viewjob?jk=d8e925f72f88ecc7",
+      "track": "Print & production",
+      "status": "queued",
+      "id": "role-sinalite-d8e925f72f88ecc7"
+    },
+    {
+      "company": "Macrodyne",
+      "role": "Project Coordinator, Internal Team",
+      "url": "https://ca.indeed.com/viewjob?jk=69f114a56e4d0cd3",
+      "track": "Print & production",
+      "status": "queued",
+      "id": "role-macrodyne-69f114a56e4d0cd3"
+    },
+    {
+      "company": "BGIS",
+      "role": "Project Coordinator",
+      "url": "https://ca.indeed.com/viewjob?jk=b5319c1c2aa90738",
+      "track": "Print & production",
+      "status": "queued",
+      "id": "role-bgis-b5319c1c2aa90738"
+    },
+    {
+      "id": "indeed-71eac30ee7a9a250",
+      "company": "WeVend",
+      "role": "Junior Product Manager",
+      "track": "Tech delivery / PMO",
+      "status": "applied",
+      "submitted": true,
+      "url": "https://emplois.ca.indeed.com/viewjob?jk=71eac30ee7a9a250"
+    },
+    {
+      "id": "cube-sample-inventory-specialist-dec01",
+      "company": "CuBE Packaging Solutions",
+      "role": "Sample & Inventory Specialist",
+      "track": "Print & production",
+      "status": "applied",
+      "submitted": true,
+      "url": ""
+    }
+  ]
+}
