@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-09T21:00:00-05:00",
   "jobs": [
+    {
+      "id": "clio-REQ-5701",
+      "company": "Clio",
+      "role": "Intermediate Customer Onboarding Specialist",
+      "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Toronto/Intermediate-Customer-Onboarding-Specialist_REQ-5701",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/clio-req-5701.pdf",
+      "location": "Toronto, ON",
+      "workArrangement": "Hybrid, at least 2 days in office",
+      "pay": "CAD $70,200–$95,000",
+      "deadline": "2026-12-15",
+      "fit": 86
+    },
+    {
+      "id": "zynga-6215874004",
+      "company": "Zynga",
+      "role": "Associate Manager, Business Operations",
+      "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6215874004",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/zynga-6215874004.pdf",
+      "location": "Toronto, ON",
+      "pay": "CAD $71,400–$105,660",
+      "fit": 81
+    },
     {
       "company": "EliseAI",
       "role": "Implementation Specialist, Housing",
