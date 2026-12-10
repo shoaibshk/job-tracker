@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T21:00:00-05:00",
+  "updatedAt": "2026-12-10T09:00:00-05:00",
   "jobs": [
+    {
+      "id": "cgi-linkedin-4494672153",
+      "company": "CGI",
+      "role": "Intermediate Project Control Coordinator (PCO)",
+      "url": "https://ca.linkedin.com/jobs/view/intermediate-project-control-coordinator-pco-at-cgi-4494672153",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/cgi-project-control-4494672153.pdf",
+      "location": "Toronto, ON",
+      "workArrangement": "Hybrid, at least 2 office days per week",
+      "pay": "CAD $50,000–$95,000 (confirm $55,000+ base)",
+      "fit": 88
+    },
+    {
+      "id": "edelman-JR103799",
+      "company": "Edelman",
+      "role": "Junior Project Manager",
+      "url": "https://djeholdings.wd5.myworkdayjobs.com/en-US/edelman-careers-e200/job/Toronto-Ontario-Canada/Junior-Project-Manager_JR103799",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/edelman-jr103799.pdf",
+      "location": "Toronto, ON",
+      "workArrangement": "Hybrid",
+      "pay": "CAD $50,000–$65,000 (confirm $55,000+ base)",
+      "fit": 84
+    },
     {
       "id": "clio-REQ-5701",
       "company": "Clio",
@@ -60,7 +86,7 @@
       "role": "Senior Project Coordinator, deployment (2624792)",
       "url": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Senior-Project-Coordinator_2624792",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "closed",
       "id": "role-cibc-Senior-Project-Coordinator_2624792",
       "resumeUrl": "resumes/role-cibc-Senior-Project-Coordinator_2624792.pdf"
     },
