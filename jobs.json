@@ -1,7 +1,46 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T09:00:00-05:00",
+  "updatedAt": "2026-12-10T17:00:00-05:00",
   "jobs": [
+    {
+      "id": "onxpress-607866817",
+      "company": "ONxpress",
+      "role": "Project Coordinator, Major Civils",
+      "url": "https://jobs.aecon.com/ONxpress/job/Toronto-Project-Coordinator-ON/607866817/",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/onxpress-607866817.pdf",
+      "location": "Toronto, ON",
+      "pay": "CAD $70,000–$85,000",
+      "fit": 84
+    },
+    {
+      "id": "opendoor-ec246d08",
+      "company": "Opendoor",
+      "role": "Operations Specialist",
+      "url": "https://www.opendoor.com/careers/open-positions/jobs/operations-specialist-ec246d08-fb91-4965-a5f1-2b59c523753b",
+      "track": "AI adoption",
+      "status": "ready",
+      "resumeUrl": "resumes/opendoor-ec246d08.pdf",
+      "location": "Toronto, ON",
+      "pay": "CAD $62,400–$78,000/yr posted; hourly part-time, confirm actual annual pay and hours",
+      "workArrangement": "In office Monday, Tuesday, Thursday and Friday",
+      "fit": 90
+    },
+    {
+      "id": "prhc-744000166291329",
+      "company": "Penguin Random House Canada",
+      "role": "Publishing Operations Coordinator",
+      "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166291329-publishing-operations-coordinator",
+      "track": "Print & production",
+      "status": "ready",
+      "resumeUrl": "resumes/penguin-random-house-744000166291329.pdf",
+      "location": "Toronto, ON",
+      "pay": "Starts at CAD $51,425; upper range not stated, confirm $55,000+",
+      "workArrangement": "Hybrid, at least 3 days in office",
+      "deadline": "2026-12-23",
+      "fit": 87
+    },
     {
       "id": "cgi-linkedin-4494672153",
       "company": "CGI",
