@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:00:00-05:00",
+  "updatedAt": "2026-12-10T21:00:00-05:00",
   "jobs": [
+    {
+      "id": "tc-4446874876",
+      "company": "TC Transcontinental",
+      "role": "Print Project Manager",
+      "url": "https://ca.linkedin.com/jobs/view/print-project-manager-at-tc-transcontinental-4446874876",
+      "track": "Print & production",
+      "status": "ready",
+      "resumeUrl": "resumes/tc-transcontinental-4446874876.pdf",
+      "location": "Aurora, ON",
+      "pay": "CAD $60,000–$63,000",
+      "fit": 91
+    },
     {
       "id": "onxpress-607866817",
       "company": "ONxpress",
@@ -239,7 +251,7 @@
       "role": "Print Production Project Manager",
       "url": "https://en.agilus.ca/jobs/aurora-on-print-production-project-manager/158715",
       "track": "Print & production",
-      "status": "ready",
+      "status": "closed",
       "id": "role-agilus-158715",
       "resumeUrl": "resumes/role-agilus-158715.pdf"
     },
