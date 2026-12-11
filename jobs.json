@@ -1,7 +1,59 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T09:00:00-05:00",
+  "updatedAt": "2026-12-11T22:01:17.153Z",
   "jobs": [
+    {
+      "id": "symcor-req-1946",
+      "company": "Symcor",
+      "role": "EPO - PPS Project Control Officer",
+      "url": "https://jobs.dayforcehcm.com/en-US/symcor/CANDIDATEPORTAL/jobs/5574",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/symcor-req-1946.pdf",
+      "location": "Mississauga, ON",
+      "workArrangement": "Hybrid; ~10 office days/month for first 3 months, then ~6",
+      "pay": "Base not posted; confirm CAD $55,000+",
+      "deadline": "2026-12-17",
+      "fit": 91
+    },
+    {
+      "id": "bgbx-8468681",
+      "company": "BGBx",
+      "role": "Project Manager",
+      "url": "https://job-boards.greenhouse.io/bgbx/jobs/8468681?gh_src=agencyroles",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/bgbx-8468681.pdf",
+      "location": "GTA, ON",
+      "pay": "CAD $70,000–$100,000",
+      "fit": 81
+    },
+    {
+      "id": "bell-433629",
+      "company": "Bell",
+      "role": "Operations Support, BCI",
+      "url": "https://jobs.bce.ca/bell/job/Mississauga-Operations-Support,-BCI-ON/1457543000/",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/bell-433629.pdf",
+      "location": "Toronto or Mississauga, ON",
+      "workArrangement": "Remote (per employer)",
+      "pay": "CAD $55,000–$75,000 total including target incentive; confirm CAD $55,000+ base",
+      "deadline": "2026-12-17",
+      "fit": 90
+    },
+    {
+      "id": "boma-canada-4499384747",
+      "company": "BOMA Canada",
+      "role": "BOMA BEST Program Coordinator",
+      "url": "https://ca.linkedin.com/jobs/view/boma-best-program-coordinator-at-boma-canada-4499384747",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/boma-canada-4499384747.pdf",
+      "location": "Toronto, ON",
+      "pay": "Base not posted; confirm CAD $55,000+",
+      "fit": 80
+    },
     {
       "id": "cgi-linkedin-4493973842",
       "company": "CGI",
