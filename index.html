@@ -46,7 +46,7 @@
   <div class="metric-grid" id="metric-grid"></div>
   <div class="overview-grid">
    <article class="surface panel"><div class="panel-head"><div><div class="eyebrow">STATUS BREAKDOWN</div><h3>Application pipeline</h3></div><span class="badge">All tracked roles</span></div><div class="chart-content"><div id="donut" class="donut" role="img" aria-label="Application status chart"><div class="donut-hole"><strong id="donut-total">0</strong><span>tracked jobs</span></div></div><div class="legend" id="legend"></div></div><p class="panel-foot">Applied includes interviews, offers and rejections if you’ve recorded a submission. Closed or skipped roles aren’t in the active queue.</p></article>
-   <article class="surface panel next-panel"><div class="eyebrow">NEXT ACTION</div><h3>Ready to apply</h3><p>Pending roles with a résumé attached or linked in this browser.</p><div id="ready-list"></div><button class="btn soft" type="button" id="view-queue">Open application queue <span aria-hidden="true">→</span></button></article>
+   <article class="surface panel next-panel"><div class="eyebrow">NEXT ACTION</div><h3>Ready to apply</h3><p>Latest available roles with a résumé ready to open.</p><div id="ready-list"></div><button class="btn soft" type="button" id="view-queue">Open application queue <span aria-hidden="true">→</span></button></article>
   </div>
  </section>
  <section role="tabpanel" id="jobs-panel" aria-labelledby="jobs-tab" tabindex="0" hidden>
@@ -54,7 +54,7 @@
    <div class="panel-head"><div><div class="eyebrow">OPPORTUNITY LIST</div><h3>Jobs</h3></div><div class="tools"><button class="btn soft small" id="import" type="button">Import JSON</button><button class="btn soft small" id="export" type="button">Export JSON</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></div>
    <div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search companies or roles" aria-label="Search companies or roles"></label><label><span class="sr-only">Filter by status</span><select id="status-filter"><option value="">All statuses</option><option value="remaining">Remaining queue</option></select></label><label><span class="sr-only">Filter by track</span><select id="track-filter"><option value="">All tracks</option></select></label></div>
    <div class="table-wrap"><table><thead><tr><th>Company</th><th>Job link</th><th>Résumé</th><th>Hiring contact</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
-   <div class="table-foot"><span id="results-count"></span><span>Locally attached PDFs stay on this device.</span></div>
+   <div class="table-foot"><span id="results-count"></span><span>Newest published first. Locally attached PDFs stay on this device.</span></div>
   </article>
  </section>
 </section>

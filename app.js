@@ -11,6 +11,31 @@ function saveLocal(){try{localStorage.setItem(key,JSON.stringify(over));return t
 const all=()=>M.effective(shared,over);
 function persist(job){const delta=M.patch(shared.find(j=>j.id===job.id),job);if(Object.keys(delta).length)over[job.id]=delta;else delete over[job.id];return saveLocal();}
 function anchor(name,href){const a=node("a",name);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a;}
+const dateOnly=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"});
+const dateTime=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/Toronto",timeZoneName:"short"});
+function formatDate(value){return (value.length===10?dateOnly:dateTime).format(new Date(value));}
+const badgeLabels={
+  referralStatus:{potential:"Potential referral",requested:"Referral requested",confirmed:"Referral confirmed"},
+  documentStatus:{pending:"Documents pending",awaiting_confirmation:"Awaiting confirmation"},
+  verificationStatus:{unverified:"Opening unverified"},
+  recruiterSignal:{direct_outreach:"Direct recruiter outreach",response_required:"Recruiter response required",interview_requested:"Interview requested"}
+};
+function badges(j){
+  return Object.entries(badgeLabels).flatMap(([k,labels])=>labels[j[k]]?[node("span",labels[j[k]],"job-tag "+k)]:[]);
+}
+function jobCell(j){
+  const wrap=node("div",null,"job-detail"), link=j.applicationUrl||j.url||j.originalUrl;
+  wrap.append(link?anchor(j.role+" ↗",link):node("span",j.role));
+  const original=j.originalUrl||(j.applicationUrl?j.url:"");
+  if(original&&original!==link){const a=anchor("Original posting ↗",original);a.className="original-link";wrap.append(a);}
+  const details=[j.location,j.workArrangement,j.pay,j.fit!=null?"Estimated fit: "+j.fit+"%":"",j.requisitionId?"Req. "+j.requisitionId:""].filter(Boolean);
+  if(details.length)wrap.append(node("small",details.join(" · "),"job-meta"));
+  const dates=[["Posted",j.postedAt],["Reposted",j.repostedAt],["Found",j.discoveredAt],["Closes",j.deadline]].filter(([,v])=>v);
+  if(dates.length)wrap.append(node("small",dates.map(([label,v])=>label+" "+formatDate(v)).join(" · "),"job-meta"));
+  const tags=badges(j);
+  if(tags.length){const line=node("div",null,"job-tags");line.append(...tags);wrap.append(line);}
+  return wrap;
+}
 function shortStatus(){return $("#status-filter").value;}
 function selectTab(id,focus=false){
   for(const t of tabs){const on=t.id===id+"-tab";t.setAttribute("aria-selected",String(on));t.tabIndex=on?0:-1;document.getElementById(t.getAttribute("aria-controls")).hidden=!on;if(on&&focus)t.focus();}
@@ -30,8 +55,8 @@ function render(){
   $("#donut").setAttribute("aria-label",t.total?meaningful.map(([s,n])=>M.states[s]+": "+n).join(", "):"No tracked jobs");
   $("#donut-total").textContent=t.total;
   $("#legend").replaceChildren(...Object.entries(t.status).filter(([s,n])=>n>0||["queued","ready","applied"].includes(s)).map(([s,n])=>{const b=node("button");b.type="button";const i=node("i");i.style.background=colors[s];i.setAttribute("aria-hidden","true");b.append(i,node("span",M.states[s]),node("b",n));b.onclick=()=>jump(s);return b;}));
-  const ready=jobs.filter(j=>M.remaining.has(j.status)&&(j.resumeUrl||j.localPdf)).slice(0,4);
-  $("#ready-list").replaceChildren(...(ready.length?ready.map(j=>{const row=node("div",null,"next-row");const wrap=node("div");wrap.append(node("strong",j.company),node("small",j.role));row.append(wrap);if(j.url)row.append(anchor("Job ↗",j.url));return row;}):[node("p","No applications with a résumé attached yet.","empty")]));
+  const ready=jobs.filter(M.readyForNext).sort(M.freshness).slice(0,4);
+  $("#ready-list").replaceChildren(...(ready.length?ready.map(j=>{const row=node("div",null,"next-row");const wrap=node("div");wrap.append(node("strong",j.company),node("small",j.role));if(j.deadline)wrap.append(node("small","Closes "+formatDate(j.deadline),"job-meta"));const referral=badgeLabels.referralStatus[j.referralStatus];if(referral)wrap.append(node("span",referral,"job-tag referralStatus"));row.append(wrap);const link=j.applicationUrl||j.url||j.originalUrl;if(link)row.append(anchor("Job ↗",link));return row;}):[node("p","No applications with a résumé attached yet.","empty")]));
   if(!$("#jobs-panel").hidden)renderTable();
 }
 function cell(label,...children){const c=node("td");c.dataset.label=label;c.append(...children);return c;}
@@ -43,12 +68,12 @@ function resumeCell(j){
 }
 function renderTable(){
  const active=document.activeElement?.dataset?.jobstatus;
- const rows=all().filter(j=>M.matches(j,$("#search").value,shortStatus(),$("#track-filter").value));
+ const rows=all().filter(j=>M.matches(j,$("#search").value,shortStatus(),$("#track-filter").value)).sort(M.freshness);
  const els=rows.map(j=>{
    const tr=node("tr");tr.dataset.jobid=j.id;
    const company=node("div",null,"company"),cn=node("div");
    cn.append(node("strong",j.company),node("small",j.track));const mon=node("span",j.company.split(/\s+/).slice(0,2).map(s=>s[0]).join("").slice(0,2).toUpperCase(),"monogram");mon.setAttribute("aria-hidden","true");company.append(mon,cn);
-   const role=j.url?anchor(j.role+" ↗",j.url):node("span",j.role);
+   const role=jobCell(j);
    const contact=node("span");
    if(j.contact)contact.append(node("span",j.contact));
    if(j.contact&&j.email)contact.append(node("br"));
@@ -97,7 +122,7 @@ form.onsubmit=async e=>{
     if(file.size>10*1024*1024||!file.name.toLowerCase().endsWith(".pdf")||!(await file.slice(0,5).text()).startsWith("%PDF-"))throw Error("Choose a valid PDF up to 10 MB.");
     await pdfOp("readwrite",x=>x.put(file,id));localPdf=true;
   }else if(field("clearFile").checked){await pdfOp("readwrite",x=>x.delete(id));localPdf=false;}
-  const job=M.record({...data,...M.change(old,field("status").value),id,localPdf});
+  const job=M.record({...old,...data,...M.change(old,field("status").value),id,localPdf});
   if(!job)throw Error("Enter a company and a role title.");
   const ok=persist(job);dialog.close();selectTab("jobs");$("#search").value="";$("#status-filter").value="";$("#track-filter").value="";render();$("#workspace").scrollIntoView({block:"start"});if(ok)tell("Job saved on this device.");
  }catch(err){$("#form-error").textContent=err.message||"Could not save. Please try again.";}
@@ -118,7 +143,7 @@ $("#export").onclick=()=>download(new Blob([JSON.stringify({schemaVersion:1,upda
 $("#import").onclick=()=>$("#import-file").click();
 $("#import-file").onchange=async e=>{
  const file=e.target.files[0];if(!file)return;
- try{if(file.size>2*1024*1024)throw Error("Choose a JSON file under 2 MB.");const d=M.dataset(JSON.parse(await file.text())),prev=new Map(all().map(j=>[j.id,j]));for(const j of d.jobs)persist({...j,localPdf:prev.get(j.id)?.localPdf===true});render();if(storageOK)tell("Imported "+d.jobs.length+" jobs. PDF files are not included in a JSON backup.");}
+ try{if(file.size>2*1024*1024)throw Error("Choose a JSON file under 2 MB.");const d=M.dataset(JSON.parse(await file.text())),prev=new Map(all().map(j=>[j.id,j]));for(const j of d.jobs){const old=prev.get(j.id);const kept=Object.fromEntries(M.metadataKeys.filter(k=>old?.[k]!==undefined).map(k=>[k,old[k]]));persist({...kept,...j,localPdf:old?.localPdf===true});}render();if(storageOK)tell("Imported "+d.jobs.length+" jobs. PDF files are not included in a JSON backup.");}
  catch(err){tell(err.message||"Could not import that file.");}finally{e.target.value="";}
 };
 for(const [s,l] of Object.entries(M.states)){$("#status-filter").add(new Option(l,s));field("status").add(new Option(l,s));}
