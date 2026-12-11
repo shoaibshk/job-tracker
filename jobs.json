@@ -319,16 +319,18 @@
       "role": "Project Coordinator",
       "url": "https://ca.indeed.com/viewjob?jk=8efbf6df17c5405c",
       "track": "Tech delivery / PMO",
-      "status": "queued",
-      "id": "role-konrad-8efbf6df17c5405c"
+      "status": "applied",
+      "id": "role-konrad-8efbf6df17c5405c",
+      "submitted": true
     },
     {
       "company": "Incepta Solutions",
       "role": "Project Control Specialist",
       "url": "https://ca.indeed.com/viewjob?jk=51a2ddfc3dc6aedf",
       "track": "Tech delivery / PMO",
-      "status": "queued",
-      "id": "role-incepta-solutions-51a2ddfc3dc6aedf"
+      "status": "applied",
+      "id": "role-incepta-solutions-51a2ddfc3dc6aedf",
+      "submitted": true
     },
     {
       "company": "Hitachi Rail",
@@ -359,8 +361,9 @@
       "role": "Junior Project Control Officer",
       "url": "https://ca.indeed.com/viewjob?jk=cf6643d37e263689",
       "track": "Tech delivery / PMO",
-      "status": "queued",
-      "id": "role-kyndryl-cf6643d37e263689"
+      "status": "applied",
+      "id": "role-kyndryl-cf6643d37e263689",
+      "submitted": true
     },
     {
       "company": "Canadian Tire",
@@ -375,16 +378,18 @@
       "role": "Account Manager",
       "url": "https://ca.indeed.com/viewjob?jk=d8e925f72f88ecc7",
       "track": "Print & production",
-      "status": "queued",
-      "id": "role-sinalite-d8e925f72f88ecc7"
+      "status": "applied",
+      "id": "role-sinalite-d8e925f72f88ecc7",
+      "submitted": true
     },
     {
       "company": "Macrodyne",
       "role": "Project Coordinator, Internal Team",
       "url": "https://ca.indeed.com/viewjob?jk=69f114a56e4d0cd3",
       "track": "Print & production",
-      "status": "queued",
-      "id": "role-macrodyne-69f114a56e4d0cd3"
+      "status": "applied",
+      "id": "role-macrodyne-69f114a56e4d0cd3",
+      "submitted": true
     },
     {
       "company": "BGIS",
