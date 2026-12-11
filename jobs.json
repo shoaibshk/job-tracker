@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T21:00:00-05:00",
+  "updatedAt": "2026-12-11T09:00:00-05:00",
   "jobs": [
+    {
+      "id": "cgi-linkedin-4493973842",
+      "company": "CGI",
+      "role": "Junior Project Control Officer/FA",
+      "url": "https://ca.linkedin.com/jobs/view/junior-project-control-officer-fa-at-cgi-4493973842",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "resumeUrl": "resumes/cgi-junior-pco-4493973842.pdf",
+      "location": "Toronto, ON",
+      "workArrangement": "Hybrid; at least 1 day in office",
+      "pay": "CAD $50,000–$95,000 (confirm $55,000+ base)",
+      "fit": 78
+    },
     {
       "id": "tc-4446874876",
       "company": "TC Transcontinental",
