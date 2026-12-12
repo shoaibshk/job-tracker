@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T22:00:36.289Z",
+  "updatedAt": "2026-12-12T22:01:14.841Z",
   "jobs": [
+    {
+      "id": "staples-77943",
+      "company": "Staples Canada",
+      "role": "Product Development Specialist, Staples Promotional Products",
+      "url": "https://careers.staples.com/en/job/vaughan/specialiste-du-developpement-de-produits-produits-promotionnels-staples/44412/103788082384",
+      "postedAt": "2026-11-25",
+      "discoveredAt": "2026-12-12",
+      "location": "Vaughan, ON",
+      "workArrangement": "On-site; 12-month contract",
+      "pay": "CAD $50,000–$72,000; confirm $55,000+ base",
+      "track": "Print & production",
+      "fit": 87,
+      "verificationStatus": "verified",
+      "documentStatus": "pending",
+      "status": "queued",
+      "requisitionId": "77943",
+      "referralStatus": "potential"
+    },
     {
       "id": "alectra-880",
       "company": "Alectra Utilities",
