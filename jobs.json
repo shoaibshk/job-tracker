@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:11:57.177Z",
+  "updatedAt": "2026-12-12T01:14:04.518Z",
   "jobs": [
     {
       "id": "symcor-req-1946",
@@ -420,9 +420,10 @@
       "role": "Services Associate Project Manager",
       "url": "https://ca.indeed.com/viewjob?jk=56e5913b7f9de94a",
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "id": "role-hitachi-rail-56e5913b7f9de94a",
-      "resumeUrl": "resumes/ShoaibShaikhHitachiRail.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhHitachiRail.pdf",
+      "submitted": true
     },
     {
       "company": "CorGTA",
@@ -486,9 +487,10 @@
       "role": "Project Coordinator",
       "url": "https://ca.indeed.com/viewjob?jk=b5319c1c2aa90738",
       "track": "Print & production",
-      "status": "queued",
+      "status": "applied",
       "id": "role-bgis-b5319c1c2aa90738",
-      "resumeUrl": "resumes/ShoaibShaikhBGIS.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhBGIS.pdf",
+      "submitted": true
     },
     {
       "id": "indeed-71eac30ee7a9a250",
