@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T02:03:57.047Z",
+  "updatedAt": "2026-12-12T04:06:09.935Z",
   "jobs": [
     {
       "id": "citi-261015017",
@@ -131,14 +131,13 @@
       "company": "Kelly",
       "role": "Project Manager – PMO",
       "url": "https://ca.linkedin.com/jobs/view/project-manager-pmo-at-kelly-4500827687",
-      "status": "queued",
+      "status": "skipped",
       "track": "Tech delivery / PMO",
       "location": "Mississauga, ON",
       "pay": "Pay not posted; confirm CAD $55,000+ annualized",
       "fit": 72,
       "discoveredAt": "2026-12-11",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
       "workArrangement": "Hybrid; 12-month contract"
     },
     {
@@ -146,14 +145,13 @@
       "company": "Pizza Hut Canada",
       "role": "Commercial Planning Analyst",
       "url": "https://jobs.pizzahut.com/job/commercial-planning-analyst/remote/12884/",
-      "status": "queued",
+      "status": "skipped",
       "track": "Tech delivery / PMO",
       "location": "Vaughan, ON",
       "pay": "CAD $64,460–$80,520",
       "fit": 69,
       "discoveredAt": "2026-12-11",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
       "requisitionId": "5522",
       "workArrangement": "Hybrid",
       "referralStatus": "potential"
@@ -164,7 +162,7 @@
       "role": "Senior Analyst",
       "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Senior-Analyst_R_1523781",
       "requisitionId": "R_1523781",
-      "status": "queued",
+      "status": "skipped",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "Office focused",
@@ -173,7 +171,6 @@
       "discoveredAt": "2026-12-11",
       "deadline": "2026-12-23",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
       "referralStatus": "potential"
     },
     {
