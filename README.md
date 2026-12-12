@@ -7,7 +7,7 @@ A personal application workspace by [Shoaib Shaikh](https://shoaibshk.com/). I d
 ## What it does
 
 - Overview tab with an interactive pipeline and tracked, applied, queued and remaining counts.
-- Jobs tab with company, job link, résumé PDF, advertised hiring contact when available, and editable status. Search and filter by track or status.
+- Jobs tab with company, job link, résumé PDF, a private Cover Letter column, advertised hiring contact when available, and editable status. Search and filter by track or status.
 - Local edits, optional local PDF attachments, and JSON import/export. Rows on this initial snapshot are real listings, and Applied means a submission was confirmed. A posting may close after it was listed.
 
 ## How AI helped
@@ -29,13 +29,19 @@ GitHub Pages serves `jobs.json` as the shared source of truth. The site reads it
 
 Edits made through the site are a local layer, not GitHub writes. They persist within that browser, will not transfer to another device, and override the same fields until cleared. JSON backup excludes local PDF bytes. To publish an application-status change across devices, report it to the updater or commit it to `jobs.json`.
 
+## Open private cover letters
+
+In **Jobs**, select **Import cover letters** and choose your private cover-letter JSON bundle. Then use **Download PDF** in the Cover Letter column. Import once per browser; use **Remove imported cover letters** to remove them from that browser.
+
+The public data can indicate that a letter is ready, but contains no cover-letter text, PDFs or private links. The imported PDFs are stored in that browser and are never uploaded by the tracker or included in its standard JSON backup. Keep the original private bundle so you can import it on another device.
+
 ## Local development
 
 From the repo root:
 
 ```sh
 python3 -m http.server 8000
-node --test tests/model.test.cjs
+node --test tests/*.test.cjs
 ```
 
 Open http://localhost:8000/ in a browser. No install or build step is required.

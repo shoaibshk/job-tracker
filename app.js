@@ -8,6 +8,60 @@ const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.
 function tell(s){$("#toast").textContent=s;clearTimeout(timer);timer=setTimeout(()=>$("#toast").textContent="",4500);}
 function getLocal(){try{const d=JSON.parse(localStorage.getItem(key)||"{}");for(const [id,p] of Object.entries(d)){if(/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$/.test(id))over[id]=p;}}catch{storageOK=false;}}
 function saveLocal(){try{localStorage.setItem(key,JSON.stringify(over));return true;}catch{storageOK=false;tell("Browser storage is unavailable. Changes may not survive a refresh.");return false;}}
+const coverStore=TrackerCoverLetters.open("portfolio-job-cover-letters:"+key);
+let coverIds=new Set();
+const coverStatus=$("#cover-letter-status"),coverInput=$("#cover-letter-file");
+const setCoverStatus=s=>{coverStatus.textContent=s;};
+function paintCoverState(){
+ const n=coverIds.size;
+ $("#clear-cover-letters").hidden=!n;
+ setCoverStatus(n?(n===1?"1 cover letter saved in this browser.":n+" cover letters saved in this browser."):"No cover letters imported on this browser.");
+ if(booted&&!$("#jobs-panel").hidden)renderTable();
+}
+async function checkCoverState(){
+ try{coverIds=new Set(await coverStore.ids());paintCoverState();}
+ catch{setCoverStatus("Local cover-letter storage is unavailable in this browser.");}
+}
+function openCoverImport(){coverInput.click();}
+$("#import-cover-letters").onclick=openCoverImport;
+coverInput.onchange=async()=>{
+ const f=coverInput.files[0];if(!f)return;
+ const importButton=$("#import-cover-letters"),clearButton=$("#clear-cover-letters");
+ importButton.disabled=clearButton.disabled=true;
+ try{
+  if(f.size>TrackerCoverLetters.MAX_BUNDLE)throw Error("Choose a cover-letter bundle no larger than 30 MB.");
+  let bundle;
+  try{bundle=JSON.parse(await f.text());}catch{throw Error("Choose a valid cover-letter JSON bundle.");}
+  const files=TrackerCoverLetters.parse(bundle);
+  await coverStore.put(files);
+  coverIds=new Set(await coverStore.ids());
+  paintCoverState();
+  tell("Imported "+files.length+" cover "+(files.length===1?"letter.":"letters."));
+ }catch(e){setCoverStatus(e.message||"Could not import cover letters into this browser.");}
+ finally{coverInput.value="";importButton.disabled=clearButton.disabled=false;}
+};
+$("#clear-cover-letters").onclick=async()=>{
+ if(!confirm("Remove all imported cover letters from this browser? You can import the private bundle again."))return;
+ try{await coverStore.clear();coverIds.clear();paintCoverState();$("#import-cover-letters").focus();}
+ catch{setCoverStatus("Could not remove the imported cover letters.");}
+};
+async function downloadCover(j){
+ try{
+  const item=await coverStore.get(j.id);
+  if(!item?.pdf)throw Error();
+  download(item.pdf,item.filename);
+ }catch{await checkCoverState();tell("Cover letter unavailable locally. Import the private bundle again.");}
+}
+function coverCell(j){
+ if(coverIds.has(j.id)&&j.coverLetterAvailable){
+  const b=button("Download PDF ↓",()=>downloadCover(j));b.setAttribute("aria-label","Download cover letter PDF for "+j.company+" "+j.role);return b;
+ }
+ if(j.coverLetterAvailable){
+  const b=button("Import to download",openCoverImport);b.setAttribute("aria-label","Import private cover letters to download "+j.company+" "+j.role);
+  const wrap=node("div",null,"cover-row");wrap.append(node("small","Private · not imported","job-meta"),b);return wrap;
+ }
+ const empty=node("span","—","empty");empty.setAttribute("aria-label","Cover letter not prepared");return empty;
+}
 const all=()=>M.effective(shared,over);
 function persist(job){const delta=M.patch(shared.find(j=>j.id===job.id),job);if(Object.keys(delta).length)over[job.id]=delta;else delete over[job.id];return saveLocal();}
 function anchor(name,href){const a=node("a",name);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a;}
@@ -84,9 +138,9 @@ function renderTable(){
    for(const [s,l] of Object.entries(M.states))sel.add(new Option(l,s));sel.value=j.status;
    sel.onchange=()=>{const ok=persist({...j,...M.change(j,sel.value)});render();if(ok)tell(j.company+" status saved on this device.");};
    const edit=button("Edit",()=>openForm(j),"icon-btn");edit.setAttribute("aria-label","Edit "+j.company+" "+j.role);controls.append(sel,edit);
-   tr.append(cell("Company",company),cell("Job link",role),cell("Résumé",resumeCell(j)),cell("Hiring contact",contact),cell("Status",controls));return tr;
+   tr.append(cell("Company",company),cell("Job link",role),cell("Résumé",resumeCell(j)),cell("Cover Letter",coverCell(j)),cell("Hiring contact",contact),cell("Status",controls));return tr;
  });
- if(!els.length){const tr=node("tr"),td=node("td","No jobs match these filters.","empty");td.colSpan=5;tr.append(td);els.push(tr);}
+ if(!els.length){const tr=node("tr"),td=node("td","No jobs match these filters.","empty");td.colSpan=6;tr.append(td);els.push(tr);}
  $("#rows").replaceChildren(...els);
  $("#results-count").textContent="Showing "+rows.length+" of "+all().length+" jobs";
  if(active)document.querySelector('[data-jobstatus="'+CSS.escape(active)+'"]')?.focus();
@@ -160,7 +214,7 @@ async function boot(){
   shared=data.jobs.map(j=>({...j,localPdf:false}));revision=data.updatedAt;
   $("#sync-badge").textContent="Listings updated "+(revision.slice(0,10)||"recently");
  }catch{$("#sync-badge").textContent="Published listings unavailable";tell("Couldn’t load published listings. If previewing locally, open the tracker through a local web server.");}
- booted=true;render();
+ booted=true;render();void checkCoverState();
  if("IntersectionObserver" in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("reveal");o.unobserve(e.target);}}));for(const d of [$("#workspace"),$("#about")])o.observe(d);}
 }
 boot();

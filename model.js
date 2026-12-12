@@ -12,7 +12,7 @@
     try {const u=new URL(v);return ["https:","http:"].includes(u.protocol)&&!u.username&&!u.password?u.href:"";}catch{return "";}
   }
   const str=(x,n)=>typeof x==="string"?x.trim().slice(0,n):"";
-  const metadataKeys=["postedAt","repostedAt","discoveredAt","deadline","location","pay","workArrangement","fit","requisitionId","referralStatus","recruiterSignal","verificationStatus","documentStatus","applicationUrl","originalUrl"];
+  const metadataKeys=["postedAt","repostedAt","discoveredAt","deadline","location","pay","workArrangement","fit","requisitionId","referralStatus","recruiterSignal","verificationStatus","documentStatus","applicationUrl","originalUrl","coverLetterAvailable"];
   const allowed=(value,list)=>list.includes(value)?value:"";
   function date(value){
     if(typeof value!=="string")return "";
@@ -23,6 +23,7 @@
   }
   function metadata(v){
     const m={};
+    if(v.coverLetterAvailable===true)m.coverLetterAvailable=true;
     for(const k of ["postedAt","repostedAt","discoveredAt","deadline"]){const d=date(v[k]);if(d)m[k]=d;}
     for(const [k,n] of [["location",120],["pay",180],["workArrangement",150],["requisitionId",100]]){const x=str(v[k],n);if(x)m[k]=x;}
     if(Number.isFinite(v.fit)&&v.fit>=0&&v.fit<=100)m.fit=v.fit;

@@ -19,7 +19,8 @@
       "deadline": "2026-12-16",
       "requisitionId": "R_1524512",
       "referralStatus": "potential",
-      "resumeUrl": "resumes/ShoaibShaikhTD.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhTD.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "staples-78588",
@@ -37,7 +38,8 @@
       "status": "ready",
       "requisitionId": "78588",
       "referralStatus": "potential",
-      "resumeUrl": "resumes/ShoaibShaikhStaplesCanada.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhStaplesCanada.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "mitacs-1831",
@@ -54,7 +56,8 @@
       "verificationStatus": "verified",
       "status": "ready",
       "requisitionId": "1831",
-      "resumeUrl": "resumes/ShoaibShaikhMitacs.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhMitacs.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "playbook-4500502713",
@@ -70,7 +73,8 @@
       "track": "Print & production",
       "verificationStatus": "verified",
       "status": "ready",
-      "resumeUrl": "resumes/ShoaibShaikhPlaybookCo.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhPlaybookCo.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "alphapoly-4500538338",
@@ -86,7 +90,8 @@
       "track": "Print & production",
       "documentStatus": "pending",
       "verificationStatus": "unverified",
-      "status": "queued"
+      "status": "queued",
+      "coverLetterAvailable": true
     },
     {
       "id": "greenhouse-supply-chain-planner-236",
@@ -103,7 +108,8 @@
       "verificationStatus": "verified",
       "status": "ready",
       "requisitionId": "236",
-      "resumeUrl": "resumes/ShoaibShaikhGreenhouse.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhGreenhouse.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "citi-261015017",
@@ -120,7 +126,8 @@
       "requisitionId": "261015017",
       "workArrangement": "Hybrid",
       "postedAt": "2026-12-10",
-      "resumeUrl": "resumes/ShoaibShaikhCiti.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhCiti.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "avanade-R00380428",
@@ -136,7 +143,8 @@
       "verificationStatus": "verified",
       "requisitionId": "R00380428",
       "postedAt": "2026-12-10",
-      "resumeUrl": "resumes/ShoaibShaikhAvanade.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhAvanade.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "smurfit-westrock-35583",
@@ -153,7 +161,8 @@
       "requisitionId": "ATR70340",
       "postedAt": "2026-12-09",
       "deadline": "2027-01-15",
-      "resumeUrl": "resumes/ShoaibShaikhSmurfitWestrock.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhSmurfitWestrock.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "fedex-P25-403143-1",
@@ -171,7 +180,8 @@
       "workArrangement": "Employer says Canada-wide location; posting marked not remote; confirm",
       "postedAt": "2026-12-09",
       "deadline": "2026-12-16T15:00:00-05:00",
-      "resumeUrl": "resumes/ShoaibShaikhFedEx.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhFedEx.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "rbc-R-0000194142",
@@ -190,7 +200,8 @@
       "postedAt": "2026-12-04",
       "deadline": "2026-12-17T23:59:00-05:00",
       "referralStatus": "potential",
-      "resumeUrl": "resumes/ShoaibShaikhRBC.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhRBC.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "pizzahut-5586",
@@ -209,7 +220,8 @@
       "postedAt": "2026-12-04",
       "referralStatus": "potential",
       "applicationUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=931b0842-1be6-43d9-9649-f7c49d151ad6&jobId=14196",
-      "resumeUrl": "resumes/ShoaibShaikhPizzaHutCanada.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhPizzaHutCanada.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "scotiabank-608832017",
@@ -227,7 +239,8 @@
       "postedAt": "2026-12-09",
       "deadline": "2026-12-16",
       "workArrangement": "Standard office environment; hybrid not specified",
-      "resumeUrl": "resumes/ShoaibShaikhScotiabankBusinessAnalystProcessExcellence.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhScotiabankBusinessAnalystProcessExcellence.pdf",
+      "coverLetterAvailable": true
     },
     {
       "id": "kelly-4500827687",
@@ -241,7 +254,8 @@
       "fit": 72,
       "discoveredAt": "2026-12-11",
       "verificationStatus": "verified",
-      "workArrangement": "Hybrid; 12-month contract"
+      "workArrangement": "Hybrid; 12-month contract",
+      "coverLetterAvailable": true
     },
     {
       "id": "pizzahut-5522",
@@ -257,7 +271,8 @@
       "verificationStatus": "verified",
       "requisitionId": "5522",
       "workArrangement": "Hybrid",
-      "referralStatus": "potential"
+      "referralStatus": "potential",
+      "coverLetterAvailable": true
     },
     {
       "id": "td-R_1523781",
@@ -274,7 +289,8 @@
       "discoveredAt": "2026-12-11",
       "deadline": "2026-12-23",
       "verificationStatus": "verified",
-      "referralStatus": "potential"
+      "referralStatus": "potential",
+      "coverLetterAvailable": true
     },
     {
       "id": "symcor-req-1946",
@@ -288,7 +304,8 @@
       "workArrangement": "Hybrid; ~10 office days/month for first 3 months, then ~6",
       "pay": "Base not posted; confirm CAD $55,000+",
       "deadline": "2026-12-17",
-      "fit": 91
+      "fit": 91,
+      "coverLetterAvailable": true
     },
     {
       "id": "bgbx-8468681",
@@ -300,7 +317,8 @@
       "resumeUrl": "resumes/ShoaibShaikhBGBx.pdf",
       "location": "GTA, ON",
       "pay": "CAD $70,000–$100,000",
-      "fit": 81
+      "fit": 81,
+      "coverLetterAvailable": true
     },
     {
       "id": "bell-433629",
@@ -314,7 +332,8 @@
       "workArrangement": "Remote (per employer)",
       "pay": "CAD $55,000–$75,000 total including target incentive; confirm CAD $55,000+ base",
       "deadline": "2026-12-17",
-      "fit": 90
+      "fit": 90,
+      "coverLetterAvailable": true
     },
     {
       "id": "boma-canada-4499384747",
@@ -326,7 +345,8 @@
       "resumeUrl": "resumes/ShoaibShaikhBOMACanada.pdf",
       "location": "Toronto, ON",
       "pay": "Base not posted; confirm CAD $55,000+",
-      "fit": 80
+      "fit": 80,
+      "coverLetterAvailable": true
     },
     {
       "id": "cgi-linkedin-4493973842",
@@ -339,7 +359,8 @@
       "location": "Toronto, ON",
       "workArrangement": "Hybrid; at least 1 day in office",
       "pay": "CAD $50,000–$95,000 (confirm $55,000+ base)",
-      "fit": 78
+      "fit": 78,
+      "coverLetterAvailable": true
     },
     {
       "id": "tc-4446874876",
@@ -351,7 +372,8 @@
       "resumeUrl": "resumes/ShoaibShaikhTCTranscontinental.pdf",
       "location": "Aurora, ON",
       "pay": "CAD $60,000–$63,000",
-      "fit": 91
+      "fit": 91,
+      "coverLetterAvailable": true
     },
     {
       "id": "onxpress-607866817",
@@ -363,7 +385,8 @@
       "resumeUrl": "resumes/ShoaibShaikhONxpress.pdf",
       "location": "Toronto, ON",
       "pay": "CAD $70,000–$85,000",
-      "fit": 84
+      "fit": 84,
+      "coverLetterAvailable": true
     },
     {
       "id": "opendoor-ec246d08",
@@ -376,7 +399,8 @@
       "location": "Toronto, ON",
       "pay": "CAD $62,400–$78,000/yr posted; hourly part-time, confirm actual annual pay and hours",
       "workArrangement": "In office Monday, Tuesday, Thursday and Friday",
-      "fit": 90
+      "fit": 90,
+      "coverLetterAvailable": true
     },
     {
       "id": "prhc-744000166291329",
@@ -390,7 +414,8 @@
       "pay": "Starts at CAD $51,425; upper range not stated, confirm $55,000+",
       "workArrangement": "Hybrid, at least 3 days in office",
       "deadline": "2026-12-23",
-      "fit": 87
+      "fit": 87,
+      "coverLetterAvailable": true
     },
     {
       "id": "cgi-linkedin-4494672153",
@@ -403,7 +428,8 @@
       "location": "Toronto, ON",
       "workArrangement": "Hybrid, at least 2 office days per week",
       "pay": "CAD $50,000–$95,000 (confirm $55,000+ base)",
-      "fit": 88
+      "fit": 88,
+      "coverLetterAvailable": true
     },
     {
       "id": "edelman-JR103799",
@@ -416,7 +442,8 @@
       "location": "Toronto, ON",
       "workArrangement": "Hybrid",
       "pay": "CAD $50,000–$65,000 (confirm $55,000+ base)",
-      "fit": 84
+      "fit": 84,
+      "coverLetterAvailable": true
     },
     {
       "id": "clio-REQ-5701",
@@ -430,7 +457,8 @@
       "workArrangement": "Hybrid, at least 2 days in office",
       "pay": "CAD $70,200–$95,000",
       "deadline": "2026-12-15",
-      "fit": 86
+      "fit": 86,
+      "coverLetterAvailable": true
     },
     {
       "id": "zynga-6215874004",
@@ -442,7 +470,8 @@
       "resumeUrl": "resumes/ShoaibShaikhZynga.pdf",
       "location": "Toronto, ON",
       "pay": "CAD $71,400–$105,660",
-      "fit": 81
+      "fit": 81,
+      "coverLetterAvailable": true
     },
     {
       "company": "EliseAI",
@@ -451,7 +480,8 @@
       "track": "AI adoption",
       "status": "ready",
       "id": "ashby-1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
-      "resumeUrl": "resumes/ShoaibShaikhEliseAI.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhEliseAI.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Paymentus",
@@ -460,7 +490,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "linkedin-4492211038",
-      "resumeUrl": "resumes/ShoaibShaikhPaymentus.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhPaymentus.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "PCL Graphics",
@@ -469,7 +500,8 @@
       "track": "Print & production",
       "status": "ready",
       "id": "jazzhr-ez2U27CIyu",
-      "resumeUrl": "resumes/ShoaibShaikhPCLGraphics.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhPCLGraphics.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "CIBC",
@@ -478,7 +510,8 @@
       "track": "Tech delivery / PMO",
       "status": "closed",
       "id": "role-cibc-Senior-Project-Coordinator_2624792",
-      "resumeUrl": "resumes/ShoaibShaikhCIBCDeployment2624792.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhCIBCDeployment2624792.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Scarborough Health Network",
@@ -487,7 +520,8 @@
       "track": "Tech delivery / PMO",
       "status": "skipped",
       "id": "role-scarborough-health-network-Business-Analyst--IT-PMO_JR106229-1",
-      "resumeUrl": "resumes/ShoaibShaikhScarboroughHealthNetwork.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhScarboroughHealthNetwork.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "CIBC",
@@ -496,7 +530,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "cibc-2624979",
-      "resumeUrl": "resumes/ShoaibShaikhCIBCSeniorProjectCoordinatorIT2624979.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhCIBCSeniorProjectCoordinatorIT2624979.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Perri’s Corporation",
@@ -505,7 +540,8 @@
       "track": "Print & production",
       "status": "ready",
       "id": "role-perri-s-corporation-b7a6ecb8db351f86",
-      "resumeUrl": "resumes/ShoaibShaikhPerrisCorporation.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhPerrisCorporation.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Guidewire",
@@ -514,7 +550,8 @@
       "track": "AI adoption",
       "status": "ready",
       "id": "guidewire-JR_15335",
-      "resumeUrl": "resumes/ShoaibShaikhGuidewire.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhGuidewire.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Upshop",
@@ -523,7 +560,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "role-upshop-5223884007",
-      "resumeUrl": "resumes/ShoaibShaikhUpshop.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhUpshop.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Greenfield Global",
@@ -532,7 +570,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "indeed-9f0060e9238aa696",
-      "resumeUrl": "resumes/ShoaibShaikhGreenfieldGlobal.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhGreenfieldGlobal.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Foodtastic",
@@ -541,7 +580,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "indeed-e403efc665f24558",
-      "resumeUrl": "resumes/ShoaibShaikhFoodtastic.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhFoodtastic.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Loblaw",
@@ -550,7 +590,8 @@
       "track": "Print & production",
       "status": "ready",
       "id": "loblaw-R2000739091",
-      "resumeUrl": "resumes/ShoaibShaikhLoblaw.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhLoblaw.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Scotiabank",
@@ -559,7 +600,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "role-scotiabank-608510417",
-      "resumeUrl": "resumes/ShoaibShaikhScotiabank.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhScotiabank.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Spin Master",
@@ -568,7 +610,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "role-spin-master-tinuous-Improvement-Project-Coordinator_R5136",
-      "resumeUrl": "resumes/ShoaibShaikhSpinMaster.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhSpinMaster.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "First National",
@@ -577,7 +620,8 @@
       "track": "Tech delivery / PMO",
       "status": "queued",
       "id": "role-first-national-application-business-analyst",
-      "resumeUrl": "resumes/ShoaibShaikhFirstNational.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhFirstNational.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Impact Coaches",
@@ -586,7 +630,8 @@
       "track": "Tech delivery / PMO",
       "status": "queued",
       "id": "role-impact-coaches-ject-manager-at-impact-coaches-inc-4496645950",
-      "resumeUrl": "resumes/ShoaibShaikhImpactCoaches.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhImpactCoaches.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Agilus",
@@ -595,7 +640,8 @@
       "track": "Print & production",
       "status": "closed",
       "id": "role-agilus-158715",
-      "resumeUrl": "resumes/ShoaibShaikhAgilus.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhAgilus.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "BDPrint",
@@ -604,7 +650,8 @@
       "track": "Print & production",
       "status": "ready",
       "id": "role-bdprint-fb7d9826f445af56",
-      "resumeUrl": "resumes/ShoaibShaikhBDPrint.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhBDPrint.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Simon-Kucher",
@@ -613,7 +660,8 @@
       "track": "AI adoption",
       "status": "ready",
       "id": "role-simon-kucher-blement-specialist-at-simon-kucher-4433982673",
-      "resumeUrl": "resumes/ShoaibShaikhSimonKucher.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhSimonKucher.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Adyen",
@@ -622,7 +670,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "role-adyen-8383647",
-      "resumeUrl": "resumes/ShoaibShaikhAdyen.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhAdyen.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "Global Payments",
@@ -631,7 +680,8 @@
       "track": "Tech delivery / PMO",
       "status": "ready",
       "id": "role-global-payments-R0078497-0",
-      "resumeUrl": "resumes/ShoaibShaikhGlobalPayments.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhGlobalPayments.pdf",
+      "coverLetterAvailable": true
     },
     {
       "company": "CMiC",

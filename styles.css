@@ -9,3 +9,12 @@
 .job-tag.referralStatus{background:#e3f3ef;color:#185b4e}
 .job-tag.documentStatus,.job-tag.verificationStatus{background:#fff1d8;color:#74511c}
 .next-row .job-tag{margin-top:.25rem}
+
+/* Private cover letters: compact setup controls and a separate mobile row. */
+.cover-setup{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem 1.15rem;margin:0 0 .75rem;padding:.7rem .8rem;border:1px solid var(--line);border-radius:12px;background:#faf8ff;color:var(--ink)}
+.cover-setup p{margin:.05rem 0;font-size:.8rem;color:var(--muted);line-height:1.45}
+.cover-setup small{font-size:.74rem;color:var(--muted)}
+.cover-setup-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem}
+.cover-row{min-width:0}
+.cover-row .link-btn{white-space:normal;text-align:left}
+@media(max-width:700px){.cover-setup{align-items:stretch}.cover-setup-actions{width:100%}}
