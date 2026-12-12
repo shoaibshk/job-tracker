@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:07:19.812Z",
+  "updatedAt": "2026-12-12T14:10:09.001Z",
   "jobs": [
     {
       "id": "td-R_1524512",
@@ -14,12 +14,12 @@
       "discoveredAt": "2026-12-12",
       "fit": 76,
       "track": "Tech delivery / PMO",
-      "documentStatus": "pending",
       "verificationStatus": "verified",
-      "status": "queued",
+      "status": "ready",
       "deadline": "2026-12-16",
       "requisitionId": "R_1524512",
-      "referralStatus": "potential"
+      "referralStatus": "potential",
+      "resumeUrl": "resumes/ShoaibShaikhTD.pdf"
     },
     {
       "id": "staples-78588",
@@ -51,10 +51,10 @@
       "discoveredAt": "2026-12-12",
       "fit": 77,
       "track": "Tech delivery / PMO",
-      "documentStatus": "pending",
       "verificationStatus": "verified",
-      "status": "queued",
-      "requisitionId": "1831"
+      "status": "ready",
+      "requisitionId": "1831",
+      "resumeUrl": "resumes/ShoaibShaikhMitacs.pdf"
     },
     {
       "id": "playbook-4500502713",
@@ -68,9 +68,9 @@
       "discoveredAt": "2026-12-12",
       "fit": 82,
       "track": "Print & production",
-      "documentStatus": "pending",
       "verificationStatus": "verified",
-      "status": "queued"
+      "status": "ready",
+      "resumeUrl": "resumes/ShoaibShaikhPlaybookCo.pdf"
     },
     {
       "id": "alphapoly-4500538338",
@@ -100,10 +100,10 @@
       "discoveredAt": "2026-12-12",
       "fit": 77,
       "track": "Print & production",
-      "documentStatus": "pending",
       "verificationStatus": "verified",
-      "status": "queued",
-      "requisitionId": "236"
+      "status": "ready",
+      "requisitionId": "236",
+      "resumeUrl": "resumes/ShoaibShaikhGreenhouse.pdf"
     },
     {
       "id": "citi-261015017",
