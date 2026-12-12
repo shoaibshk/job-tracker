@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T22:01:14.841Z",
+  "updatedAt": "2026-12-12T22:02:06.565Z",
   "jobs": [
     {
       "id": "staples-77943",
@@ -15,10 +15,10 @@
       "track": "Print & production",
       "fit": 87,
       "verificationStatus": "verified",
-      "documentStatus": "pending",
-      "status": "queued",
+      "status": "ready",
       "requisitionId": "77943",
-      "referralStatus": "potential"
+      "referralStatus": "potential",
+      "resumeUrl": "resumes/ShoaibShaikhStaplesCanadaProductDevelopment.pdf"
     },
     {
       "id": "alectra-880",
