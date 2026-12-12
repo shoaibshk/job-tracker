@@ -1,26 +1,22 @@
-const {test}=require('node:test');
-const assert=require('node:assert/strict');
-const Cover=require('../cover-letters.js');
-const M=require('../model.js');
-const bytes=Buffer.from('%PDF-1.4\n%%EOF\n');
-const letter={jobId:'test-job-123',filename:'Cover Letter.pdf',pdfBase64:bytes.toString('base64')};
-const bundle=(...letters)=>({schemaVersion:1,letters});
-test('imports bytes locally and preserves exact job IDs',async()=>{
-  const [a,b]=Cover.parse(bundle(letter,{...letter,jobId:'Test-Job-123'}));
-  assert.notEqual(a.jobId,b.jobId);
-  assert.equal(a.pdf.type,'application/pdf');
-  assert.deepEqual(Buffer.from(await a.pdf.arrayBuffer()),bytes);
+const {test}=require("node:test");
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const M=require("../model.js");
+const data=M.dataset(require("../jobs.json"));
+test("direct cover-letter PDFs are mapped to exact tracker IDs",()=>{
+ const rows=data.jobs.filter(j=>j.coverLetterUrl);
+ assert.ok(rows.length>=50);
+ assert.equal(new Set(rows.map(j=>j.coverLetterUrl)).size,rows.length);
+ for(const j of rows){
+  assert.equal(j.coverLetterUrl,"cover-letters/"+j.id+".pdf");
+  const buffer=fs.readFileSync(path.join(__dirname,"..",j.coverLetterUrl));
+  assert.equal(buffer.subarray(0,5).toString(),"%PDF-");
+ }
 });
-test('rejects duplicates, unsafe names, invalid data and unknown versions',()=>{
-  assert.throws(()=>Cover.parse(bundle(letter,letter)));
-  assert.throws(()=>Cover.parse(bundle({...letter,filename:'../letter.pdf'})));
-  assert.throws(()=>Cover.parse(bundle({...letter,pdfBase64:'YWFhYWFhYWFh'})));
-  assert.throws(()=>Cover.parse({schemaVersion:2,letters:[letter]}));
-});
-test('public row metadata only reads the availability boolean',()=>{
-  const row=M.record({id:'k',company:'Employer',role:'Role',status:'skipped',coverLetterAvailable:true,pdfBase64:letter.pdfBase64,coverLetterUrl:'private'});
-  assert.equal(row.coverLetterAvailable,true);
-  assert.equal(row.status,'skipped');
-  assert.equal(row.pdfBase64,undefined);
-  assert.equal(row.coverLetterUrl,undefined);
+test("cover-letter links reject traversal, external paths and wrong IDs",()=>{
+ const base={id:"job-1",company:"Test",role:"Role",status:"skipped"};
+ const valid=M.record({...base,coverLetterUrl:"cover-letters/job-1.pdf"});
+ assert.equal(valid.coverLetterUrl,"cover-letters/job-1.pdf");assert.equal(valid.status,"skipped");
+ for (const v of ["cover-letters/job-2.pdf","cover-letters/../job-1.pdf","https://example.com/a.pdf","javascript:alert(1)","cover-letters/job-1.pdf?x=1"])assert.equal(M.record({...base,coverLetterUrl:v}).coverLetterUrl,undefined);
 });
