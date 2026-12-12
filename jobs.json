@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T21:59:48.399Z",
+  "updatedAt": "2026-12-12T22:00:36.289Z",
   "jobs": [
+    {
+      "id": "alectra-880",
+      "company": "Alectra Utilities",
+      "role": "Coordinator, Program Planning & Analysis (Non-Union)",
+      "url": "https://jobs.dayforcehcm.com/en-US/alectra/CANDIDATEPORTAL/jobs/6243",
+      "postedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "deadline": "2027-01-03T23:59:00-05:00",
+      "location": "Markham or Brampton, ON",
+      "workArrangement": "Hybrid; 35 hours/week",
+      "pay": "CAD $90,192–$112,740 base",
+      "track": "Tech delivery / PMO",
+      "fit": 85,
+      "verificationStatus": "verified",
+      "documentStatus": "awaiting_confirmation",
+      "status": "queued",
+      "requisitionId": "880"
+    },
     {
       "id": "marsh-R_373651",
       "company": "Marsh",
