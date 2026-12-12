@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:10:09.001Z",
+  "updatedAt": "2026-12-12T16:46:37.603Z",
   "jobs": [
     {
       "id": "td-R_1524512",
@@ -33,11 +33,11 @@
       "discoveredAt": "2026-12-12",
       "fit": 81,
       "track": "Print & production",
-      "documentStatus": "awaiting_confirmation",
       "verificationStatus": "verified",
-      "status": "queued",
+      "status": "ready",
       "requisitionId": "78588",
-      "referralStatus": "potential"
+      "referralStatus": "potential",
+      "resumeUrl": "resumes/ShoaibShaikhStaplesCanada.pdf"
     },
     {
       "id": "mitacs-1831",
