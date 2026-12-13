@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T22:02:06.565Z",
+  "updatedAt": "2026-12-13T02:05:38.304Z",
   "jobs": [
     {
       "id": "staples-77943",
@@ -888,6 +888,24 @@
       "submitted": true,
       "url": "",
       "resumeUrl": "resumes/ShoaibShaikhCuBEPackagingSolutions.pdf"
+    },
+    {
+      "id": "staples-77978",
+      "company": "Staples Canada",
+      "role": "Product Development Specialist, Staples Promotional Products",
+      "url": "https://careers.staples.com/en/job/vaughan/specialiste-du-developpement-de-produits-produits-promotionnels-staples/44412/103788082368",
+      "track": "Print & production",
+      "status": "queued",
+      "location": "Vaughan, ON",
+      "workArrangement": "On-site",
+      "pay": "CAD $50,000–$72,000; confirm $55,000+ base",
+      "postedAt": "2026-11-25",
+      "discoveredAt": "2026-12-12",
+      "requisitionId": "77978",
+      "fit": 86,
+      "referralStatus": "potential",
+      "verificationStatus": "unverified",
+      "documentStatus": "pending"
     }
   ]
 }
