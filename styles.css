@@ -29,3 +29,7 @@
  .quick-tools .filters select{width:auto;max-width:145px}
  .quick-tools .filters button{min-height:36px}
 }
+
+@media(max-width:620px){
+ .jobs thead{width:1px;margin:-1px;white-space:nowrap;clip:rect(0,0,0,0)}
+}
