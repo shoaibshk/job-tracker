@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T02:15:23.122Z",
+  "updatedAt": "2026-12-13T13:57:28.522Z",
   "jobs": [
     {
       "id": "staples-77943",
@@ -451,7 +451,7 @@
       "status": "ready",
       "resumeUrl": "resumes/ShoaibShaikhOpendoor.pdf",
       "location": "Toronto, ON",
-      "pay": "CAD $62,400–$78,000/yr posted; hourly part-time, confirm actual annual pay and hours",
+      "pay": "CAD $62,400–$78,000 per year, salaried full-time (employer posting)",
       "workArrangement": "In office Monday, Tuesday, Thursday and Friday",
       "fit": 90,
       "coverLetterUrl": "cover-letters/opendoor-ec246d08.pdf"
@@ -477,13 +477,14 @@
       "role": "Intermediate Project Control Coordinator (PCO)",
       "url": "https://ca.linkedin.com/jobs/view/intermediate-project-control-coordinator-pco-at-cgi-4494672153",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhCGIIntermediatePCO.pdf",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid, at least 2 office days per week",
       "pay": "CAD $50,000–$95,000 (confirm $55,000+ base)",
       "fit": 88,
-      "coverLetterUrl": "cover-letters/cgi-linkedin-4494672153.pdf"
+      "coverLetterUrl": "cover-letters/cgi-linkedin-4494672153.pdf",
+      "submitted": true
     },
     {
       "id": "edelman-JR103799",
@@ -532,20 +533,22 @@
       "role": "Implementation Specialist, Housing",
       "url": "https://jobs.ashbyhq.com/eliseai/1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
       "track": "AI adoption",
-      "status": "ready",
+      "status": "applied",
       "id": "ashby-1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
       "resumeUrl": "resumes/ShoaibShaikhEliseAI.pdf",
-      "coverLetterUrl": "cover-letters/ashby-1f59c180-e4e0-4c35-a5e8-37eff6fa4910.pdf"
+      "coverLetterUrl": "cover-letters/ashby-1f59c180-e4e0-4c35-a5e8-37eff6fa4910.pdf",
+      "submitted": true
     },
     {
       "company": "Paymentus",
       "role": "Client Implementation Specialist",
       "url": "https://ca.linkedin.com/jobs/view/client-implementation-specialist-at-paymentus-4492211038",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "id": "linkedin-4492211038",
       "resumeUrl": "resumes/ShoaibShaikhPaymentus.pdf",
-      "coverLetterUrl": "cover-letters/linkedin-4492211038.pdf"
+      "coverLetterUrl": "cover-letters/linkedin-4492211038.pdf",
+      "submitted": true
     },
     {
       "company": "PCL Graphics",
@@ -612,10 +615,11 @@
       "role": "Implementation Consultant",
       "url": "https://job-boards.greenhouse.io/upshop/jobs/5223884007",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "id": "role-upshop-5223884007",
       "resumeUrl": "resumes/ShoaibShaikhUpshop.pdf",
-      "coverLetterUrl": "cover-letters/role-upshop-5223884007.pdf"
+      "coverLetterUrl": "cover-letters/role-upshop-5223884007.pdf",
+      "submitted": true
     },
     {
       "company": "Greenfield Global",
@@ -632,10 +636,11 @@
       "role": "Analyst, Restaurant & Digital Technology Operations",
       "url": "https://ca.indeed.com/viewjob?jk=e403efc665f24558",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "id": "indeed-e403efc665f24558",
       "resumeUrl": "resumes/ShoaibShaikhFoodtastic.pdf",
-      "coverLetterUrl": "cover-letters/indeed-e403efc665f24558.pdf"
+      "coverLetterUrl": "cover-letters/indeed-e403efc665f24558.pdf",
+      "submitted": true
     },
     {
       "company": "Loblaw",
@@ -652,10 +657,11 @@
       "role": "Project Control Officer",
       "url": "https://jobs.scotiabank.com/job/Toronto-Project-Control-Officer-ON-M5H-1H1/608510417/",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "id": "role-scotiabank-608510417",
       "resumeUrl": "resumes/ShoaibShaikhScotiabank.pdf",
-      "coverLetterUrl": "cover-letters/role-scotiabank-608510417.pdf"
+      "coverLetterUrl": "cover-letters/role-scotiabank-608510417.pdf",
+      "submitted": true
     },
     {
       "company": "Spin Master",
@@ -672,20 +678,22 @@
       "role": "Application Business Analyst",
       "url": "https://jobs.dayforcehcm.com/en-US/firstnational/CANDIDATEPORTAL/jobs/27074",
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "id": "role-first-national-application-business-analyst",
       "resumeUrl": "resumes/ShoaibShaikhFirstNational.pdf",
-      "coverLetterUrl": "cover-letters/role-first-national-application-business-analyst.pdf"
+      "coverLetterUrl": "cover-letters/role-first-national-application-business-analyst.pdf",
+      "submitted": true
     },
     {
       "company": "Impact Coaches",
       "role": "Project Manager, Client Programs & Delivery",
       "url": "https://ca.linkedin.com/jobs/view/project-manager-at-impact-coaches-inc-4496645950",
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "id": "role-impact-coaches-ject-manager-at-impact-coaches-inc-4496645950",
       "resumeUrl": "resumes/ShoaibShaikhImpactCoaches.pdf",
-      "coverLetterUrl": "cover-letters/role-impact-coaches-ject-manager-at-impact-coaches-inc-4496645950.pdf"
+      "coverLetterUrl": "cover-letters/role-impact-coaches-ject-manager-at-impact-coaches-inc-4496645950.pdf",
+      "submitted": true
     },
     {
       "company": "Agilus",
@@ -702,10 +710,11 @@
       "role": "Production Supervisor, Afternoon Shift",
       "url": "https://ca.indeed.com/viewjob?jk=fb7d9826f445af56",
       "track": "Print & production",
-      "status": "ready",
+      "status": "applied",
       "id": "role-bdprint-fb7d9826f445af56",
       "resumeUrl": "resumes/ShoaibShaikhBDPrint.pdf",
-      "coverLetterUrl": "cover-letters/role-bdprint-fb7d9826f445af56.pdf"
+      "coverLetterUrl": "cover-letters/role-bdprint-fb7d9826f445af56.pdf",
+      "submitted": true
     },
     {
       "company": "Simon-Kucher",
@@ -742,9 +751,10 @@
       "role": "DBA Project Coordinator",
       "url": "https://ca.indeed.com/viewjob?jk=c65e5f8e0e04ccbe",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "id": "role-cmic-c65e5f8e0e04ccbe",
-      "resumeUrl": "resumes/ShoaibShaikhCMiC.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhCMiC.pdf",
+      "submitted": true
     },
     {
       "company": "Harding Display",
