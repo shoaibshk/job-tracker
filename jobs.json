@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T02:05:38.304Z",
+  "updatedAt": "2026-12-13T02:14:49.077Z",
   "jobs": [
     {
       "id": "staples-77943",
@@ -144,7 +144,8 @@
       "documentStatus": "pending",
       "verificationStatus": "unverified",
       "status": "queued",
-      "coverLetterUrl": "cover-letters/alphapoly-4500538338.pdf"
+      "coverLetterUrl": "cover-letters/alphapoly-4500538338.pdf",
+      "resumeUrl": "resumes/ShoaibShaikhAlphaPolyhapoly4500538338.pdf"
     },
     {
       "id": "greenhouse-supply-chain-planner-236",
@@ -905,7 +906,8 @@
       "fit": 86,
       "referralStatus": "potential",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "resumeUrl": "resumes/ShoaibShaikhStaplesCanada77978.pdf"
     }
   ]
 }
