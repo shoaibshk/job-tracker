@@ -1,0 +1,36 @@
+name: Sync application status
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: 'Paste the status command copied from the tracker'
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  sync:
+    if: ${{ github.repository == 'shoaibshk/job-tracker' && github.ref == 'refs/heads/main' && github.actor_id == '29228803' && github.triggering_actor == 'shoaibshk' && github.event.sender.id == 29228803 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Update the exact published job
+        env:
+          TRACKER_COMMAND: ${{ inputs.command }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main --quiet
+            git reset --hard origin/main --quiet
+            python3 scripts/sync_application.py jobs.json
+            git diff --quiet -- jobs.json && exit 0
+            git add -- jobs.json
+            git commit -m "Sync application status"
+            git push origin HEAD:main && exit 0
+            sleep 2
+          done
+          exit 1

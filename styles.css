@@ -11,3 +11,21 @@
 .next-row .job-tag{margin-top:.25rem}
 
 /* Private cover letters: compact setup controls and a separate mobile row. */
+
+/* Keep the active view and quick search in reach on long lists. */
+.quick-tools{position:sticky;top:0;z-index:3;padding:10px 0 3px;background:#fff;border-bottom:1px solid var(--line)}
+.quick-tools .filters{margin:8px 0}
+.job-views{display:flex;gap:6px;flex-wrap:wrap}
+.job-views button{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;background:#fbfaff;border:1px solid var(--line);border-radius:9px;color:var(--ink);font:inherit;font-weight:650;cursor:pointer}
+.job-views button[aria-pressed=true]{background:#eee8ff;border-color:#c9b9fa;color:#4926a0}
+.job-views span{padding:1px 6px;border-radius:999px;background:#eae5f6;font-size:.78rem}
+.mark-applied{min-height:34px;white-space:normal}
+.sync-body{padding:4px 20px 14px}
+.sync-body label{display:grid;gap:6px}
+.sync-body input{width:100%;font-family:monospace}
+@media(max-width:600px){
+ .quick-tools .search{flex-basis:100%}
+ .quick-tools .filters{gap:4px}
+ .quick-tools .filters select{width:auto;max-width:145px}
+ .quick-tools .filters button{min-height:36px}
+}

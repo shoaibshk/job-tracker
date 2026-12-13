@@ -43,3 +43,10 @@ node --test tests/*.test.cjs
 ```
 
 Open http://localhost:8000/ in a browser. No install or build step is required.
+
+## Quick job views and status sync
+
+- **Active** starts with Ready jobs, then Queued. Within each group the newest verified publication comes first. **Applied** includes every recorded submission, including later outcomes. **All jobs** preserves access to closed and skipped roles. Press `/` to focus search or bookmark `#active`, `#applied`, or `#all`.
+- On a published role, select **Mark Applied**, copy the command shown, and open GitHub. In **Sync application status**, use **Run workflow**, paste the command, and confirm. Keep the branch set to `main`. Only the repository owner's authenticated GitHub account can perform the update. The dashboard refreshes when you return and while an update is pending. **Refresh sync** checks on demand.
+- **Undo Applied** reverses changes made by this sync workflow, provided the application has not progressed to a different status. Existing job records, links, and documents are retained. The workflow never applies for jobs.
+- Draft jobs, edits made through the status dropdown or Edit dialog, and uploaded PDFs remain on that browser. The shared dashboard reads the current public jobs file from GitHub, falling back to the last Pages deployment if unavailable. No access token is stored in the browser.

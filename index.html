@@ -4,14 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A personal job-search dashboard for organizing opportunities, applications and role-specific résumés.">
 <meta name="theme-color" content="#f4f5fb"><title>Job Tracker | Application Workspace</title>
-<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=public-cover1">
-<script src="model.js?v=public-cover1" defer></script><script src="app.js?v=public-cover1" defer></script>
+<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=tracker-sync1">
+<script src="model.js?v=tracker-sync1" defer></script><script src="app.js?v=tracker-sync1" defer></script>
 </head>
 <body>
 <a class="skip" href="#workspace">Skip to tracker</a>
 <header class="mast"><div class="frame mast-inner">
   <a class="brand" href="#top"><img src="mark.svg" alt="" width="38" height="38"><span>Job Tracker<small>APPLICATION WORKSPACE</small></span></a>
-  <div class="mast-right"><span class="private"><i></i> Local workspace</span><a class="quiet-link" href="#about">About this project <span aria-hidden="true">↗</span></a></div>
+  <div class="mast-right"><span class="private"><i></i> Public tracker</span><a class="quiet-link" href="#about">About this project <span aria-hidden="true">↗</span></a></div>
 </div></header>
 <main id="top" class="frame">
 <section class="hero" aria-labelledby="welcome">
@@ -19,7 +19,7 @@
     <div class="kicker"><span></span> PERSONAL JOB SEARCH TOOL</div>
     <h1 id="welcome">Welcome to<br>the <em>tracker.</em></h1>
     <p>See what’s ready to apply for, what you’ve submitted, and which résumé goes with each role.</p>
-    <div class="hero-actions"><a class="btn primary" href="#workspace">Explore the tracker <span aria-hidden="true">↓</span></a><button type="button" class="btn soft" data-add>Add a job <span aria-hidden="true">+</span></button></div>
+    <div class="hero-actions"><a class="btn primary" href="#workspace">Open active jobs <span aria-hidden="true">↓</span></a><button type="button" class="btn soft" data-add>Add a job <span aria-hidden="true">+</span></button></div>
   </div>
   <div class="hero-art" aria-hidden="true">
     <svg viewBox="0 0 540 390" fill="none">
@@ -52,13 +52,19 @@
  <section role="tabpanel" id="jobs-panel" aria-labelledby="jobs-tab" tabindex="0" hidden>
   <article class="surface jobs">
    <div class="panel-head"><div><div class="eyebrow">OPPORTUNITY LIST</div><h3>Jobs</h3></div><div class="tools"><button class="btn soft small" id="import" type="button">Import JSON</button><button class="btn soft small" id="export" type="button">Export JSON</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></div>
-   <div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search companies or roles" aria-label="Search companies or roles"></label><label><span class="sr-only">Filter by status</span><select id="status-filter"><option value="">All statuses</option><option value="remaining">Remaining queue</option></select></label><label><span class="sr-only">Filter by track</span><select id="track-filter"><option value="">All tracks</option></select></label></div>
+   <div class="quick-tools">
+     <div class="job-views" role="group" aria-label="Job views">
+       <button type="button" data-view="active" aria-pressed="true">Active <span id="active-count">0</span></button>
+       <button type="button" data-view="applied" aria-pressed="false">Applied <span id="applied-count">0</span></button>
+       <button type="button" data-view="all" aria-pressed="false">All jobs <span id="all-count">0</span></button>
+     </div>
+     <div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search companies or roles" aria-label="Search companies or roles"></label><label><span class="sr-only">Filter by status</span><select id="status-filter"><option value="">All statuses</option><option value="remaining">Remaining queue</option></select></label><label><span class="sr-only">Filter by track</span><select id="track-filter"><option value="">All tracks</option></select></label><button class="btn soft small" id="refresh-shared" type="button">Refresh sync</button></div></div>
    <div class="table-wrap"><table><thead><tr><th>Company</th><th>Job link</th><th>Résumé</th><th scope="col">Cover Letter</th><th>Hiring contact</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
-   <div class="table-foot"><span id="results-count"></span><span>Newest published first. Locally attached PDFs stay on this device.</span></div>
+   <div class="table-foot"><span id="results-count"></span><span>Active jobs show Ready first. Local edits and PDFs stay on this device.</span></div>
   </article>
  </section>
 </section>
-<section id="about" class="about surface defer-render" aria-labelledby="about-title"><div><div class="eyebrow">PORTFOLIO PROJECT</div><h2 id="about-title">A tool built around a real workflow.</h2><p>An AI-assisted build to organize jobs from shortlist to application. The tracker itself runs entirely in the browser; it doesn’t scrape job boards, send emails, or submit applications.</p></div><div class="about-spec"><strong>Built by <a href="https://shoaibshk.com/">Shoaib Shaikh</a></strong><span>HTML · CSS · JavaScript</span><strong>Data controls</strong><span>Local saving · JSON backup · Local PDFs</span></div></section>
+<section id="about" class="about surface defer-render" aria-labelledby="about-title"><div><div class="eyebrow">PORTFOLIO PROJECT</div><h2 id="about-title">A tool built around a real workflow.</h2><p>An AI-assisted build to organize jobs from shortlist to application. The tracker itself runs entirely in the browser; it doesn’t scrape job boards, send emails, or submit applications.</p></div><div class="about-spec"><strong>Built by <a href="https://shoaibshk.com/">Shoaib Shaikh</a></strong><span>HTML · CSS · JavaScript</span><strong>Data controls</strong><span>Owner-confirmed status sync · JSON backup · Local PDFs</span></div></section>
 </main>
 <footer class="frame footer"><span>Job Tracker · Personal application workspace</span><button class="link-btn" type="button" id="reset">Clear local changes</button></footer>
 <dialog id="job-dialog" aria-labelledby="dialog-title">
@@ -76,6 +82,15 @@
  <p id="form-error" role="alert"></p>
  <div class="dialog-actions"><button type="button" class="btn danger" id="delete-job" hidden>Remove job</button><button type="button" class="btn soft" data-close>Cancel</button><button type="submit" class="btn primary">Save job</button></div>
 </form>
+</dialog>
+<dialog id="sync-dialog" class="sync-dialog" aria-labelledby="sync-title">
+ <div class="dialog-head"><div><div class="eyebrow">CROSS-DEVICE STATUS</div><h2 id="sync-title">Sync application status</h2></div><button type="button" class="icon-btn" id="close-sync" aria-label="Close dialog">×</button></div>
+ <div class="sync-body">
+  <p id="sync-job"></p><p id="sync-choice">Copy the command, open GitHub and choose <strong>Run workflow</strong>. Paste it into the command field, then confirm <strong>Run workflow</strong>. GitHub verifies that you own this tracker.</p>
+  <label>Job status command <input id="sync-command" type="text" readonly></label>
+  <p id="sync-help">This changes the tracker only. It does not apply for a job. When the run finishes, return here; the list refreshes automatically.</p>
+ </div>
+ <div class="dialog-actions"><button class="btn soft" id="copy-command" type="button">Copy command</button><a class="btn primary" id="open-workflow" href="https://github.com/shoaibshk/job-tracker/actions/workflows/sync-application.yml" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a></div>
 </dialog>
 <div role="status" id="toast" class="toast"></div>
 <noscript><p class="frame">Enable JavaScript to use the tracker.</p></noscript>

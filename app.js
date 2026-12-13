@@ -1,6 +1,9 @@
 "use strict";
 const M=TrackerModel,$=s=>document.querySelector(s), tabs=[...document.querySelectorAll("[role=tab]")];
 const key="shoaib-job-tracker-v2:"+location.pathname.replace(/index\.html$/,"");
+const remoteJobs="https://raw.githubusercontent.com/shoaibshk/job-tracker/main/jobs.json";
+const deployed=["shoaibshk.com","www.shoaibshk.com","shoaibshk.github.io"].includes(location.hostname)&&location.pathname.startsWith("/job-tracker");
+let view="active", awaiting=null, checking=false;
 let shared=[],over=Object.create(null),editing=null,timer,booted=false,revision="",storageOK=true;
 const blank=Object.freeze({company:"",role:"",url:"",contact:"",email:"",resumeUrl:"",status:"queued",track:M.tracks[0],localPdf:false,submitted:false});
 const colors={queued:"#b6a3f4",ready:"#724fe1",applied:"#248d7a",interview:"#2783bb",offer:"#5e6abe",rejected:"#ae5872",closed:"#80728e",skipped:"#d2cadf"};
@@ -18,6 +21,20 @@ function coverCell(j){
  const empty=node("span","—","empty");empty.setAttribute("aria-label","Cover letter not available");return empty;
 }
 const all=()=>M.effective(shared,over);
+function reconcileStatus(oldRows,newRows){
+ const previous=new Map(oldRows.map(j=>[j.id,j]));
+ let changed=false;
+ for(const j of newRows){
+   const prior=previous.get(j.id), local=over[j.id];
+   if(!local||!(j.trackerSyncedAt||(prior&&prior.trackerSyncPreviousStatus&&!j.trackerSyncPreviousStatus))) continue;
+   if(Object.hasOwn(local,"status")||Object.hasOwn(local,"submitted")){
+      delete local.status;delete local.submitted;
+      if(!Object.keys(local).length)delete over[j.id];
+      changed=true;
+   }
+ }
+ if(changed)saveLocal();
+}
 function persist(job){const delta=M.patch(shared.find(j=>j.id===job.id),job);if(Object.keys(delta).length)over[job.id]=delta;else delete over[job.id];return saveLocal();}
 function anchor(name,href){const a=node("a",name);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a;}
 const dateOnly=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"});
@@ -51,10 +68,28 @@ function selectTab(id,focus=false){
   if(id==="jobs")renderTable();
   const pane=$("#"+id+"-panel");pane.classList.remove("reveal");requestAnimationFrame(()=>pane.classList.add("reveal"));
 }
-function jump(status){$("#search").value="";$("#status-filter").value=status;$("#track-filter").value="";selectTab("jobs",true);$("#workspace").scrollIntoView({block:"start"});}
+function setView(next,updateHash=true){
+ view=next;
+ $("#status-filter").value="";
+ for(const el of document.querySelectorAll("[data-view]"))el.setAttribute("aria-pressed",String(el.dataset.view===next));
+ for(const option of $("#status-filter").options)option.hidden=!!option.value&&(next==="active"?!["queued","ready","remaining"].includes(option.value):next==="applied"?["queued","ready","remaining","skipped"].includes(option.value):false);
+ if(updateHash)history.replaceState(null,"","#"+view);
+ renderTable();
+}
+for(const el of document.querySelectorAll("[data-view]"))el.onclick=()=>setView(el.dataset.view);
+function jump(status){
+ $("#search").value="";$("#track-filter").value="";
+ selectTab("jobs",true);
+ setView(status==="submitted"||status==="applied"?"applied":M.remaining.has(status)||status==="remaining"?"active":"all");
+ $("#status-filter").value=status==="submitted"?"":status;
+ renderTable();$("#workspace").scrollIntoView({block:"start"});
+}
 function render(){
   const jobs=all(), t=M.totals(jobs);
   $("#tab-count").textContent=t.total;
+  $("#active-count").textContent=jobs.filter(j=>M.inView(j,"active")).length;
+  $("#applied-count").textContent=t.applied;
+  $("#all-count").textContent=t.total;
   const tiles=[["Tracked jobs",t.total,"All records","▦",""],["Applied",t.applied,"Confirmed submissions","↗","submitted"],["Remaining",t.remaining,t.status.queued+" queued · "+t.status.ready+" ready","→","remaining"]];
   $("#metric-grid").replaceChildren(...tiles.map(([name,n,note,icon,status])=>{const b=node("button",null,"metric");b.type="button";const i=node("span",icon,"mi");i.setAttribute("aria-hidden","true");b.append(node("b",n),node("strong",name),node("small",note),i);b.onclick=()=>jump(status);return b;}));
   let offset=0;const stops=[];
@@ -77,7 +112,8 @@ function resumeCell(j){
 }
 function renderTable(){
  const active=document.activeElement?.dataset?.jobstatus;
- const rows=all().filter(j=>M.matches(j,$("#search").value,shortStatus(),$("#track-filter").value)).sort(M.freshness);
+ const jobs=all(), scope=jobs.filter(j=>M.inView(j,view));
+ const rows=scope.filter(j=>M.matches(j,$("#search").value,shortStatus(),$("#track-filter").value)).sort(M.viewSort(view));
  const els=rows.map(j=>{
    const tr=node("tr");tr.dataset.jobid=j.id;
    const company=node("div",null,"company"),cn=node("div");
@@ -93,11 +129,20 @@ function renderTable(){
    for(const [s,l] of Object.entries(M.states))sel.add(new Option(l,s));sel.value=j.status;
    sel.onchange=()=>{const ok=persist({...j,...M.change(j,sel.value)});render();if(ok)tell(j.company+" status saved on this device.");};
    const edit=button("Edit",()=>openForm(j),"icon-btn");edit.setAttribute("aria-label","Edit "+j.company+" "+j.role);controls.append(sel,edit);
+   const pub=shared.find(x=>x.id===j.id);
+   if(pub&&M.inView(pub,"active")) {
+      const mark=button(awaiting?.id===j.id?"Sync pending":"Mark Applied",()=>openSync(pub,"apply"),"btn soft small mark-applied");
+      mark.setAttribute("aria-label","Mark Applied: "+j.company+" "+j.role);controls.prepend(mark);
+   } else if(pub?.status==="applied"&&pub.trackerSyncPreviousStatus) {
+      controls.prepend(button("Undo Applied",()=>openSync(pub,"undo"),"btn soft small mark-applied"));
+   } else if(!pub&&M.inView(j,"active")) {
+      controls.prepend(button("Mark Applied locally",()=>{persist({...j,...M.change(j,"applied")});render();tell("Moved to Applied on this browser.");},"btn soft small mark-applied"));
+   }
    tr.append(cell("Company",company),cell("Job link",role),cell("Résumé",resumeCell(j)),cell("Cover Letter",coverCell(j)),cell("Hiring contact",contact),cell("Status",controls));return tr;
  });
  if(!els.length){const tr=node("tr"),td=node("td","No jobs match these filters.","empty");td.colSpan=6;tr.append(td);els.push(tr);}
  $("#rows").replaceChildren(...els);
- $("#results-count").textContent="Showing "+rows.length+" of "+all().length+" jobs";
+ $("#results-count").textContent="Showing "+rows.length+" of "+scope.length+" jobs in this view";
  if(active)document.querySelector('[data-jobstatus="'+CSS.escape(active)+'"]')?.focus();
 }
 let dbPromise;
@@ -108,6 +153,31 @@ function db(){
 async function pdfOp(mode,op){const d=await db();return new Promise((ok,no)=>{const t=d.transaction("files",mode),q=op(t.objectStore("files"));t.oncomplete=()=>ok(q.result);t.onabort=t.onerror=()=>no(t.error);});}
 function download(blob,name){const u=URL.createObjectURL(blob),a=node("a");a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);}
 async function readPdf(j){try{const f=await pdfOp("readonly",x=>x.get(j.id));if(!f)throw Error();download(f,f.name||"Resume.pdf");}catch{tell("Local PDF not found. Attach it again from Edit.");}}
+const syncDialog=$("#sync-dialog");
+function openSync(job,action) {
+ const undo=action==="undo";
+ $("#sync-title").textContent=undo?"Undo Applied across devices":"Mark Applied across devices";
+ $("#sync-job").textContent=job.company+" · "+job.role;
+ $("#sync-command").value=action+":"+job.id;
+ syncDialog.dataset.id=job.id;syncDialog.dataset.action=action;
+ syncDialog.showModal();
+}
+$("#close-sync").onclick=()=>syncDialog.close();
+$("#copy-command").onclick=async()=>{
+ const field=$("#sync-command");field.focus();field.select();
+ try{await navigator.clipboard.writeText(field.value);tell("Command copied.");}
+ catch{tell("Command selected. Copy it before opening GitHub.");}
+};
+$("#open-workflow").onclick=()=>{
+ awaiting={id:syncDialog.dataset.id,action:syncDialog.dataset.action,until:Date.now()+180000};
+ syncDialog.close();renderTable();setTimeout(()=>refresh(true),4000);
+};
+$("#refresh-shared").onclick=()=>refresh(false);
+window.addEventListener("focus",()=>{if(booted)refresh(true);});
+document.addEventListener("keydown",e=>{
+ if(e.key!=="/"||e.metaKey||e.ctrlKey||e.altKey||e.target.matches("input,select,textarea,[contenteditable]")||document.querySelector("dialog[open]"))return;
+ e.preventDefault();selectTab("jobs");$("#search").focus();
+});
 const dialog=$("#job-dialog"),form=$("#job-form"),field=n=>form.elements.namedItem(n);
 function openForm(j){
  if(!booted){tell("Loading the tracker. Try again in a moment.");return;}
@@ -133,7 +203,7 @@ form.onsubmit=async e=>{
   }else if(field("clearFile").checked){await pdfOp("readwrite",x=>x.delete(id));localPdf=false;}
   const job=M.record({...old,...data,...M.change(old,field("status").value),id,localPdf});
   if(!job)throw Error("Enter a company and a role title.");
-  const ok=persist(job);dialog.close();selectTab("jobs");$("#search").value="";$("#status-filter").value="";$("#track-filter").value="";render();$("#workspace").scrollIntoView({block:"start"});if(ok)tell("Job saved on this device.");
+  const ok=persist(job);dialog.close();selectTab("jobs");setView("all");$("#search").value="";$("#status-filter").value="";$("#track-filter").value="";render();$("#workspace").scrollIntoView({block:"start"});if(ok)tell("Job saved on this device.");
  }catch(err){$("#form-error").textContent=err.message||"Could not save. Please try again.";}
  finally{save.disabled=false;}
 };
@@ -161,15 +231,46 @@ for(const t of M.tracks){$("#track-filter").add(new Option(t,t));field("track").
 for(const s of ["#search","#status-filter","#track-filter"])$(s).addEventListener(s==="#search"?"input":"change",renderTable);
 for(const t of tabs){t.onclick=()=>selectTab(t.id.split("-")[0]);t.onkeydown=e=>{const k=e.key;if(!["ArrowLeft","ArrowRight","Home","End"].includes(k))return;e.preventDefault();const next=k==="Home"?0:k==="End"?tabs.length-1:(tabs.indexOf(t)+(k==="ArrowLeft"?-1:1)+tabs.length)%tabs.length;selectTab(tabs[next].id.split("-")[0],true);};}
 $("#view-queue").onclick=()=>jump("remaining");
+async function getPublished(){
+ const sources=deployed?[remoteJobs,"./jobs.json"]:["./jobs.json"];
+ for(const url of sources){
+   try{
+     const target=url===remoteJobs?url+"?refresh="+Math.floor(Date.now()/10000):url;
+     const response=await fetch(target,{cache:"no-store",signal:AbortSignal.timeout(5500)});
+     if(response.ok)return {data:M.dataset(await response.json()),latest:url===remoteJobs||!deployed};
+   }catch{}
+ }
+ throw Error("Couldn’t load published listings.");
+}
+async function refresh(quiet){
+ if(checking)return;
+ checking=true;$("#refresh-shared").disabled=true;
+ try{
+   const {data,latest}=await getPublished();
+   // Do not overwrite a fresher in-memory snapshot with a cached Pages deployment.
+   if(!latest&&shared.length&&revision>=data.updatedAt){if(!quiet)tell("Live GitHub sync is temporarily unavailable.");return;}
+   reconcileStatus(shared,data.jobs);
+   shared=data.jobs.map(j=>({...j,localPdf:false}));revision=data.updatedAt;
+   $("#sync-badge").textContent=latest?"Listings updated "+(revision.slice(0,10)||"recently"):"Showing last published copy";
+   if(latest&&awaiting&&shared.some(j=>j.id===awaiting.id&&(awaiting.action==="apply"?j.submitted:M.inView(j,"active")))){
+      tell(awaiting.action==="apply"?"Moved to Applied across devices.":"Moved back to Active across devices.");
+      awaiting=null;
+   }else if(!quiet)tell(latest?"Checked GitHub for shared updates.":"Live GitHub sync is temporarily unavailable.");
+   render();
+ }catch{if(!shared.length)$("#sync-badge").textContent="Published listings unavailable";if(!quiet)tell("Live GitHub sync is temporarily unavailable.");}
+ finally{
+   checking=false;$("#refresh-shared").disabled=false;
+   if(awaiting&&Date.now()>=awaiting.until){awaiting=null;render();tell("No shared change seen yet. Check the GitHub workflow result.");}
+   else if(awaiting&&quiet){clearTimeout(refresh.timer);refresh.timer=setTimeout(()=>refresh(true),8500);}
+ }
+}
 async function boot(){
  getLocal();
- try{
-  const response=await fetch("./jobs.json",{cache:"no-cache"});if(!response.ok)throw Error("Listings file unavailable");
-  const data=M.dataset(await response.json());
-  shared=data.jobs.map(j=>({...j,localPdf:false}));revision=data.updatedAt;
-  $("#sync-badge").textContent="Listings updated "+(revision.slice(0,10)||"recently");
- }catch{$("#sync-badge").textContent="Published listings unavailable";tell("Couldn’t load published listings. If previewing locally, open the tracker through a local web server.");}
- booted=true;render();
+ const target=location.hash.slice(1);
+ if(target==="overview")selectTab("overview");
+ else{selectTab("jobs");setView(["active","applied","all"].includes(target)?target:"active",false);}
+ if(["active","applied","all","overview"].includes(target))$("#workspace").scrollIntoView({block:"start"});
+ await refresh(true);booted=true;render();
  if("IntersectionObserver" in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("reveal");o.unobserve(e.target);}}));for(const d of [$("#workspace"),$("#about")])o.observe(d);}
 }
 boot();

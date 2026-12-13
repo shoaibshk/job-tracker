@@ -12,7 +12,7 @@
     try {const u=new URL(v);return ["https:","http:"].includes(u.protocol)&&!u.username&&!u.password?u.href:"";}catch{return "";}
   }
   const str=(x,n)=>typeof x==="string"?x.trim().slice(0,n):"";
-  const metadataKeys=["postedAt","repostedAt","discoveredAt","deadline","location","pay","workArrangement","fit","requisitionId","referralStatus","recruiterSignal","verificationStatus","documentStatus","applicationUrl","originalUrl","coverLetterUrl"];
+  const metadataKeys=["trackerSyncPreviousStatus","trackerSyncedAt","postedAt","repostedAt","discoveredAt","deadline","location","pay","workArrangement","fit","requisitionId","referralStatus","recruiterSignal","verificationStatus","documentStatus","applicationUrl","originalUrl","coverLetterUrl"];
   const allowed=(value,list)=>list.includes(value)?value:"";
   function date(value){
     if(typeof value!=="string")return "";
@@ -23,8 +23,9 @@
   }
   function metadata(v){
     const m={};
+    if (remaining.has(v.trackerSyncPreviousStatus)) m.trackerSyncPreviousStatus=v.trackerSyncPreviousStatus;
     if(typeof v.coverLetterUrl==="string"&&typeof v.id==="string"&&v.coverLetterUrl==="cover-letters/"+v.id+".pdf"&&/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$/.test(v.id))m.coverLetterUrl=v.coverLetterUrl;
-    for(const k of ["postedAt","repostedAt","discoveredAt","deadline"]){const d=date(v[k]);if(d)m[k]=d;}
+    for(const k of ["postedAt","repostedAt","discoveredAt","deadline","trackerSyncedAt"]){const d=date(v[k]);if(d)m[k]=d;}
     for(const [k,n] of [["location",120],["pay",180],["workArrangement",150],["requisitionId",100]]){const x=str(v[k],n);if(x)m[k]=x;}
     if(Number.isFinite(v.fit)&&v.fit>=0&&v.fit<=100)m.fit=v.fit;
     for(const [k,values] of [
@@ -79,6 +80,8 @@
     if(!shared)return {...job};
     return Object.fromEntries(Object.entries(job).filter(([k,v])=>k!=="id"&&shared[k]!==v));
   }
-  const api={states,tracks,remaining,url,record,dataset,effective,totals,matches,change,patch,freshness,readyForNext,metadataKeys};
+  const inView=(j,view)=>view==="active"?remaining.has(j.status)&&!j.submitted:view==="applied"?j.submitted:true;
+  const viewSort=(view)=>(a,b)=>(view==="active"?(Number(b.status==="ready")-Number(a.status==="ready")):0)||freshness(a,b);
+  const api={inView,viewSort,states,tracks,remaining,url,record,dataset,effective,totals,matches,change,patch,freshness,readyForNext,metadataKeys};
   if(typeof module!=="undefined") module.exports=api;else root.TrackerModel=api;
 })(globalThis);
