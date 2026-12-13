@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T13:58:34.901Z",
+  "updatedAt": "2026-12-13T21:59:19.471Z",
   "jobs": [
+    {
+      "id": "livenation-JR-94603",
+      "company": "Live Nation Entertainment",
+      "role": "Partnership Activation Coordinator",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Toronto-ON/Partnership-Activation-Coordinator_JR-94603",
+      "status": "queued",
+      "track": "Print & production",
+      "location": "Toronto, ON",
+      "workArrangement": "Full-time; on-site event work, evenings/weekends/holidays, and extended national travel as needed",
+      "pay": "CAD $62,000–$67,000 expected compensation; confirm base",
+      "fit": 81,
+      "postedAt": "2026-12-11",
+      "discoveredAt": "2026-12-13",
+      "verificationStatus": "verified",
+      "documentStatus": "pending",
+      "requisitionId": "JR-94603"
+    },
     {
       "id": "crosscheck-4501398374",
       "company": "Crosscheck Staffing",
@@ -451,7 +468,7 @@
       "role": "Project Coordinator, Major Civils",
       "url": "https://jobs.aecon.com/ONxpress/job/Toronto-Project-Coordinator-ON/607866817/",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "closed",
       "resumeUrl": "resumes/ShoaibShaikhONxpress.pdf",
       "location": "Toronto, ON",
       "pay": "CAD $70,000–$85,000",
