@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T21:59:19.471Z",
+  "updatedAt": "2026-12-13T22:00:18.018Z",
   "jobs": [
     {
       "id": "livenation-JR-94603",
       "company": "Live Nation Entertainment",
       "role": "Partnership Activation Coordinator",
       "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Toronto-ON/Partnership-Activation-Coordinator_JR-94603",
-      "status": "queued",
+      "status": "ready",
       "track": "Print & production",
       "location": "Toronto, ON",
       "workArrangement": "Full-time; on-site event work, evenings/weekends/holidays, and extended national travel as needed",
@@ -16,8 +16,8 @@
       "postedAt": "2026-12-11",
       "discoveredAt": "2026-12-13",
       "verificationStatus": "verified",
-      "documentStatus": "pending",
-      "requisitionId": "JR-94603"
+      "requisitionId": "JR-94603",
+      "resumeUrl": "resumes/ShoaibShaikhResumeLiveNation.pdf"
     },
     {
       "id": "crosscheck-4501398374",
