@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T13:57:28.522Z",
+  "updatedAt": "2026-12-13T13:58:34.901Z",
   "jobs": [
+    {
+      "id": "crosscheck-4501398374",
+      "company": "Crosscheck Staffing",
+      "role": "ERP Project Coordinator / Junior Project Manager",
+      "url": "https://ca.linkedin.com/jobs/view/erp-project-coordinator-junior-project-manager-at-crosscheck-staffing-4501398374",
+      "status": "queued",
+      "track": "Tech delivery / PMO",
+      "location": "Toronto, ON",
+      "workArrangement": "Hybrid; about 1 week on site per month; 40 hours/week; 5+ month contract",
+      "pay": "Base not disclosed; confirm CAD $55,000+ annualized",
+      "fit": 74,
+      "postedAt": "2026-12-11",
+      "discoveredAt": "2026-12-13",
+      "verificationStatus": "unverified",
+      "documentStatus": "awaiting_confirmation"
+    },
     {
       "id": "staples-77943",
       "company": "Staples Canada",
