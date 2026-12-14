@@ -1,14 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:02:00.310Z",
+  "updatedAt": "2026-12-14T21:58:31.190Z",
   "jobs": [
+    {
+      "id": "td-R_1523461",
+      "company": "TD Securities",
+      "role": "Business Management Analyst III",
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "location": "Toronto, ON",
+      "workArrangement": "Office focused; full-time (37.5 hours/week)",
+      "pay": "CAD $69,700–$98,400 base; discretionary variable compensation separate",
+      "fit": 92,
+      "requisitionId": "R_1523461",
+      "postedAt": "2026-12-14",
+      "deadline": "2026-12-31",
+      "discoveredAt": "2026-12-14",
+      "verificationStatus": "verified",
+      "referralStatus": "potential",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Business-Management-Analyst-III_R_1523461",
+      "resumeUrl": "resumes/ShoaibShaikhResumeTDBusinessManagementAnalyst.pdf"
+    },
     {
       "id": "namoji-ef531b48aaa0e39f",
       "company": "Namoji",
       "role": "Print Project Coordinator",
       "url": "https://ca.indeed.com/viewjob?jk=ef531b48aaa0e39f",
       "track": "Print & production",
-      "status": "ready",
+      "status": "applied",
       "location": "Concord, ON",
       "workArrangement": "On-site; permanent, full-time",
       "pay": "CAD $50,000–$70,000/year; confirm base is at least $55,000",
@@ -16,7 +35,8 @@
       "postedAt": "2026-12-13T16:38:22.317Z",
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeNamoji.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeNamoji.pdf",
+      "submitted": true
     },
     {
       "id": "deloitte-136165",
