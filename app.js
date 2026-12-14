@@ -1,5 +1,22 @@
 "use strict";
 const M=TrackerModel,$=s=>document.querySelector(s), tabs=[...document.querySelectorAll("[role=tab]")];
+// Controls may wrap after resizing or as view counts change.
+const workspace=$("#workspace"), workspaceNav=workspace.querySelector(".tabbar"),
+      quickTools=workspace.querySelector(".quick-tools");
+function measurePinnedControls(){
+ const navHeight=workspaceNav.getBoundingClientRect().height,
+       controlsHeight=quickTools.getBoundingClientRect().height;
+ workspace.style.setProperty("--tracker-nav-height",navHeight+"px");
+ workspace.style.setProperty("--tracker-controls-height",controlsHeight+"px");
+}
+if(typeof ResizeObserver!=="undefined"){
+ const pinnedObserver=new ResizeObserver(measurePinnedControls);
+ pinnedObserver.observe(workspaceNav);
+ pinnedObserver.observe(quickTools);
+}else{
+ addEventListener("resize",measurePinnedControls);
+}
+measurePinnedControls();
 const key="shoaib-job-tracker-v2:"+location.pathname.replace(/index\.html$/,"");
 const remoteJobs="https://raw.githubusercontent.com/shoaibshk/job-tracker/main/jobs.json";
 const deployed=["shoaibshk.com","www.shoaibshk.com","shoaibshk.github.io"].includes(location.hostname)&&location.pathname.startsWith("/job-tracker");
@@ -66,6 +83,7 @@ function shortStatus(){return $("#status-filter").value;}
 function selectTab(id,focus=false){
   for(const t of tabs){const on=t.id===id+"-tab";t.setAttribute("aria-selected",String(on));t.tabIndex=on?0:-1;document.getElementById(t.getAttribute("aria-controls")).hidden=!on;if(on&&focus)t.focus();}
   if(id==="jobs")renderTable();
+  measurePinnedControls();
   const pane=$("#"+id+"-panel");pane.classList.remove("reveal");requestAnimationFrame(()=>pane.classList.add("reveal"));
 }
 function setView(next,updateHash=true){
