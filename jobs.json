@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:00:43.467Z",
+  "updatedAt": "2026-12-14T14:02:00.310Z",
   "jobs": [
     {
       "id": "namoji-ef531b48aaa0e39f",
@@ -23,7 +23,7 @@
       "company": "Deloitte",
       "role": "Specialist, Operations and Workforce Management",
       "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Specialist%2C-Operations-and-Workforce-Management-ON-M5H-0A9/136165-en_US/",
-      "track": "Operations",
+      "track": "Tech delivery / PMO",
       "status": "ready",
       "location": "Toronto, ON; other Canadian locations eligible",
       "workArrangement": "Hybrid; Eastern Time hours",
@@ -40,7 +40,7 @@
       "company": "METTLER TOLEDO",
       "role": "Project Manager, Product Inspection",
       "url": "https://jobs.mt.com/en/job/mississauga/project-manager/36870/104488480544",
-      "track": "Operations",
+      "track": "Print & production",
       "status": "queued",
       "location": "Mississauga, ON",
       "pay": "CAD $80,000–$95,000 advertised",
@@ -50,7 +50,7 @@
       "discoveredAt": "2026-12-14",
       "requisitionId": "24178",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "awaiting_confirmation"
     },
     {
       "id": "livenation-JR-94603",
