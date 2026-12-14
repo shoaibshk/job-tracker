@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:11:44.520Z",
+  "updatedAt": "2026-12-14T02:04:25.336Z",
   "jobs": [
     {
       "id": "livenation-JR-94603",
@@ -441,13 +441,14 @@
       "role": "Junior Project Control Officer/FA",
       "url": "https://ca.linkedin.com/jobs/view/junior-project-control-officer-fa-at-cgi-4493973842",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhCGIJuniorPCO.pdf",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid; at least 1 day in office",
       "pay": "CAD $50,000–$95,000 (confirm $55,000+ base)",
       "fit": 78,
-      "coverLetterUrl": "cover-letters/cgi-linkedin-4493973842.pdf"
+      "coverLetterUrl": "cover-letters/cgi-linkedin-4493973842.pdf",
+      "submitted": true
     },
     {
       "id": "tc-4446874876",
@@ -481,13 +482,14 @@
       "role": "Operations Specialist",
       "url": "https://www.opendoor.com/careers/open-positions/jobs/operations-specialist-ec246d08-fb91-4965-a5f1-2b59c523753b",
       "track": "AI adoption",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhResumeOpendoor.pdf",
       "location": "Toronto, ON",
       "pay": "CAD $62,400–$78,000 per year, salaried full-time (employer posting)",
       "workArrangement": "In office Monday, Tuesday, Thursday and Friday",
       "fit": 90,
-      "coverLetterUrl": "cover-letters/opendoor-ec246d08.pdf"
+      "coverLetterUrl": "cover-letters/opendoor-ec246d08.pdf",
+      "submitted": true
     },
     {
       "id": "prhc-744000166291329",
