@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:24:27.450Z",
+  "updatedAt": "2026-12-14T13:56:52.627Z",
   "jobs": [
     {
       "id": "livenation-JR-94603",
       "company": "Live Nation Entertainment",
       "role": "Partnership Activation Coordinator",
       "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Toronto-ON/Partnership-Activation-Coordinator_JR-94603",
-      "status": "ready",
+      "status": "applied",
       "track": "Print & production",
       "location": "Toronto, ON",
       "workArrangement": "Full-time; on-site event work, evenings/weekends/holidays, and extended national travel as needed",
@@ -17,7 +17,8 @@
       "discoveredAt": "2026-12-13",
       "verificationStatus": "verified",
       "requisitionId": "JR-94603",
-      "resumeUrl": "resumes/ShoaibShaikhResumeLiveNation.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeLiveNation.pdf",
+      "submitted": true
     },
     {
       "id": "crosscheck-4501398374",
@@ -66,9 +67,9 @@
       "track": "Tech delivery / PMO",
       "fit": 85,
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "status": "queued",
-      "requisitionId": "880"
+      "status": "applied",
+      "requisitionId": "880",
+      "submitted": true
     },
     {
       "id": "marsh-R_373651",
@@ -83,9 +84,9 @@
       "track": "Tech delivery / PMO",
       "fit": 73,
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "status": "queued",
-      "requisitionId": "R_373651"
+      "status": "applied",
+      "requisitionId": "R_373651",
+      "submitted": true
     },
     {
       "id": "td-R_1524512",
@@ -139,10 +140,11 @@
       "fit": 77,
       "track": "Tech delivery / PMO",
       "verificationStatus": "verified",
-      "status": "ready",
+      "status": "applied",
       "requisitionId": "1831",
       "resumeUrl": "resumes/ShoaibShaikhMitacs.pdf",
-      "coverLetterUrl": "cover-letters/mitacs-1831.pdf"
+      "coverLetterUrl": "cover-letters/mitacs-1831.pdf",
+      "submitted": true
     },
     {
       "id": "playbook-4500502713",
@@ -192,10 +194,11 @@
       "fit": 77,
       "track": "Print & production",
       "verificationStatus": "verified",
-      "status": "ready",
+      "status": "applied",
       "requisitionId": "236",
       "resumeUrl": "resumes/ShoaibShaikhGreenhouse.pdf",
-      "coverLetterUrl": "cover-letters/greenhouse-supply-chain-planner-236.pdf"
+      "coverLetterUrl": "cover-letters/greenhouse-supply-chain-planner-236.pdf",
+      "submitted": true
     },
     {
       "id": "citi-261015017",
@@ -220,7 +223,7 @@
       "company": "Avanade",
       "role": "Analyst, ERP Business Analyst",
       "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Analyst--ERP-Business-Analyst_R00380428-1",
-      "status": "ready",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "pay": "CAD $61,057–$72,505",
@@ -230,14 +233,15 @@
       "requisitionId": "R00380428",
       "postedAt": "2026-12-10",
       "resumeUrl": "resumes/ShoaibShaikhAvanade.pdf",
-      "coverLetterUrl": "cover-letters/avanade-R00380428.pdf"
+      "coverLetterUrl": "cover-letters/avanade-R00380428.pdf",
+      "submitted": true
     },
     {
       "id": "smurfit-westrock-35583",
       "company": "Smurfit Westrock",
       "role": "Customer Service Project Coordinator",
       "url": "https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Spc-Customer-Service/35583",
-      "status": "ready",
+      "status": "applied",
       "track": "Print & production",
       "location": "Mississauga, ON",
       "pay": "CAD $55,500–$92,500",
@@ -248,7 +252,8 @@
       "postedAt": "2026-12-09",
       "deadline": "2027-01-15",
       "resumeUrl": "resumes/ShoaibShaikhSmurfitWestrock.pdf",
-      "coverLetterUrl": "cover-letters/smurfit-westrock-35583.pdf"
+      "coverLetterUrl": "cover-letters/smurfit-westrock-35583.pdf",
+      "submitted": true
     },
     {
       "id": "fedex-P25-403143-1",
@@ -314,7 +319,7 @@
       "company": "Scotiabank",
       "role": "Business Analyst, Process Excellence",
       "url": "https://jobs.scotiabank.com/job/Toronto-Business-Analyst-Process-Excellence-ON-M5H-0B4/608832017/",
-      "status": "ready",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "pay": "Base not posted; confirm CAD $55,000+",
@@ -326,14 +331,15 @@
       "deadline": "2026-12-16",
       "workArrangement": "Standard office environment; hybrid not specified",
       "resumeUrl": "resumes/ShoaibShaikhScotiabankBusinessAnalystProcessExcellence.pdf",
-      "coverLetterUrl": "cover-letters/scotiabank-608832017.pdf"
+      "coverLetterUrl": "cover-letters/scotiabank-608832017.pdf",
+      "submitted": true
     },
     {
       "id": "kelly-4500827687",
       "company": "Kelly",
       "role": "Project Manager – PMO",
       "url": "https://ca.linkedin.com/jobs/view/project-manager-pmo-at-kelly-4500827687",
-      "status": "skipped",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Mississauga, ON",
       "pay": "Pay not posted; confirm CAD $55,000+ annualized",
@@ -341,7 +347,8 @@
       "discoveredAt": "2026-12-11",
       "verificationStatus": "verified",
       "workArrangement": "Hybrid; 12-month contract",
-      "coverLetterUrl": "cover-letters/kelly-4500827687.pdf"
+      "coverLetterUrl": "cover-letters/kelly-4500827687.pdf",
+      "submitted": true
     },
     {
       "id": "pizzahut-5522",
@@ -384,14 +391,15 @@
       "role": "EPO - PPS Project Control Officer",
       "url": "https://jobs.dayforcehcm.com/en-US/symcor/CANDIDATEPORTAL/jobs/5574",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhSymcor.pdf",
       "location": "Mississauga, ON",
       "workArrangement": "Hybrid; ~10 office days/month for first 3 months, then ~6",
       "pay": "Base not posted; confirm CAD $55,000+",
       "deadline": "2026-12-17",
       "fit": 91,
-      "coverLetterUrl": "cover-letters/symcor-req-1946.pdf"
+      "coverLetterUrl": "cover-letters/symcor-req-1946.pdf",
+      "submitted": true
     },
     {
       "id": "bgbx-8468681",
@@ -412,14 +420,15 @@
       "role": "Operations Support, BCI",
       "url": "https://jobs.bce.ca/bell/job/Mississauga-Operations-Support,-BCI-ON/1457543000/",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhBell.pdf",
       "location": "Toronto or Mississauga, ON",
       "workArrangement": "Remote (per employer)",
       "pay": "CAD $55,000–$75,000 total including target incentive; confirm CAD $55,000+ base",
       "deadline": "2026-12-17",
       "fit": 90,
-      "coverLetterUrl": "cover-letters/bell-433629.pdf"
+      "coverLetterUrl": "cover-letters/bell-433629.pdf",
+      "submitted": true
     },
     {
       "id": "boma-canada-4499384747",
@@ -427,12 +436,13 @@
       "role": "BOMA BEST Program Coordinator",
       "url": "https://ca.linkedin.com/jobs/view/boma-best-program-coordinator-at-boma-canada-4499384747",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhBOMACanada.pdf",
       "location": "Toronto, ON",
       "pay": "Base not posted; confirm CAD $55,000+",
       "fit": 80,
-      "coverLetterUrl": "cover-letters/boma-canada-4499384747.pdf"
+      "coverLetterUrl": "cover-letters/boma-canada-4499384747.pdf",
+      "submitted": true
     },
     {
       "id": "cgi-linkedin-4493973842",
