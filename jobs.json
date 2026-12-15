@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:08:36.660Z",
+  "updatedAt": "2026-12-15T03:35:59.048Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -41,16 +41,16 @@
       "company": "High Liner Foods",
       "role": "Creative Production Coordinator",
       "url": "https://ca.indeed.com/viewjob?jk=85169687e414a9b0",
-      "status": "queued",
+      "status": "ready",
       "track": "Print & production",
       "location": "Mississauga, ON",
-      "workArrangement": "Full-time; office cadence not stated",
+      "workArrangement": "Permanent; hybrid",
       "pay": "CAD $55,000–$60,000 base",
       "fit": 89,
       "postedAt": "2026-12-14T14:36:13.187Z",
       "discoveredAt": "2026-12-14",
-      "verificationStatus": "unverified",
-      "documentStatus": "awaiting_confirmation"
+      "verificationStatus": "verified",
+      "resumeUrl": "resumes/ShoaibShaikhResumeHighLinerFoods.pdf"
     },
     {
       "id": "diamond-schmitt-99f36b2243b70d7a",
