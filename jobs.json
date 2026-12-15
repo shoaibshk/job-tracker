@@ -1400,10 +1400,10 @@
       "fit": 89,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
       "requisitionId": "608980517",
-      "documentStatus": "pending"
+      "resumeUrl": "resumes/ShoaibShaikhResumeAeconONxpressProjectAdmin.pdf"
     },
     {
       "id": "ey-1770125",
@@ -1434,9 +1434,9 @@
       "fit": 87,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "resumeUrl": "resumes/ShoaibShaikhResumeJMGroupCreativePM.pdf"
     },
     {
       "id": "trophy-6a8cad671f60643f",
@@ -1507,7 +1507,7 @@
       "company": "McKesson",
       "role": "Sr. Associate IT Project Manager",
       "url": "https://careers.mckesson.com/en/job/mississauga/sr-associate-it-project-manager/733/104637865056",
-      "postedAt": "2026-12-15T15:18:20.746Z",
+      "postedAt": "2026-12-15",
       "location": "Mississauga, ON",
       "workArrangement": "Confirm work arrangement",
       "pay": "CAD $66,200–$88,300 base",
@@ -1515,8 +1515,9 @@
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
       "status": "queued",
-      "verificationStatus": "unverified",
-      "documentStatus": "awaiting_confirmation"
+      "verificationStatus": "verified",
+      "documentStatus": "awaiting_confirmation",
+      "requisitionId": "JR0156784"
     }
   ]
 }
