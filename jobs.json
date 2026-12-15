@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:06:53.904Z",
+  "updatedAt": "2026-12-15T02:08:36.660Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -57,7 +57,7 @@
       "company": "Diamond Schmitt Architects",
       "role": "Administrative Project Coordinator / Document Control",
       "url": "https://ca.indeed.com/viewjob?jk=99f36b2243b70d7a",
-      "status": "queued",
+      "status": "ready",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "Office cadence not stated",
@@ -66,7 +66,7 @@
       "postedAt": "2026-12-14T17:58:35.473Z",
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "resumeUrl": "resumes/ShoaibShaikhResumeDiamondSchmitt.pdf"
     },
     {
       "id": "atkinsrealis-R-173496",
@@ -142,7 +142,7 @@
       "company": "Maple Leaf Sports & Entertainment",
       "role": "Partnership Sales Coordinator, Global Partnerships",
       "url": "https://mlse.wd3.myworkdayjobs.com/MLSE/job/Toronto-Ontario/Partnership-Sales-Coordinator--Global-Partnerships_JR0001012",
-      "status": "queued",
+      "status": "ready",
       "track": "Print & production",
       "location": "Toronto, ON",
       "workArrangement": "Full-time; client events",
@@ -151,10 +151,10 @@
       "postedAt": "2026-12-14T10:52:54.509Z",
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
-      "documentStatus": "pending",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=268ea5f84d440ecc",
       "requisitionId": "JR0001012",
-      "deadline": "2027-01-11"
+      "deadline": "2027-01-11",
+      "resumeUrl": "resumes/ShoaibShaikhResumeMLSE.pdf"
     },
     {
       "id": "colliers-6050e9a8f2979e9f",
