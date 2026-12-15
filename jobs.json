@@ -1267,11 +1267,11 @@
       "fit": 84,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
       "requisitionId": "KUB696",
       "deadline": "2027-01-09",
-      "documentStatus": "pending"
+      "resumeUrl": "resumes/ShoaibShaikhResumeKubikKUB696.pdf"
     },
     {
       "id": "grandchallenges-a5b211de6bb2c477",
@@ -1301,9 +1301,9 @@
       "fit": 84,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "resumeUrl": "resumes/ShoaibShaikhResumeProjectAdvisorDelivery.pdf"
     },
     {
       "id": "dentsu-4dbf6e9abf8e01a7",
