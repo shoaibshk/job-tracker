@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:03:56.109Z",
+  "updatedAt": "2026-12-15T02:06:53.904Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -8,7 +8,7 @@
       "role": "Technical Project Manager",
       "url": "https://jobs.lever.co/shyftlabs/d9dbbd8b-a5f1-406a-85c8-2552b3304963",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=16e97ce21fe90daf",
-      "status": "queued",
+      "status": "ready",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid; 3 office days/week",
@@ -17,15 +17,15 @@
       "postedAt": "2026-12-15T00:19:25.588Z",
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
-      "documentStatus": "pending",
-      "requisitionId": "d9dbbd8b-a5f1-406a-85c8-2552b3304963"
+      "requisitionId": "d9dbbd8b-a5f1-406a-85c8-2552b3304963",
+      "resumeUrl": "resumes/ShoaibShaikhResumeShyftLabs.pdf"
     },
     {
       "id": "arbor-8f0ed25bf7a1c766",
       "company": "Arbor Memorial",
       "role": "Business Analyst",
       "url": "https://ca.indeed.com/viewjob?jk=8f0ed25bf7a1c766",
-      "status": "queued",
+      "status": "ready",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "On-site 5 days/week; full-time 6-month contract",
@@ -33,8 +33,8 @@
       "fit": 88,
       "postedAt": "2026-12-15T01:00:19.253Z",
       "discoveredAt": "2026-12-14",
-      "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "verificationStatus": "verified",
+      "resumeUrl": "resumes/ShoaibShaikhResumeArborMemorial.pdf"
     },
     {
       "id": "highliner-85169687e414a9b0",
@@ -92,7 +92,7 @@
       "role": "Data Quality & Integration Analyst, Credit Product & Data Management",
       "url": "https://morningstar.wd5.myworkdayjobs.com/MorningstarDBRS/job/Toronto/Data-Research-Analyst_AP-24150125",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=5cb2d79deee3021e",
-      "status": "queued",
+      "status": "ready",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid",
@@ -101,8 +101,8 @@
       "postedAt": "2026-12-14",
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
-      "documentStatus": "pending",
-      "requisitionId": "AP-24150125"
+      "requisitionId": "AP-24150125",
+      "resumeUrl": "resumes/ShoaibShaikhResumeMorningstarDBRS.pdf"
     },
     {
       "id": "burns-mcdonnell-265768",
@@ -141,7 +141,7 @@
       "id": "mlse-268ea5f84d440ecc",
       "company": "Maple Leaf Sports & Entertainment",
       "role": "Partnership Sales Coordinator, Global Partnerships",
-      "url": "https://ca.indeed.com/viewjob?jk=268ea5f84d440ecc",
+      "url": "https://mlse.wd3.myworkdayjobs.com/MLSE/job/Toronto-Ontario/Partnership-Sales-Coordinator--Global-Partnerships_JR0001012",
       "status": "queued",
       "track": "Print & production",
       "location": "Toronto, ON",
@@ -150,14 +150,17 @@
       "fit": 78,
       "postedAt": "2026-12-14T10:52:54.509Z",
       "discoveredAt": "2026-12-14",
-      "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "verificationStatus": "verified",
+      "documentStatus": "pending",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=268ea5f84d440ecc",
+      "requisitionId": "JR0001012",
+      "deadline": "2027-01-11"
     },
     {
       "id": "colliers-6050e9a8f2979e9f",
       "company": "Colliers",
       "role": "Office Operations Coordinator",
-      "url": "https://ca.indeed.com/viewjob?jk=6050e9a8f2979e9f",
+      "url": "https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site/job/Toronto-Ontario-Canada/Office-Operations-Coordinator_JR18988",
       "status": "queued",
       "track": "Other",
       "location": "Toronto, ON",
@@ -166,8 +169,10 @@
       "fit": 77,
       "postedAt": "2026-12-11T22:33:28.797Z",
       "discoveredAt": "2026-12-14",
-      "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "verificationStatus": "verified",
+      "documentStatus": "pending",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=6050e9a8f2979e9f",
+      "requisitionId": "JR18988"
     },
     {
       "id": "bgis-357996e9a84ac087",
