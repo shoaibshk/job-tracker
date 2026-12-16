@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:05:03.844Z",
+  "updatedAt": "2026-12-16T22:05:58.735Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -1970,6 +1970,23 @@
       "documentStatus": "pending",
       "verificationStatus": "unverified",
       "deadline": "2027-01-07"
+    },
+    {
+      "id": "starlight-analyst-asset-management-20261216",
+      "company": "Starlight Investments",
+      "role": "Analyst, Asset Management",
+      "url": "https://www.starlightinvest.com/careers/analyst-asset-management",
+      "location": "Toronto, ON",
+      "workArrangement": "Head office; confirm office cadence",
+      "pay": "Not posted; confirm CAD $55,000+ base",
+      "fit": 80,
+      "track": "Other",
+      "postedAt": "2026-12-16T13:08:00Z",
+      "discoveredAt": "2026-12-16",
+      "status": "queued",
+      "verificationStatus": "verified",
+      "documentStatus": "pending",
+      "hiringEmail": "recruitment@starlightinvest.com"
     }
   ]
 }
