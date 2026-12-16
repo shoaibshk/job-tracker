@@ -1702,6 +1702,21 @@
       "status": "applied",
       "verificationStatus": "unverified",
       "submitted": true
+    },
+    {
+      "id": "hillsdale-4502717284",
+      "company": "Hillsdale Investment Management",
+      "role": "Associate, Operations and Project Management",
+      "url": "https://www.linkedin.com/jobs/view/4502717284/",
+      "location": "Toronto, ON",
+      "workArrangement": "Full-time; flexible working environment, confirm office cadence",
+      "pay": "CAD $80,000–$120,000 estimated pay; confirm base",
+      "deadline": "2026-12-31",
+      "track": "Tech delivery / PMO",
+      "discoveredAt": "2026-12-16",
+      "status": "queued",
+      "verificationStatus": "unverified",
+      "documentStatus": "pending"
     }
   ]
 }
