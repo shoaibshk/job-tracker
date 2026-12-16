@@ -1699,9 +1699,9 @@
       "pay": "CAD $75,500–$87,500 base",
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "submitted": true
     }
   ]
 }
