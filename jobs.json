@@ -1514,10 +1514,10 @@
       "fit": 83,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "requisitionId": "JR0156784"
+      "requisitionId": "JR0156784",
+      "resumeUrl": "resumes/ShoaibShaikhResumeMcKessonSrAssociateITPM.pdf"
     }
   ]
 }
