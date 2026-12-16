@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -1687,6 +1687,20 @@
       "status": "queued",
       "verificationStatus": "unverified",
       "postedAt": "2026-12-15T10:05:26.778Z",
+      "documentStatus": "pending"
+    },
+    {
+      "id": "esri-4502739752",
+      "company": "Esri Canada",
+      "role": "Project Coordinator, Assessment",
+      "url": "https://www.linkedin.com/jobs/view/4502739752/",
+      "location": "Canada (Toronto listed)",
+      "workArrangement": "Remote within Canada; full-time",
+      "pay": "CAD $75,500–$87,500 base",
+      "track": "Tech delivery / PMO",
+      "discoveredAt": "2026-12-16",
+      "status": "queued",
+      "verificationStatus": "unverified",
       "documentStatus": "pending"
     }
   ]
