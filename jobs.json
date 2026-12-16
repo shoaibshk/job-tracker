@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:02:54.796Z",
+  "updatedAt": "2026-12-16T22:05:03.844Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -1886,9 +1886,9 @@
       "track": "AI adoption",
       "postedAt": "2026-12-16T20:01:20.045Z",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
-      "documentStatus": "pending",
-      "verificationStatus": "verified"
+      "status": "ready",
+      "verificationStatus": "verified",
+      "resumeUrl": "resumes/ShoaibShaikhResumeSmithAndLongERPProcessSpecialist.pdf"
     },
     {
       "id": "plangroup-a156a543fd5325f1",
