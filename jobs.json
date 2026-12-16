@@ -1986,7 +1986,8 @@
       "status": "queued",
       "verificationStatus": "verified",
       "documentStatus": "pending",
-      "hiringEmail": "recruitment@starlightinvest.com"
+      "email": "recruitment@starlightinvest.com",
+      "contact": "Starlight Recruitment"
     }
   ]
 }
