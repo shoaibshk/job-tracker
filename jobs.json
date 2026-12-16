@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:05:58.735Z",
+  "updatedAt": "2026-12-16T22:07:44.657Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -1902,9 +1902,9 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-16T18:24:19.496Z",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
-      "documentStatus": "pending",
-      "verificationStatus": "verified"
+      "status": "ready",
+      "verificationStatus": "verified",
+      "resumeUrl": "resumes/ShoaibShaikhResumePlanGroupProjectAdministrator.pdf"
     },
     {
       "id": "qualcomm-dc47c28f97c9e309",
