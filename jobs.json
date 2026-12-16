@@ -1490,7 +1490,7 @@
       "id": "cbre-47909dd165489615",
       "company": "CBRE",
       "role": "Sales Support Coordinator",
-      "url": "https://ca.indeed.com/viewjob?jk=47909dd165489615",
+      "url": "https://jobs.smartrecruiters.com/CBRE-HV/744000167265638-sales-support-coord",
       "postedAt": "2026-12-15T19:16:23.606Z",
       "location": "Toronto, ON",
       "workArrangement": "Full-time; confirm office cadence",
@@ -1498,9 +1498,10 @@
       "fit": 80,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
-      "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "status": "ready",
+      "verificationStatus": "verified",
+      "requisitionId": "744000167265638",
+      "resumeUrl": "resumes/ShoaibShaikhResumeCBRESalesSupportCoordinator.pdf"
     },
     {
       "id": "mckesson-104637865056",
