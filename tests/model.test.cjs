@@ -24,9 +24,29 @@ test("local status changes preserve new published details and records",()=>{
  a.equal(M.change(jobs[0],"closed").submitted,true);a.equal(M.change(jobs[0],"queued").submitted,false);
 });
 test("filters compose; published résumé links resolve to one PDF each",()=>{
- a.equal(data.jobs.filter(j=>M.matches(j,"paymentus","remaining","Tech delivery / PMO")).length,1);
+ const example=M.record({id:"filter-test",company:"Example Tech",role:"Coordinator",status:"queued",track:"Tech delivery / PMO"});
+ a.equal(M.matches(example,"example","remaining","Tech delivery / PMO"),true);
+ a.equal(M.matches(example,"example","applied","Tech delivery / PMO"),false);
+ a.equal(M.matches(example,"example","remaining","Print & production"),false);
  for(const j of data.jobs.filter(x=>x.resumeUrl)){
   const b=fs.readFileSync(path.join(__dirname,"..",j.resumeUrl));
   a.equal(b.subarray(0,5).toString(),"%PDF-");
  }
+});
+
+test("Irrelevant feedback remains a separate, non-active view",()=>{
+ const ready=M.record({id:"feedback-test",company:"Example",role:"Sales-heavy",status:"ready"});
+ const feedback=M.record({...ready,...M.change(ready,"irrelevant")});
+ a.equal(feedback.status,"irrelevant");
+ a.equal(feedback.submitted,false);
+ a.equal(M.inView(feedback,"active"),false);
+ a.equal(M.inView(feedback,"applied"),false);
+ a.equal(M.inView(feedback,"irrelevant"),true);
+ a.equal(M.inView(feedback,"all"),true);
+ a.equal(M.matches(feedback,"example","irrelevant",""),true);
+ a.equal(M.readyForNext(feedback),false);
+ a.equal(M.totals([feedback]).remaining,0);
+ a.equal(M.canMarkIrrelevant(ready),true);
+ a.equal(M.canMarkIrrelevant({...ready,submitted:true}),false);
+ a.equal(M.record({...feedback,trackerFeedbackPreviousStatus:"ready"}).trackerFeedbackPreviousStatus,"ready");
 });

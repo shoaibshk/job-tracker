@@ -1,29 +1,13 @@
 "use strict";
 const M=TrackerModel,$=s=>document.querySelector(s), tabs=[...document.querySelectorAll("[role=tab]")];
-// Controls may wrap after resizing or as view counts change.
-const workspace=$("#workspace"), workspaceNav=workspace.querySelector(".tabbar"),
-      quickTools=workspace.querySelector(".quick-tools");
-function measurePinnedControls(){
- const navHeight=workspaceNav.getBoundingClientRect().height,
-       controlsHeight=quickTools.getBoundingClientRect().height;
- workspace.style.setProperty("--tracker-nav-height",navHeight+"px");
- workspace.style.setProperty("--tracker-controls-height",controlsHeight+"px");
-}
-if(typeof ResizeObserver!=="undefined"){
- const pinnedObserver=new ResizeObserver(measurePinnedControls);
- pinnedObserver.observe(workspaceNav);
- pinnedObserver.observe(quickTools);
-}else{
- addEventListener("resize",measurePinnedControls);
-}
-measurePinnedControls();
+const workspace=$("#workspace"), jobList=$(".jobs .table-wrap");
 const key="shoaib-job-tracker-v2:"+location.pathname.replace(/index\.html$/,"");
 const remoteJobs="https://raw.githubusercontent.com/shoaibshk/job-tracker/main/jobs.json";
 const deployed=["shoaibshk.com","www.shoaibshk.com","shoaibshk.github.io"].includes(location.hostname)&&location.pathname.startsWith("/job-tracker");
 let view="active", awaiting=null, checking=false;
 let shared=[],over=Object.create(null),editing=null,timer,booted=false,revision="",storageOK=true;
 const blank=Object.freeze({company:"",role:"",url:"",contact:"",email:"",resumeUrl:"",status:"queued",track:M.tracks[0],localPdf:false,submitted:false});
-const colors={queued:"#b6a3f4",ready:"#724fe1",applied:"#248d7a",interview:"#2783bb",offer:"#5e6abe",rejected:"#ae5872",closed:"#80728e",skipped:"#d2cadf"};
+const colors={queued:"#b6a3f4",ready:"#724fe1",applied:"#248d7a",interview:"#2783bb",offer:"#5e6abe",rejected:"#ae5872",closed:"#80728e",skipped:"#d2cadf",irrelevant:"#aa734f"};
 const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
 function tell(s){$("#toast").textContent=s;clearTimeout(timer);timer=setTimeout(()=>$("#toast").textContent="",4500);}
 function getLocal(){try{const d=JSON.parse(localStorage.getItem(key)||"{}");for(const [id,p] of Object.entries(d)){if(/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$/.test(id))over[id]=p;}}catch{storageOK=false;}}
@@ -43,7 +27,10 @@ function reconcileStatus(oldRows,newRows){
  let changed=false;
  for(const j of newRows){
    const prior=previous.get(j.id), local=over[j.id];
-   if(!local||!(j.trackerSyncedAt||(prior&&prior.trackerSyncPreviousStatus&&!j.trackerSyncPreviousStatus))) continue;
+   if(!local)continue;
+   const changedSharedStatus=j.trackerSyncedAt&&(!prior||prior.trackerSyncedAt!==j.trackerSyncedAt);
+   const feedbackPending=local.status==="irrelevant";
+   if(feedbackPending ? (j.status!=="irrelevant"&&!j.submitted) : !changedSharedStatus)continue;
    if(Object.hasOwn(local,"status")||Object.hasOwn(local,"submitted")){
       delete local.status;delete local.submitted;
       if(!Object.keys(local).length)delete over[j.id];
@@ -82,15 +69,18 @@ function jobCell(j){
 function shortStatus(){return $("#status-filter").value;}
 function selectTab(id,focus=false){
   for(const t of tabs){const on=t.id===id+"-tab";t.setAttribute("aria-selected",String(on));t.tabIndex=on?0:-1;document.getElementById(t.getAttribute("aria-controls")).hidden=!on;if(on&&focus)t.focus();}
+  $("#page-scroll").hidden=id!=="jobs";
   if(id==="jobs")renderTable();
-  measurePinnedControls();
   const pane=$("#"+id+"-panel");pane.classList.remove("reveal");requestAnimationFrame(()=>pane.classList.add("reveal"));
 }
 function setView(next,updateHash=true){
  view=next;
  $("#status-filter").value="";
+ $("#feedback-hint").hidden=next!=="irrelevant";
+ $("#status-filter").closest("label").hidden=next==="irrelevant";
+ jobList.scrollTop=0;
  for(const el of document.querySelectorAll("[data-view]"))el.setAttribute("aria-pressed",String(el.dataset.view===next));
- for(const option of $("#status-filter").options)option.hidden=!!option.value&&(next==="active"?!["queued","ready","remaining"].includes(option.value):next==="applied"?["queued","ready","remaining","skipped"].includes(option.value):false);
+ for(const option of $("#status-filter").options)option.hidden=!!option.value&&(next==="active"?!["queued","ready","remaining"].includes(option.value):next==="applied"?["queued","ready","remaining","skipped","irrelevant"].includes(option.value):false);
  if(updateHash)history.replaceState(null,"","#"+view);
  renderTable();
 }
@@ -98,8 +88,8 @@ for(const el of document.querySelectorAll("[data-view]"))el.onclick=()=>setView(
 function jump(status){
  $("#search").value="";$("#track-filter").value="";
  selectTab("jobs",true);
- setView(status==="submitted"||status==="applied"?"applied":M.remaining.has(status)||status==="remaining"?"active":"all");
- $("#status-filter").value=status==="submitted"?"":status;
+ setView(status==="submitted"||status==="applied"?"applied":M.remaining.has(status)||status==="remaining"?"active":status==="irrelevant"?"irrelevant":"all");
+ $("#status-filter").value=["submitted","irrelevant"].includes(status)?"":status;
  renderTable();$("#workspace").scrollIntoView({block:"start"});
 }
 function render(){
@@ -107,6 +97,7 @@ function render(){
   $("#tab-count").textContent=t.total;
   $("#active-count").textContent=jobs.filter(j=>M.inView(j,"active")).length;
   $("#applied-count").textContent=t.applied;
+  $("#irrelevant-count").textContent=t.status.irrelevant;
   $("#all-count").textContent=t.total;
   const tiles=[["Tracked jobs",t.total,"All records","▦",""],["Applied",t.applied,"Confirmed submissions","↗","submitted"],["Remaining",t.remaining,t.status.queued+" queued · "+t.status.ready+" ready","→","remaining"]];
   $("#metric-grid").replaceChildren(...tiles.map(([name,n,note,icon,status])=>{const b=node("button",null,"metric");b.type="button";const i=node("span",icon,"mi");i.setAttribute("aria-hidden","true");b.append(node("b",n),node("strong",name),node("small",note),i);b.onclick=()=>jump(status);return b;}));
@@ -144,24 +135,38 @@ function renderTable(){
    if(!j.contact&&!j.email)contact.append(node("span","Not listed","empty"));
    const controls=node("div",null,"row-actions"),sel=node("select");
    sel.dataset.jobstatus=j.id;sel.setAttribute("aria-label","Status for "+j.company+" "+j.role);
-   for(const [s,l] of Object.entries(M.states))sel.add(new Option(l,s));sel.value=j.status;
-   sel.onchange=()=>{const ok=persist({...j,...M.change(j,sel.value)});render();if(ok)tell(j.company+" status saved on this device.");};
-   const edit=button("Edit",()=>openForm(j),"icon-btn");edit.setAttribute("aria-label","Edit "+j.company+" "+j.role);controls.append(sel,edit);
    const pub=shared.find(x=>x.id===j.id);
-   if(pub&&M.inView(pub,"active")) {
-      const mark=button(awaiting?.id===j.id?"Sync pending":"Mark Applied",()=>openSync(pub,"apply"),"btn soft small mark-applied");
-      mark.setAttribute("aria-label","Mark Applied: "+j.company+" "+j.role);controls.prepend(mark);
-   } else if(pub?.status==="applied"&&pub.trackerSyncPreviousStatus) {
-      controls.prepend(button("Undo Applied",()=>openSync(pub,"undo"),"btn soft small mark-applied"));
-   } else if(!pub&&M.inView(j,"active")) {
-      controls.prepend(button("Mark Applied locally",()=>{persist({...j,...M.change(j,"applied")});render();tell("Moved to Applied on this browser.");},"btn soft small mark-applied"));
+   for(const [s,l] of Object.entries(M.states)){
+      if(s==="irrelevant"&&j.status!=="irrelevant"&&(j.submitted||pub?.submitted))continue;
+      if(pub?.status==="irrelevant"&&s!=="irrelevant"&&s!==pub.trackerFeedbackPreviousStatus)continue;
+      sel.add(new Option(l,s));
+   }
+   sel.value=j.status;
+   sel.onchange=()=>{
+      const next=sel.value;
+      if(pub?.status==="irrelevant"&&next!=="irrelevant"){
+         sel.value=j.status;
+         if(next===pub.trackerFeedbackPreviousStatus)openSync(pub,"restore-feedback");
+         return;
+      }
+      const ok=persist({...j,...M.change(j,next)});render();
+      if(next==="irrelevant"&&pub&&M.canMarkIrrelevant(pub))openSync(pub,"irrelevant");
+      else if(ok)tell(next==="irrelevant"?"Moved to Irrelevant on this device.":j.company+" status saved on this device.");
+   };
+   const edit=button("Edit",()=>openForm(j),"icon-btn");edit.setAttribute("aria-label","Edit "+j.company+" "+j.role);controls.append(sel,edit);
+   if(j.status==="irrelevant"&&pub&&M.canMarkIrrelevant(pub)){
+      const sync=button(awaiting?.id===j.id?"Sync pending":"Sync feedback",()=>openSync(pub,"irrelevant"),"btn soft small feedback-sync");
+      sync.disabled=awaiting?.id===j.id;
+      controls.append(sync);
    }
    tr.append(cell("Company",company),cell("Job link",role),cell("Résumé",resumeCell(j)),cell("Cover Letter",coverCell(j)),cell("Hiring contact",contact),cell("Status",controls));return tr;
  });
  if(!els.length){const tr=node("tr"),td=node("td","No jobs match these filters.","empty");td.colSpan=6;tr.append(td);els.push(tr);}
+ const scroll=jobList.scrollTop;
  $("#rows").replaceChildren(...els);
+ jobList.scrollTop=scroll;
  $("#results-count").textContent="Showing "+rows.length+" of "+scope.length+" jobs in this view";
- if(active)document.querySelector('[data-jobstatus="'+CSS.escape(active)+'"]')?.focus();
+ if(active)(document.querySelector('[data-jobstatus="'+CSS.escape(active)+'"]')||jobList).focus({preventScroll:true});
 }
 let dbPromise;
 function db(){
@@ -173,14 +178,13 @@ function download(blob,name){const u=URL.createObjectURL(blob),a=node("a");a.hre
 async function readPdf(j){try{const f=await pdfOp("readonly",x=>x.get(j.id));if(!f)throw Error();download(f,f.name||"Resume.pdf");}catch{tell("Local PDF not found. Attach it again from Edit.");}}
 const syncDialog=$("#sync-dialog");
 function openSync(job,action) {
- const undo=action==="undo";
- $("#sync-title").textContent=undo?"Undo Applied across devices":"Mark Applied across devices";
+ $("#sync-title").textContent=action==="restore-feedback"?"Restore prior shared status":"Sync Irrelevant feedback";
  $("#sync-job").textContent=job.company+" · "+job.role;
  $("#sync-command").value=action+":"+job.id;
  syncDialog.dataset.id=job.id;syncDialog.dataset.action=action;
  syncDialog.showModal();
 }
-$("#close-sync").onclick=()=>syncDialog.close();
+$("#close-sync").onclick=$("#close-feedback").onclick=()=>syncDialog.close();
 $("#copy-command").onclick=async()=>{
  const field=$("#sync-command");field.focus();field.select();
  try{await navigator.clipboard.writeText(field.value);tell("Command copied.");}
@@ -202,6 +206,8 @@ function openForm(j){
  editing=j?.id??null;form.reset();$("#form-error").textContent="";$("#dialog-title").textContent=j?"Edit job":"Add a job";
  $("#delete-job").hidden=!j;$("#clear-file-wrap").hidden=!j?.localPdf;
  $("#file-hint").textContent=j?.localPdf?"A local PDF is attached. Select a file to replace it.":"PDF up to 10 MB. Files are never uploaded.";
+ const pub=j&&shared.find(x=>x.id===j.id);
+ for(const option of field("status").options)option.disabled=(option.value==="irrelevant"&&!!(j?.submitted||pub?.submitted))||(pub?.status==="irrelevant"&&option.value!=="irrelevant");
  const v=j??blank;for(const k of ["company","role","url","track","status","contact","email","resumeUrl"])field(k).value=v[k]||"";
  dialog.showModal();field("company").focus();
 }
@@ -221,7 +227,8 @@ form.onsubmit=async e=>{
   }else if(field("clearFile").checked){await pdfOp("readwrite",x=>x.delete(id));localPdf=false;}
   const job=M.record({...old,...data,...M.change(old,field("status").value),id,localPdf});
   if(!job)throw Error("Enter a company and a role title.");
-  const ok=persist(job);dialog.close();selectTab("jobs");setView("all");$("#search").value="";$("#status-filter").value="";$("#track-filter").value="";render();$("#workspace").scrollIntoView({block:"start"});if(ok)tell("Job saved on this device.");
+  const pub=shared.find(j=>j.id===id);
+  const ok=persist(job);dialog.close();selectTab("jobs");setView("all");$("#search").value="";$("#status-filter").value="";$("#track-filter").value="";render();$("#workspace").scrollIntoView({block:"start"});if(job.status==="irrelevant"&&pub&&M.canMarkIrrelevant(pub))openSync(pub,"irrelevant");else if(ok)tell("Job saved on this device.");
  }catch(err){$("#form-error").textContent=err.message||"Could not save. Please try again.";}
  finally{save.disabled=false;}
 };
@@ -246,7 +253,7 @@ $("#import-file").onchange=async e=>{
 for(const [s,l] of Object.entries(M.states)){$("#status-filter").add(new Option(l,s));field("status").add(new Option(l,s));}
 $("#status-filter").add(new Option("Confirmed submissions","submitted"));
 for(const t of M.tracks){$("#track-filter").add(new Option(t,t));field("track").add(new Option(t,t));}
-for(const s of ["#search","#status-filter","#track-filter"])$(s).addEventListener(s==="#search"?"input":"change",renderTable);
+for(const s of ["#search","#status-filter","#track-filter"])$(s).addEventListener(s==="#search"?"input":"change",()=>{jobList.scrollTop=0;renderTable();});
 for(const t of tabs){t.onclick=()=>selectTab(t.id.split("-")[0]);t.onkeydown=e=>{const k=e.key;if(!["ArrowLeft","ArrowRight","Home","End"].includes(k))return;e.preventDefault();const next=k==="Home"?0:k==="End"?tabs.length-1:(tabs.indexOf(t)+(k==="ArrowLeft"?-1:1)+tabs.length)%tabs.length;selectTab(tabs[next].id.split("-")[0],true);};}
 $("#view-queue").onclick=()=>jump("remaining");
 async function getPublished(){
@@ -270,8 +277,8 @@ async function refresh(quiet){
    reconcileStatus(shared,data.jobs);
    shared=data.jobs.map(j=>({...j,localPdf:false}));revision=data.updatedAt;
    $("#sync-badge").textContent=latest?"Listings updated "+(revision.slice(0,10)||"recently"):"Showing last published copy";
-   if(latest&&awaiting&&shared.some(j=>j.id===awaiting.id&&(awaiting.action==="apply"?j.submitted:M.inView(j,"active")))){
-      tell(awaiting.action==="apply"?"Moved to Applied across devices.":"Moved back to Active across devices.");
+   if(latest&&awaiting&&shared.some(j=>j.id===awaiting.id&&(awaiting.action==="irrelevant"?j.status==="irrelevant":j.status!=="irrelevant"))){
+      tell(awaiting.action==="irrelevant"?"Feedback synced. Squeegy can now read it.":"Prior status restored across devices.");
       awaiting=null;
    }else if(!quiet)tell(latest?"Checked GitHub for shared updates.":"Live GitHub sync is temporarily unavailable.");
    render();
@@ -286,8 +293,8 @@ async function boot(){
  getLocal();
  const target=location.hash.slice(1);
  if(target==="overview")selectTab("overview");
- else{selectTab("jobs");setView(["active","applied","all"].includes(target)?target:"active",false);}
- if(["active","applied","all","overview"].includes(target))$("#workspace").scrollIntoView({block:"start"});
+ else{selectTab("jobs");setView(["active","applied","irrelevant","all"].includes(target)?target:"active",false);}
+ if(["active","applied","irrelevant","all","overview"].includes(target))$("#workspace").scrollIntoView({block:"start"});
  await refresh(true);booted=true;render();
  if("IntersectionObserver" in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("reveal");o.unobserve(e.target);}}));for(const d of [$("#workspace"),$("#about")])o.observe(d);}
 }

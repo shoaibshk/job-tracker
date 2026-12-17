@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 def update(data, command):
-    match = re.fullmatch(r"(apply|undo):([A-Za-z0-9][A-Za-z0-9_-]{0,99})", command)
+    match = re.fullmatch(r"(apply|undo|irrelevant|restore-feedback):([A-Za-z0-9][A-Za-z0-9_-]{0,99})", command)
     if not match:
         raise ValueError("Invalid command. Copy the full command from the tracker.")
     action, job_id = match.groups()
@@ -25,6 +25,20 @@ def update(data, command):
         job["trackerSyncPreviousStatus"] = current
         job["status"] = "applied"
         job["submitted"] = True
+    elif action == "irrelevant":
+        if current == "irrelevant":
+            return False
+        if current not in {"ready", "queued", "skipped", "closed"} or job.get("submitted") is True:
+            raise ValueError("Stopped: only an unsubmitted shortlist entry can be marked Irrelevant.")
+        job["trackerFeedbackPreviousStatus"] = current
+        job["status"] = "irrelevant"
+    elif action == "restore-feedback":
+        prior_feedback = job.get("trackerFeedbackPreviousStatus")
+        if current != "irrelevant" and prior_feedback is None:
+            return False
+        if current != "irrelevant" or prior_feedback not in {"ready", "queued", "skipped", "closed"} or job.get("submitted") is True:
+            raise ValueError("Stopped: this is not an Irrelevant status set by the feedback tool.")
+        job["status"] = job.pop("trackerFeedbackPreviousStatus")
     else:
         if current in {"ready", "queued"} and previous is None:
             return False
