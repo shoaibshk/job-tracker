@@ -1387,10 +1387,11 @@
       "fit": 90,
       "track": "AI adoption",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "requisitionId": "JR0001026-1",
-      "resumeUrl": "resumes/ShoaibShaikhResumeMLSEDigitalOps.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeMLSEDigitalOps.pdf",
+      "submitted": true
     },
     {
       "id": "aecon-608980517",
@@ -1421,10 +1422,11 @@
       "fit": 78,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "requisitionId": "1770125",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "jm-4501981352",
@@ -1873,11 +1875,12 @@
       "fit": 78,
       "track": "Other",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "postedAt": "2026-12-14T00:07:50Z",
       "requisitionId": "PROGR003382",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "smithlong-9d957a00d2f34a89",
@@ -1972,10 +1975,11 @@
       "track": "Other",
       "postedAt": "2026-12-14T19:27:03.303Z",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "documentStatus": "pending",
       "verificationStatus": "unverified",
-      "deadline": "2027-01-07"
+      "deadline": "2027-01-07",
+      "submitted": true
     },
     {
       "id": "starlight-analyst-asset-management-20261216",
