@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T13:48:53Z",
+  "updatedAt": "2026-12-17T14:08:23Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -1537,12 +1537,13 @@
       "fit": 94,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15T22:52:51.655Z",
       "contact": "Regina Terpselas",
       "email": "rterpselas@mayhew.ca",
-      "resumeUrl": "resumes/ShoaibShaikhResumeMayhewImplementationProjectCoordinator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeMayhewImplementationProjectCoordinator.pdf",
+      "submitted": true
     },
     {
       "id": "jll-REQ554717",
@@ -2129,6 +2130,104 @@
       "documentStatus": "pending",
       "verificationStatus": "verified",
       "requisitionId": "R-176653"
+    },
+    {
+      "id": "heartstroke-MNSr1XcoR2",
+      "company": "Heart & Stroke",
+      "role": "Project Manager",
+      "url": "https://heartandstroke.applytojob.com/apply/MNSr1XcoR2/Project-Manager",
+      "location": "Toronto, ON",
+      "workArrangement": "Mostly remote; occasional Toronto office visits",
+      "pay": "CAD $85,000–$95,000 hiring range",
+      "fit": 88,
+      "track": "Tech delivery / PMO",
+      "postedAt": "2026-12-16",
+      "discoveredAt": "2026-12-17",
+      "status": "ready",
+      "verificationStatus": "verified",
+      "requisitionId": "MNSr1XcoR2",
+      "deadline": "2027-01-08",
+      "resumeUrl": "resumes/ShoaibShaikhResumeHeartStrokeProjectManager.pdf"
+    },
+    {
+      "id": "freseniuskabi-95900f602b49f509",
+      "company": "Fresenius Kabi Canada",
+      "role": "Customer Service and Planning Associate",
+      "url": "https://ca.indeed.com/viewjob?jk=95900f602b49f509",
+      "location": "Mississauga, ON",
+      "workArrangement": "On-site, 5 days/week",
+      "pay": "CAD $60,000–$65,000 listed",
+      "fit": 89,
+      "track": "Other",
+      "postedAt": "2026-12-17T02:02:30.438Z",
+      "discoveredAt": "2026-12-17",
+      "status": "ready",
+      "verificationStatus": "verified",
+      "resumeUrl": "resumes/ShoaibShaikhResumeFreseniusKabiPlanningAssociate.pdf"
+    },
+    {
+      "id": "shakepay-1ad13326fdd130da",
+      "company": "Shakepay",
+      "role": "Operations & Workplace Specialist",
+      "url": "https://ca.indeed.com/viewjob?jk=1ad13326fdd130da",
+      "location": "Canada remote; Toronto office available",
+      "workArrangement": "Remote-friendly; some Toronto workplace and event logistics",
+      "pay": "CAD $75,000–$95,000 base",
+      "fit": 83,
+      "track": "Other",
+      "postedAt": "2026-12-17T12:43:50.963Z",
+      "discoveredAt": "2026-12-17",
+      "status": "queued",
+      "verificationStatus": "verified",
+      "documentStatus": "pending"
+    },
+    {
+      "id": "medisystem-d0baaa29b65bc246",
+      "company": "MediSystem Pharmacy",
+      "role": "Business Operations Development & Systems Specialist",
+      "url": "https://ca.indeed.com/viewjob?jk=d0baaa29b65bc246",
+      "location": "North York, ON",
+      "workArrangement": "Full-time; confirm office cadence",
+      "pay": "CAD $60,000–$82,500 hiring range",
+      "fit": 75,
+      "track": "Tech delivery / PMO",
+      "postedAt": "2026-12-17T05:27:36.194Z",
+      "discoveredAt": "2026-12-17",
+      "status": "queued",
+      "verificationStatus": "unverified",
+      "documentStatus": "pending"
+    },
+    {
+      "id": "ottpay-52b06bc465b2340e",
+      "company": "OTT Financial Group",
+      "role": "Product Owner",
+      "url": "https://ca.indeed.com/viewjob?jk=52b06bc465b2340e",
+      "location": "Toronto, ON",
+      "workArrangement": "Full-time; confirm office cadence",
+      "pay": "CAD $90,000–$115,000 listed",
+      "fit": 77,
+      "track": "Tech delivery / PMO",
+      "postedAt": "2026-12-17T03:12:41.542Z",
+      "discoveredAt": "2026-12-17",
+      "status": "queued",
+      "verificationStatus": "unverified",
+      "documentStatus": "awaiting_confirmation"
+    },
+    {
+      "id": "protemps-0eb11d963ea88baa",
+      "company": "ProTemps Canada",
+      "role": "Ground Execution Specialist",
+      "url": "https://ca.indeed.com/viewjob?jk=0eb11d963ea88baa",
+      "location": "Mississauga, ON",
+      "workArrangement": "Hybrid; 37.5 hours/week",
+      "pay": "CAD $26.44–$31.25/hr (about $51,558–$60,938/year); confirm base at or above $55,000",
+      "fit": 79,
+      "track": "Other",
+      "postedAt": "2026-12-14T21:03:41.582Z",
+      "discoveredAt": "2026-12-17",
+      "status": "queued",
+      "verificationStatus": "verified",
+      "documentStatus": "pending"
     }
   ]
 }
