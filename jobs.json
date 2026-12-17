@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T13:43:27Z",
+  "updatedAt": "2026-12-17T13:48:53Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2013,7 +2013,8 @@
       "discoveredAt": "2026-12-16",
       "status": "queued",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4503278554/"
     },
     {
       "id": "sobeys-0d20996793cb3076",
