@@ -1285,9 +1285,10 @@
       "fit": 75,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "projectadvisor-99039fa27ec5af2f",
@@ -1317,9 +1318,10 @@
       "fit": 79,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "kcm-6a8425821bbac5cc",
@@ -1333,9 +1335,10 @@
       "fit": 87,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "td-R_1527460",
@@ -1619,11 +1622,12 @@
       "fit": 78,
       "track": "Other",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-14",
       "requisitionId": "31619",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "newmark-cf0f693ca1db823d",
@@ -1652,10 +1656,11 @@
       "fit": 89,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "requisitionId": "4501990695",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "bgis-234811",
