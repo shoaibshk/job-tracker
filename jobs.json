@@ -2038,14 +2038,14 @@
       "url": "https://ca.indeed.com/viewjob?jk=592e850c0384d985",
       "postedAt": "2026-12-16T14:49:01.023Z",
       "location": "Toronto, ON",
-      "workArrangement": "Confirm hours and occasional travel",
+      "workArrangement": "Full-time; confirm weekly hours and occasional travel",
       "pay": "CAD $28–$30/hour; confirm hours and annual equivalent",
       "fit": 87,
       "track": "Print & production",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSchawkProofreader.pdf"
     },
     {
       "id": "whitecap-38ea365508002403",
@@ -2054,14 +2054,15 @@
       "url": "https://ca.indeed.com/viewjob?jk=38ea365508002403",
       "postedAt": "2026-12-17T01:02:50.706Z",
       "location": "Toronto, ON",
-      "workArrangement": "Confirm expected weekly hours; possible occasional travel",
+      "workArrangement": "Full-time; confirm weekly hours; possible occasional travel",
       "pay": "CAD $32.25–$48.35/hour; confirm expected hours",
       "fit": 83,
       "track": "Print & production",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "resumeUrl": "resumes/ShoaibShaikhResumeWhiteCapManufacturingPlanner.pdf",
+      "requisitionId": "WCJR-036481-1"
     },
     {
       "id": "thp-9507",
