@@ -1923,10 +1923,10 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-16T20:50:05.966Z",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
-      "documentStatus": "pending",
+      "status": "ready",
       "verificationStatus": "verified",
-      "requisitionId": "3100995"
+      "requisitionId": "3100995",
+      "resumeUrl": "resumes/ShoaibShaikhResumeQualcommSeniorProgramAnalyst.pdf"
     },
     {
       "id": "deighton-a6502e31858abc19",
