@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:04:50.183Z",
+  "updatedAt": "2026-12-17T13:43:27Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2112,6 +2112,22 @@
       "submitted": true,
       "verificationStatus": "verified",
       "requisitionId": "1770605"
+    },
+    {
+      "id": "aviva-r-176653",
+      "company": "Aviva Canada",
+      "role": "Associate Project Manager",
+      "url": "https://ca.linkedin.com/jobs/view/associate-project-manager-at-aviva-canada-4502311233",
+      "location": "Toronto, ON",
+      "workArrangement": "Hybrid · Full-time",
+      "postedAt": "2026-12-16T23:56:36Z",
+      "discoveredAt": "2026-12-17",
+      "pay": "CAD $85,000–$105,000 base",
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "documentStatus": "pending",
+      "verificationStatus": "verified",
+      "requisitionId": "R-176653"
     }
   ]
 }
