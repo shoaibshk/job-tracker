@@ -82,7 +82,7 @@
 
 /* The surrounding page and the job rows scroll independently. */
 .quick-tools{position:static}
-.jobs .table-wrap{position:relative;max-block-size:clamp(250px,46vh,560px);max-block-size:clamp(250px,46dvh,560px);overflow:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable;scroll-padding-block:44px 8px}
+.jobs .table-wrap{position:relative;max-block-size:var(--job-list-panel-height,470px);overflow:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable;scroll-padding-block:44px 8px}
 .feedback-hint{padding:9px 0;color:var(--muted);font-size:.82rem}
 .feedback-sync{white-space:normal}
 @media(max-width:780px){.jobs .table-wrap{scroll-padding-block:8px}}
@@ -96,3 +96,12 @@
 .jobs .table-wrap::-webkit-scrollbar{width:12px}
 .jobs .table-wrap::-webkit-scrollbar-track{background:#eee8ff}
 .jobs .table-wrap::-webkit-scrollbar-thumb{background:#9c82e9;border:2px solid #eee8ff;border-radius:12px}
+
+/* Resize only the Jobs panel; keep the surrounding page scroll independent. */
+.resize-panel{display:flex;align-items:center;justify-content:center;border-top:1px solid #ddd3f4;margin-top:9px}
+.resize-handle{cursor:ns-resize;touch-action:none;user-select:none;color:#4c3095;background:#f1ebff;border:1px solid #d8c9f8;display:flex;gap:8px;align-items:center;justify-content:center;min-height:42px;min-width:238px;padding:0 18px;font-size:13px;font-weight:750;border-radius:0 0 11px 11px;margin-top:-1px}
+.resize-handle:hover,.resize-handle[data-dragging]{background:#e5d9ff}
+.resize-handle span{font-size:19px;line-height:1}
+html.resizing-jobs{cursor:ns-resize;user-select:none;scroll-behavior:auto}
+.resize-panel[hidden]{display:none!important}
+@media(max-width:780px){.scroll-caption{font-size:11px}}
