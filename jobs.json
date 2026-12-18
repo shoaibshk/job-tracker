@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:12:32Z",
+  "updatedAt": "2026-12-18T01:13:09Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2436,6 +2436,22 @@
       "verificationStatus": "verified",
       "requisitionId": "1766092",
       "workArrangement": "On-site"
+    },
+    {
+      "id": "stantec-1009390",
+      "company": "Stantec",
+      "role": "Junior Project Controller",
+      "url": "https://ca.linkedin.com/jobs/view/junior-project-controller-at-stantec-4503421615",
+      "location": "Toronto, ON",
+      "workArrangement": "Hybrid · full-time",
+      "discoveredAt": "2026-12-17",
+      "pay": "CAD $63,200–$88,400 annually for GTA",
+      "fit": 90,
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "verificationStatus": "unverified",
+      "documentStatus": "pending",
+      "requisitionId": "1009390"
     }
   ]
 }
