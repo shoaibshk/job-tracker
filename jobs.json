@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:05:39.690Z",
+  "updatedAt": "2026-12-18T14:07:17.626Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2250,17 +2250,20 @@
       "id": "millerthomson-61caa677c6807fba",
       "company": "Miller Thomson",
       "role": "Project Coordinator, Enterprise Technology",
-      "url": "https://ca.indeed.com/viewjob?jk=61caa677c6807fba",
+      "url": "https://jobs.dayforcehcm.com/en-CA/mthris/CANDIDATEPORTAL/jobs/1749",
       "location": "Toronto, ON",
       "workArrangement": "20-month contract; confirm office cadence",
       "pay": "CAD $74,000–$79,000 expected salary",
       "fit": 94,
       "track": "Tech delivery / PMO",
-      "postedAt": "2026-12-17T18:21:15.324Z",
+      "postedAt": "2026-12-17",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
-      "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "status": "ready",
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=61caa677c6807fba",
+      "requisitionId": "214",
+      "resumeUrl": "resumes/ShoaibShaikhResumeMillerThomsonEnterpriseTechnologyProjectCoordinator.pdf"
     },
     {
       "id": "scotiabank-281383",
