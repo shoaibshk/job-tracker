@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T22:01:23Z",
+  "updatedAt": "2026-12-18T01:12:32Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2390,6 +2390,52 @@
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "email": "resumes@jlref.com"
+    },
+    {
+      "id": "ey-1760129",
+      "company": "EY",
+      "role": "Forward Deployed Engineer – Rapid Innovation Lab",
+      "url": "https://careers.ey.com/ey/job/Toronto-Toronto-Forward-Deployed-Engineer-Rapid-Innovation-Lab-ON-M5H-0B3/1456192633/",
+      "location": "Toronto, ON",
+      "postedAt": "2026-12-09",
+      "discoveredAt": "2026-12-17",
+      "pay": "CAD $90,500–$136,000 (Senior Tax Staff) or $114,000–$171,000 (Manager)",
+      "track": "AI adoption",
+      "status": "applied",
+      "submitted": true,
+      "verificationStatus": "verified",
+      "requisitionId": "1760129"
+    },
+    {
+      "id": "ey-1767649",
+      "company": "EY",
+      "role": "Resource Management, Supervising Associate (Tax)",
+      "url": "https://careers.ey.com/ey/job/Toronto-Resource-Management%2C-Supervising-Associate-%28Tax%29-ON-M5H-0B3/1465622933/",
+      "location": "Toronto, ON",
+      "postedAt": "2026-12-11",
+      "discoveredAt": "2026-12-17",
+      "pay": "CAD $77,200–$115,800",
+      "track": "Other",
+      "status": "applied",
+      "submitted": true,
+      "verificationStatus": "verified",
+      "requisitionId": "1767649"
+    },
+    {
+      "id": "ey-1766092",
+      "company": "EY",
+      "role": "Manager, Operations & Finance Innovation",
+      "url": "https://careers.ey.com/ey/job/Toronto-Manager%2C-Operations-%26-Finance-Innovation-ON-M5H-0B3/1462349333/",
+      "location": "Toronto, ON",
+      "postedAt": "2026-12-01",
+      "discoveredAt": "2026-12-17",
+      "pay": "CAD $94,100–$144,100",
+      "track": "Tech delivery / PMO",
+      "status": "applied",
+      "submitted": true,
+      "verificationStatus": "verified",
+      "requisitionId": "1766092",
+      "workArrangement": "On-site"
     }
   ]
 }
