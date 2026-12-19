@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:01:33.068Z",
+  "updatedAt": "2026-12-19T01:11:49.328Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -1578,7 +1578,7 @@
       "verificationStatus": "verified",
       "postedAt": "2026-12-15",
       "requisitionId": "145",
-      "documentStatus": "awaiting_confirmation"
+      "documentStatus": "pending"
     },
     {
       "id": "bmo-R260034034",
@@ -1844,10 +1844,11 @@
       "fit": 75,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-16T03:12:11.284Z",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "peoplemark-4500991096",
@@ -1944,9 +1945,10 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-16T19:30:34.531Z",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "documentStatus": "pending",
-      "verificationStatus": "unverified"
+      "verificationStatus": "unverified",
+      "submitted": true
     },
     {
       "id": "bagroup-f413e0decbed2a5d",
@@ -1960,9 +1962,10 @@
       "track": "Print & production",
       "postedAt": "2026-12-16T20:50:10.007Z",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "documentStatus": "pending",
-      "verificationStatus": "verified"
+      "verificationStatus": "verified",
+      "submitted": true
     },
     {
       "id": "buchanan-96eed29cc40fd38d",
@@ -2127,7 +2130,7 @@
       "pay": "CAD $85,000–$105,000 base",
       "track": "Tech delivery / PMO",
       "status": "queued",
-      "documentStatus": "awaiting_confirmation",
+      "documentStatus": "pending",
       "verificationStatus": "verified",
       "requisitionId": "R-176653",
       "originalUrl": "https://ca.linkedin.com/jobs/view/associate-project-manager-at-aviva-canada-4502311233"
@@ -2452,10 +2455,11 @@
       "pay": "CAD $63,200–$88,400 annually for GTA",
       "fit": 90,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "requisitionId": "1009390"
+      "requisitionId": "1009390",
+      "submitted": true
     },
     {
       "id": "homedepot-Req201524",
@@ -2488,12 +2492,13 @@
       "pay": "CAD $105,000–$115,000",
       "fit": 84,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "requisitionId": "R60648",
       "workArrangement": "Remote · full-time",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=72323f2bb3fdd7c7"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=72323f2bb3fdd7c7",
+      "submitted": true
     },
     {
       "id": "tti-8d29fedbcba93cca",
@@ -2806,7 +2811,7 @@
       "track": "Tech delivery / PMO",
       "status": "queued",
       "verificationStatus": "unverified",
-      "documentStatus": "awaiting_confirmation",
+      "documentStatus": "pending",
       "workArrangement": "Hybrid · up to 18 months",
       "deadline": "2027-01-08"
     },
@@ -2821,12 +2826,13 @@
       "pay": "CAD $70,997 starting",
       "fit": 78,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
       "requisitionId": "req2384",
       "workArrangement": "Six-month term · 35 hr/week",
-      "deadline": "2027-01-06"
+      "deadline": "2027-01-06",
+      "submitted": true
     },
     {
       "id": "influicity-6f104448a1e28397",
