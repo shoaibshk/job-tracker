@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:08:49Z",
+  "updatedAt": "2026-12-19T22:05:00Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3210,6 +3210,75 @@
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "workArrangement": "Regional office; frequent dealership travel"
+    },
+    {
+      "id": "atlascopco-179652",
+      "company": "Atlas Copco Group / CPC Pumps International",
+      "role": "Administrator (Document Controller)",
+      "url": "https://www.jobs.atlascopcogroup.com/job/Administrator/179652-en_US/",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=d5c5db4a3d653d2d",
+      "requisitionId": "179652",
+      "location": "Burlington, ON",
+      "postedAt": "2026-12-18",
+      "pay": "CAD $50,000–$60,000 base; confirm at least $55,000",
+      "fit": 91,
+      "track": "Tech delivery / PMO",
+      "status": "ready",
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "resumeUrl": "resumes/ShoaibShaikhResumeAtlasCopcoDocumentController.pdf",
+      "discoveredAt": "2026-12-19"
+    },
+    {
+      "id": "millerwaste-ef8a3b0f6c177bab",
+      "company": "Miller Waste Systems",
+      "role": "Operations Support Analyst",
+      "url": "https://ca.indeed.com/viewjob?jk=ef8a3b0f6c177bab",
+      "location": "Brampton, ON",
+      "postedAt": "2026-12-16T22:05:00.026Z",
+      "pay": "CAD $60,000 base",
+      "fit": 89,
+      "track": "Other",
+      "status": "ready",
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "workArrangement": "Permanent full-time; on-site",
+      "resumeUrl": "resumes/ShoaibShaikhResumeMillerWasteOperationsSupportAnalyst.pdf",
+      "discoveredAt": "2026-12-19"
+    },
+    {
+      "id": "fourseasons-REQ10401353",
+      "company": "Four Seasons Hotels and Resorts",
+      "role": "Manager, Project Delivery",
+      "url": "https://careers.fourseasons.com/us/en/job/REQ10401353/Manager-Project-Delivery",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4504195231/",
+      "requisitionId": "REQ10401353",
+      "location": "Toronto, ON",
+      "postedAt": "2026-12-18",
+      "pay": "CAD $85,000–$125,000 base",
+      "fit": 90,
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "verificationStatus": "unverified",
+      "documentStatus": "ready",
+      "workArrangement": "Hybrid; 3 days in office; 12-month+ fixed term",
+      "resumeUrl": "resumes/ShoaibShaikhResumeFourSeasonsManagerProjectDelivery.pdf",
+      "discoveredAt": "2026-12-19"
+    },
+    {
+      "id": "tcs-4502951007",
+      "company": "Tata Consultancy Services",
+      "role": "Project Management, CM",
+      "url": "https://www.linkedin.com/jobs/view/4502951007/",
+      "location": "Toronto, ON",
+      "postedAt": "2026-12-18T14:08:13.000Z",
+      "pay": "CAD $90,000–$110,000 annually",
+      "fit": 74,
+      "track": "Tech delivery / PMO",
+      "status": "queued",
+      "verificationStatus": "unverified",
+      "documentStatus": "awaiting_confirmation",
+      "discoveredAt": "2026-12-19"
     }
   ]
 }
