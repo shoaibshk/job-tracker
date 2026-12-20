@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:04:03.689Z",
+  "updatedAt": "2026-12-20T22:04:15.499Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3508,10 +3508,13 @@
       "fit": 86,
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-17T17:25:18Z",
-      "documentStatus": "pending",
-      "verificationStatus": "unverified",
-      "status": "queued",
-      "discoveredAt": "2026-12-20"
+      "documentStatus": "ready",
+      "verificationStatus": "verified",
+      "status": "ready",
+      "discoveredAt": "2026-12-20",
+      "resumeUrl": "resumes/ShoaibShaikhResumeAdeccoProjectCoordinatorTechnicalServices.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T22:04:15.499Z"
     },
     {
       "id": "prodigy-4503768583",
