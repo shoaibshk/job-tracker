@@ -28,6 +28,8 @@ function reconcileStatus(oldRows,newRows){
  for(const j of newRows){
    const prior=previous.get(j.id), local=over[j.id];
    if(!local)continue;
+   // An intake or shortlist update must not erase a submission recorded on this device.
+   if(local.submitted===true&&!j.submitted)continue;
    const changedSharedStatus=j.trackerSyncedAt&&(!prior||prior.trackerSyncedAt!==j.trackerSyncedAt);
    const feedbackPending=local.status==="irrelevant";
    if(feedbackPending ? (j.status!=="irrelevant"&&!j.submitted) : !changedSharedStatus)continue;

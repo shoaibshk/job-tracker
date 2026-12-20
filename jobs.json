@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T22:05:00Z",
+  "updatedAt": "2026-12-20T00:23:24Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -109,7 +109,7 @@
       "company": "Burns & McDonnell",
       "role": "Staff Project Specialist",
       "url": "https://ca.indeed.com/viewjob?jk=80d1fc9b0faef8d3",
-      "status": "queued",
+      "status": "closed",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "Full-time; up to 15% travel",
@@ -119,14 +119,15 @@
       "discoveredAt": "2026-12-14",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "requisitionId": "265768"
+      "requisitionId": "265768",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "yuja-571d779f1de58373",
       "company": "YuJa",
       "role": "Client Success Analyst",
       "url": "https://ca.indeed.com/viewjob?jk=571d779f1de58373",
-      "status": "queued",
+      "status": "irrelevant",
       "track": "Tech delivery / PMO",
       "location": "North York, ON",
       "workArrangement": "Office-based; full-time",
@@ -135,14 +136,16 @@
       "postedAt": "2026-12-12T03:12:16.061Z",
       "discoveredAt": "2026-12-14",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "mlse-268ea5f84d440ecc",
       "company": "Maple Leaf Sports & Entertainment",
       "role": "Partnership Sales Coordinator, Global Partnerships",
       "url": "https://mlse.wd3.myworkdayjobs.com/MLSE/job/Toronto-Ontario/Partnership-Sales-Coordinator--Global-Partnerships_JR0001012",
-      "status": "ready",
+      "status": "irrelevant",
       "track": "Print & production",
       "location": "Toronto, ON",
       "workArrangement": "Full-time; client events",
@@ -154,14 +157,16 @@
       "originalUrl": "https://ca.indeed.com/viewjob?jk=268ea5f84d440ecc",
       "requisitionId": "JR0001012",
       "deadline": "2027-01-11",
-      "resumeUrl": "resumes/ShoaibShaikhResumeMLSE.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeMLSE.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "colliers-6050e9a8f2979e9f",
       "company": "Colliers",
       "role": "Office Operations Coordinator",
       "url": "https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site/job/Toronto-Ontario-Canada/Office-Operations-Coordinator_JR18988",
-      "status": "queued",
+      "status": "irrelevant",
       "track": "Other",
       "location": "Toronto, ON",
       "workArrangement": "On-site; travel between downtown offices",
@@ -172,7 +177,9 @@
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=6050e9a8f2979e9f",
-      "requisitionId": "JR18988"
+      "requisitionId": "JR18988",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "bgis-357996e9a84ac087",
@@ -359,12 +366,13 @@
       "fit": 76,
       "track": "Tech delivery / PMO",
       "verificationStatus": "verified",
-      "status": "ready",
+      "status": "closed",
       "deadline": "2026-12-16",
       "requisitionId": "R_1524512",
       "referralStatus": "potential",
       "resumeUrl": "resumes/ShoaibShaikhTD.pdf",
-      "coverLetterUrl": "cover-letters/td-R_1524512.pdf"
+      "coverLetterUrl": "cover-letters/td-R_1524512.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "staples-78588",
@@ -379,11 +387,13 @@
       "fit": 81,
       "track": "Print & production",
       "verificationStatus": "verified",
-      "status": "ready",
+      "status": "irrelevant",
       "requisitionId": "78588",
       "referralStatus": "potential",
       "resumeUrl": "resumes/ShoaibShaikhStaplesCanada.pdf",
-      "coverLetterUrl": "cover-letters/staples-78588.pdf"
+      "coverLetterUrl": "cover-letters/staples-78588.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "mitacs-1831",
@@ -417,9 +427,10 @@
       "fit": 82,
       "track": "Print & production",
       "verificationStatus": "verified",
-      "status": "ready",
+      "status": "closed",
       "resumeUrl": "resumes/ShoaibShaikhPlaybookCo.pdf",
-      "coverLetterUrl": "cover-letters/playbook-4500502713.pdf"
+      "coverLetterUrl": "cover-letters/playbook-4500502713.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "alphapoly-4500538338",
@@ -518,7 +529,7 @@
       "company": "FedEx",
       "role": "Supply Chain Project Manager",
       "url": "https://careers.fedex.com/supply-chain-project-manager/job/P25-403143-1",
-      "status": "ready",
+      "status": "closed",
       "track": "Tech delivery / PMO",
       "location": "Canada (listed in Mississauga, ON)",
       "pay": "Base not posted; confirm CAD $55,000+",
@@ -530,14 +541,15 @@
       "postedAt": "2026-12-09",
       "deadline": "2026-12-16T15:00:00-05:00",
       "resumeUrl": "resumes/ShoaibShaikhFedEx.pdf",
-      "coverLetterUrl": "cover-letters/fedex-P25-403143-1.pdf"
+      "coverLetterUrl": "cover-letters/fedex-P25-403143-1.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "rbc-R-0000194142",
       "company": "RBC",
       "role": "Associate, Operations II – Mail & Distribution",
       "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Associate--Operations-II---Mail---Distribution_R-0000194142-1",
-      "status": "ready",
+      "status": "closed",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "pay": "Base not posted; confirm CAD $55,000+",
@@ -550,7 +562,8 @@
       "deadline": "2026-12-17T23:59:00-05:00",
       "referralStatus": "potential",
       "resumeUrl": "resumes/ShoaibShaikhRBC.pdf",
-      "coverLetterUrl": "cover-letters/rbc-R-0000194142.pdf"
+      "coverLetterUrl": "cover-letters/rbc-R-0000194142.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "pizzahut-5586",
@@ -808,14 +821,15 @@
       "role": "Intermediate Customer Onboarding Specialist",
       "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Toronto/Intermediate-Customer-Onboarding-Specialist_REQ-5701",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "closed",
       "resumeUrl": "resumes/ShoaibShaikhClio.pdf",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid, at least 2 days in office",
       "pay": "CAD $70,200–$95,000",
       "deadline": "2026-12-15",
       "fit": 86,
-      "coverLetterUrl": "cover-letters/clio-REQ-5701.pdf"
+      "coverLetterUrl": "cover-letters/clio-REQ-5701.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "zynga-6215874004",
@@ -887,20 +901,22 @@
       "role": "Senior Project Coordinator, IT",
       "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Sr-Project-Coordinator--IT_2624979",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "closed",
       "id": "cibc-2624979",
       "resumeUrl": "resumes/ShoaibShaikhCIBCSeniorProjectCoordinatorIT2624979.pdf",
-      "coverLetterUrl": "cover-letters/cibc-2624979.pdf"
+      "coverLetterUrl": "cover-letters/cibc-2624979.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "company": "Perri’s Corporation",
       "role": "Creative Project Coordinator",
       "url": "https://ca.indeed.com/viewjob?jk=b7a6ecb8db351f86",
       "track": "Print & production",
-      "status": "ready",
+      "status": "closed",
       "id": "role-perri-s-corporation-b7a6ecb8db351f86",
       "resumeUrl": "resumes/ShoaibShaikhPerrisCorporation.pdf",
-      "coverLetterUrl": "cover-letters/role-perri-s-corporation-b7a6ecb8db351f86.pdf"
+      "coverLetterUrl": "cover-letters/role-perri-s-corporation-b7a6ecb8db351f86.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "company": "Guidewire",
@@ -1043,10 +1059,11 @@
       "role": "Project Coordinator Assistant",
       "url": "https://jobs.globalpayments.com/jobs/R0078497-0",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "closed",
       "id": "role-global-payments-R0078497-0",
       "resumeUrl": "resumes/ShoaibShaikhGlobalPayments.pdf",
-      "coverLetterUrl": "cover-letters/role-global-payments-R0078497-0.pdf"
+      "coverLetterUrl": "cover-letters/role-global-payments-R0078497-0.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "company": "CMiC",
@@ -1081,9 +1098,11 @@
       "role": "AI Enablement Specialist",
       "url": "https://www.jobillico.com/en/job-offer/reliance-comfort-limited-partnership-o-acTphSk/ai-enablement-specialist/17727567",
       "track": "AI adoption",
-      "status": "ready",
+      "status": "applied",
       "id": "role-reliance-home-comfort-17727567",
-      "resumeUrl": "resumes/ShoaibShaikhRelianceHomeComfort.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhRelianceHomeComfort.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z",
+      "submitted": true
     },
     {
       "company": "Konrad",
@@ -1208,7 +1227,7 @@
       "role": "Product Development Specialist, Staples Promotional Products",
       "url": "https://careers.staples.com/en/job/vaughan/specialiste-du-developpement-de-produits-produits-promotionnels-staples/44412/103788082368",
       "track": "Print & production",
-      "status": "queued",
+      "status": "applied",
       "location": "Vaughan, ON",
       "workArrangement": "On-site",
       "pay": "CAD $50,000–$72,000; confirm $55,000+ base",
@@ -1219,7 +1238,9 @@
       "referralStatus": "potential",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "resumeUrl": "resumes/ShoaibShaikhStaplesCanada77978.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhStaplesCanada77978.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z",
+      "submitted": true
     },
     {
       "id": "mckesson-JR0156783",
@@ -1250,10 +1271,11 @@
       "fit": 79,
       "track": "AI adoption",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "skipped",
       "verificationStatus": "verified",
       "requisitionId": "43627",
-      "resumeUrl": "resumes/ShoaibShaikhResumeKPMGAIProductOwner.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeKPMGAIProductOwner.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "kubik-KUB696",
@@ -1302,9 +1324,11 @@
       "fit": 84,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeProjectAdvisorDelivery.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeProjectAdvisorDelivery.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "dentsu-4dbf6e9abf8e01a7",
@@ -1371,9 +1395,11 @@
       "fit": 88,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeCircularMaterialsRevenue.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeCircularMaterialsRevenue.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "mlse-JR0001026-1",
@@ -1456,9 +1482,10 @@
       "fit": 78,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "closed",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "psi-8f55576a8056b7c7",
@@ -1488,9 +1515,10 @@
       "fit": 83,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "closed",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "cbre-47909dd165489615",
@@ -1504,10 +1532,12 @@
       "fit": 80,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
       "requisitionId": "744000167265638",
-      "resumeUrl": "resumes/ShoaibShaikhResumeCBRESalesSupportCoordinator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeCBRESalesSupportCoordinator.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "mckesson-104637865056",
@@ -1556,12 +1586,14 @@
       "fit": 85,
       "track": "Other",
       "discoveredAt": "2026-12-15",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15",
       "requisitionId": "REQ554717",
       "deadline": "2027-03-01",
-      "resumeUrl": "resumes/ShoaibShaikhResumeJLLWorkplaceCoordinator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeJLLWorkplaceCoordinator.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "jvs-gagU0ADGhT",
@@ -1643,10 +1675,12 @@
       "fit": 81,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
       "postedAt": "2026-12-15T22:04:59.473Z",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "hays-4501990695",
@@ -1693,10 +1727,12 @@
       "fit": 75,
       "track": "Other",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
       "postedAt": "2026-12-15T10:05:26.778Z",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "esri-4502739752",
@@ -1758,12 +1794,14 @@
       "fit": 89,
       "track": "Other",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15T05:00:00Z",
       "requisitionId": "2703",
       "deadline": "2027-01-05",
-      "resumeUrl": "resumes/ShoaibShaikhResumeSportingLifeComplianceCoordinator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSportingLifeComplianceCoordinator.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "woodbine-JR1389",
@@ -1912,9 +1950,10 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-16T18:24:19.496Z",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "closed",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumePlanGroupProjectAdministrator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumePlanGroupProjectAdministrator.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "qualcomm-dc47c28f97c9e309",
@@ -1997,11 +2036,13 @@
       "track": "Other",
       "postedAt": "2026-12-16T13:08:00Z",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "email": "recruitment@starlightinvest.com",
-      "contact": "Starlight Recruitment"
+      "contact": "Starlight Recruitment",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "sehealth-199c3bb6e311025a",
@@ -2032,9 +2073,11 @@
       "fit": 80,
       "track": "Other",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "schawk-592e850c0384d985",
@@ -2064,10 +2107,12 @@
       "fit": 83,
       "track": "Print & production",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
       "resumeUrl": "resumes/ShoaibShaikhResumeWhiteCapManufacturingPlanner.pdf",
-      "requisitionId": "WCJR-036481-1"
+      "requisitionId": "WCJR-036481-1",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "thp-9507",
@@ -2165,9 +2210,11 @@
       "track": "Other",
       "postedAt": "2026-12-17T02:02:30.438Z",
       "discoveredAt": "2026-12-17",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeFreseniusKabiPlanningAssociate.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeFreseniusKabiPlanningAssociate.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "shakepay-1ad13326fdd130da",
@@ -2181,9 +2228,11 @@
       "track": "Other",
       "postedAt": "2026-12-17T12:43:50.963Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "medisystem-d0baaa29b65bc246",
@@ -2229,9 +2278,10 @@
       "track": "Other",
       "postedAt": "2026-12-14T21:03:41.582Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "closed",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "bgfuels-db2a0f9c21449b9d",
@@ -2329,9 +2379,11 @@
       "track": "Other",
       "postedAt": "2026-12-17T14:48:33.564Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "canadiantire-04d90c3cfc03fb1b",
@@ -2345,9 +2397,11 @@
       "track": "Other",
       "postedAt": "2026-12-17T19:06:51.915Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "metrosupplychain-7a68b1e4666fc37f",
@@ -2361,9 +2415,11 @@
       "track": "Other",
       "postedAt": "2026-12-17T18:00:39.354Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "metrosupplychain-de2f5a54b2a392d7",
@@ -2377,9 +2433,11 @@
       "track": "Other",
       "postedAt": "2026-12-17T18:00:39.439Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "jlrefrigeration-f3b989f5f8f7eb55",
@@ -2511,10 +2569,12 @@
       "pay": "CAD $48,000–$58,000 base; confirm $55,000+",
       "fit": 76,
       "track": "Other",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "workArrangement": "Toronto HQ · full-time, permanent"
+      "workArrangement": "Toronto HQ · full-time, permanent",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "colliersprojectleaders-5732",
@@ -2545,11 +2605,13 @@
       "pay": "Base not posted; confirm CAD $55,000+",
       "fit": 72,
       "track": "Other",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=c6c71cdab44081b0",
-      "requisitionId": "7150"
+      "requisitionId": "7150",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "samsara-8498922",
@@ -2562,13 +2624,15 @@
       "pay": "CAD $87,125–$102,500 base",
       "fit": 88,
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "requisitionId": "8498922",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=180a911e7e544fb2",
       "workArrangement": "Remote · full-time",
-      "resumeUrl": "resumes/ShoaibShaikhResumeSamsaraScaledImplementationConsultant.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSamsaraScaledImplementationConsultant.pdf",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z",
+      "submitted": true
     },
     {
       "id": "seaboard-18589842",
@@ -2581,13 +2645,15 @@
       "pay": "CAD $60,000–$75,000",
       "fit": 86,
       "track": "Print & production",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "requisitionId": "18589842",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=1a629eb5574cddc5",
       "workArrangement": "On-site · full-time",
-      "resumeUrl": "resumes/ShoaibShaikhResumeSeaboardLogisticsCoordinator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSeaboardLogisticsCoordinator.pdf",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "ops-mto-253544",
@@ -2600,18 +2666,20 @@
       "pay": "CAD $29.53–$34.75/hr; confirm weekly hours",
       "fit": 88,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
       "requisitionId": "253544",
       "deadline": "2027-01-08",
-      "workArrangement": "Permanent · full-time"
+      "workArrangement": "Permanent · full-time",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "lao-j1226-0450",
       "company": "Legal Aid Ontario",
       "role": "Program Analyst",
-      "url": "https://ca.indeed.com/viewjob?jk=20602cf379e7c1eb",
+      "url": "https://legalaid.njoyn.com/cl4/xweb/Xweb.asp?CLID=73708&page=jobdetails&JobID=J1226-0450",
       "location": "Toronto, ON",
       "postedAt": "2026-12-18",
       "discoveredAt": "2026-12-18",
@@ -2619,11 +2687,12 @@
       "fit": 82,
       "track": "Tech delivery / PMO",
       "status": "queued",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "documentStatus": "pending",
       "requisitionId": "J1226-0450",
       "deadline": "2026-12-29",
-      "workArrangement": "Permanent · full-time"
+      "workArrangement": "Permanent · full-time",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=20602cf379e7c1eb"
     },
     {
       "id": "jll-req555228",
@@ -2670,10 +2739,12 @@
       "pay": "Base not posted; confirm CAD $55,000+",
       "fit": 75,
       "track": "Print & production",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "workArrangement": "Full-time"
+      "workArrangement": "Full-time",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "national-c84a67c2db99b965",
@@ -2686,9 +2757,11 @@
       "pay": "CAD $44,800–$56,000; confirm $55,000+",
       "fit": 70,
       "track": "Other",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "cbs-9569",
@@ -2775,12 +2848,14 @@
       "pay": "CAD $73,404–$88,106.40",
       "fit": 79,
       "track": "Print & production",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
       "requisitionId": "R26045232",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=1c5a660a81760548",
-      "workArrangement": "On-site · full-time · overnight"
+      "workArrangement": "On-site · full-time · overnight",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "smoothcommerce-6531549c3e24f0e7",
@@ -3044,9 +3119,11 @@
       "pay": "Base not posted; confirm CAD $55,000+",
       "fit": 84,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "wesco-a7b52c691b9892fc",
@@ -3059,9 +3136,11 @@
       "pay": "CAD $32.59–$42.37/hr; confirm weekly hours",
       "fit": 78,
       "track": "Other",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "watson-18a264052cb89e39",
@@ -3190,10 +3269,12 @@
       "pay": "CAD $55,000–$65,000",
       "fit": 84,
       "track": "Other",
-      "status": "queued",
+      "status": "irrelevant",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "workArrangement": "Full-time; on-site"
+      "workArrangement": "Full-time; on-site",
+      "trackerFeedbackPreviousStatus": "queued",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "dilawri-2287ebae562f5487",
@@ -3239,12 +3320,14 @@
       "pay": "CAD $60,000 base",
       "fit": 89,
       "track": "Other",
-      "status": "ready",
+      "status": "irrelevant",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "workArrangement": "Permanent full-time; on-site",
       "resumeUrl": "resumes/ShoaibShaikhResumeMillerWasteOperationsSupportAnalyst.pdf",
-      "discoveredAt": "2026-12-19"
+      "discoveredAt": "2026-12-19",
+      "trackerFeedbackPreviousStatus": "ready",
+      "trackerSyncedAt": "2026-12-20T00:23:24Z"
     },
     {
       "id": "fourseasons-REQ10401353",
