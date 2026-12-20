@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T00:23:24Z",
+  "updatedAt": "2026-12-20T01:08:40.065Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2295,9 +2295,12 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-17T19:31:27.718Z",
       "discoveredAt": "2026-12-17",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeBGFuelsRetailSystemsProjectSpecialist.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeBGFuelsRetailSystemsProjectSpecialist.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "submitted": true,
+      "trackerSyncedAt": "2026-12-20T01:08:40.065Z"
     },
     {
       "id": "millerthomson-61caa677c6807fba",
@@ -2311,12 +2314,15 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-17",
       "discoveredAt": "2026-12-17",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=61caa677c6807fba",
       "requisitionId": "214",
-      "resumeUrl": "resumes/ShoaibShaikhResumeMillerThomsonEnterpriseTechnologyProjectCoordinator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeMillerThomsonEnterpriseTechnologyProjectCoordinator.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "submitted": true,
+      "trackerSyncedAt": "2026-12-20T01:08:40.065Z"
     },
     {
       "id": "scotiabank-281383",
@@ -3168,11 +3174,14 @@
       "pay": "Base not posted; confirm CAD $55,000+",
       "fit": 91,
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "resumeUrl": "resumes/ShoaibShaikhResumeParaMedProjectCoordinator.pdf",
-      "workArrangement": "Full-time"
+      "workArrangement": "Full-time",
+      "trackerSyncPreviousStatus": "ready",
+      "submitted": true,
+      "trackerSyncedAt": "2026-12-20T01:08:40.065Z"
     },
     {
       "id": "loblaw-R2000743955",
