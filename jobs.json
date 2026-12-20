@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T02:00:32.668Z",
+  "updatedAt": "2026-12-20T14:04:03.689Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3459,6 +3459,75 @@
       "verificationStatus": "verified",
       "documentStatus": "awaiting_confirmation",
       "discoveredAt": "2026-12-19"
+    },
+    {
+      "id": "ibm-148256",
+      "company": "IBM",
+      "role": "Technical Program Manager (TPM)",
+      "url": "https://ca.linkedin.com/jobs/view/technical-program-manager-tpm-at-ibm-4502561917",
+      "requisitionId": "148256",
+      "location": "Toronto, ON",
+      "workArrangement": "Confirm assigned location and office schedule",
+      "pay": "Base not listed; confirm CAD $55,000+",
+      "fit": 86,
+      "track": "Tech delivery / PMO",
+      "postedAt": "2026-12-18T23:23:46Z",
+      "documentStatus": "ready",
+      "verificationStatus": "unverified",
+      "resumeUrl": "resumes/ShoaibShaikhResumeIBMTechnicalProgramManager148256.pdf",
+      "status": "queued",
+      "discoveredAt": "2026-12-20"
+    },
+    {
+      "id": "aecom-j10165279",
+      "company": "AECOM",
+      "role": "Stakeholder Cabinet Coordinator – Airport Project",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000167937197-stakeholder-cabinet-coordinator-airport-project",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4504324050/",
+      "requisitionId": "J10165279",
+      "location": "Mississauga, ON",
+      "workArrangement": "On-site 5 days; Transport Canada clearance eligibility required",
+      "pay": "CAD $75,000–$115,000 listed",
+      "fit": 76,
+      "track": "Tech delivery / PMO",
+      "postedAt": "2026-12-18T17:18:25.286Z",
+      "documentStatus": "ready",
+      "verificationStatus": "verified",
+      "resumeUrl": "resumes/ShoaibShaikhResumeAECOMStakeholderCabinetCoordinator.pdf",
+      "status": "queued",
+      "discoveredAt": "2026-12-20"
+    },
+    {
+      "id": "adecco-4502450708",
+      "company": "Adecco (technical services client)",
+      "role": "Project Coordinator, Construction & Technical Services",
+      "url": "https://www.linkedin.com/jobs/view/4502450708/",
+      "location": "Oshawa, ON",
+      "workArrangement": "Full-time permanent, on-site",
+      "pay": "CAD $70,000–$80,000 listed",
+      "fit": 86,
+      "track": "Tech delivery / PMO",
+      "postedAt": "2026-12-17T17:25:18Z",
+      "documentStatus": "pending",
+      "verificationStatus": "unverified",
+      "status": "queued",
+      "discoveredAt": "2026-12-20"
+    },
+    {
+      "id": "prodigy-4503768583",
+      "company": "Prodigy Group",
+      "role": "Construction Project Coordinator",
+      "url": "https://www.linkedin.com/jobs/view/4503768583/",
+      "location": "Greater Toronto Area, ON",
+      "workArrangement": "Periodic site visits",
+      "pay": "CAD $50,000–$90,000 listed; confirm $55,000+ base",
+      "fit": 72,
+      "track": "Tech delivery / PMO",
+      "postedAt": "2026-12-17T21:00:03Z",
+      "documentStatus": "awaiting_confirmation",
+      "verificationStatus": "unverified",
+      "status": "queued",
+      "discoveredAt": "2026-12-20"
     }
   ]
 }
