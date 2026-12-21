@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T22:06:07.833Z",
+  "updatedAt": "2026-12-21T22:08:03.618Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3589,6 +3589,26 @@
       "verificationStatus": "unverified",
       "fit": 83,
       "discoveredAt": "2026-12-21"
+    },
+    {
+      "id": "ibu-4562301009",
+      "company": "International Business University",
+      "role": "Marketing Project Management Officer",
+      "location": "Toronto, ON",
+      "workArrangement": "Hybrid",
+      "pay": "CAD $52,000–$75,000; confirm at least $55,000 base",
+      "track": "AI adoption",
+      "url": "https://job-boards.greenhouse.io/internationalbusinessuniversity/jobs/4562301009",
+      "applicationUrl": "https://job-boards.greenhouse.io/internationalbusinessuniversity/jobs/4562301009",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=080970f31df99091",
+      "requisitionId": "4562301009",
+      "postedAt": "2026-12-21",
+      "discoveredAt": "2026-12-21",
+      "status": "queued",
+      "submitted": false,
+      "verificationStatus": "verified",
+      "documentStatus": "pending",
+      "fit": 83
     }
   ]
 }
