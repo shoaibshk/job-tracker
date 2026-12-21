@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:04:19.776Z",
+  "updatedAt": "2026-12-21T14:07:19.794Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3534,6 +3534,24 @@
       "verificationStatus": "unverified",
       "status": "queued",
       "discoveredAt": "2026-12-20"
+    },
+    {
+      "id": "atkinsrealis-R-174183",
+      "company": "AtkinsRéalis",
+      "role": "Engineering Coordinator",
+      "url": "https://careers.atkinsrealis.com/en/jobs/engineering-coordinator-r-174183",
+      "location": "Mississauga, ON",
+      "track": "Tech delivery / PMO",
+      "applicationUrl": "https://slihrms.wd3.myworkdayjobs.com/Careers/job/CAONMississauga2251-Speakman-Drive/Engineering-Coordinator_R-174183",
+      "originalUrl": "https://ca.linkedin.com/jobs/view/engineering-coordinator-at-atkinsr%C3%A9alis-4503317989",
+      "requisitionId": "R-174183",
+      "status": "queued",
+      "submitted": false,
+      "discoveredAt": "2026-12-21",
+      "documentStatus": "pending",
+      "verificationStatus": "unverified",
+      "fit": 77,
+      "pay": "Base pay not published; confirm CAD $55,000+"
     }
   ]
 }
