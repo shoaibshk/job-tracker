@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:04:15.499Z",
+  "updatedAt": "2026-12-21T02:04:19.776Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3448,17 +3448,20 @@
       "id": "sgx-f68a1327974680d5",
       "company": "SGX / Schawk Canada (Propelis)",
       "role": "Prepress Proofer",
-      "url": "https://ca.indeed.com/viewjob?jk=f68a1327974680d5",
+      "url": "https://recruiting2.ultipro.com/SGS1000SGSI/JobBoard/97ca74c0-a912-49a2-94d9-461835a67db8/OpportunityDetail?opportunityId=5d6768eb-5f6c-443d-a667-80fd2b37b458",
       "location": "Toronto, ON",
-      "workArrangement": "On-site, full-time; confirm weekly hours",
-      "pay": "CAD $30.00–$31.64/hr; confirm weekly hours and pay floor",
-      "postedAt": "2026-12-17T16:55:16.238Z",
+      "workArrangement": "Toronto on-site; full-time, 40 hrs/week",
+      "pay": "CAD $30.00–$31.64/hr (40 hrs/week; approx. $62,400–$65,811 base annualized)",
+      "postedAt": "2026-12-17T16:54:09.386Z",
       "fit": 79,
       "status": "queued",
       "track": "Print / production",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "discoveredAt": "2026-12-19"
+      "documentStatus": "ready",
+      "discoveredAt": "2026-12-19",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=f68a1327974680d5",
+      "requisitionId": "PREPR008097",
+      "resumeUrl": "resumes/ShoaibShaikhResumeSGXPrepressProoferPREPR008097.pdf"
     },
     {
       "id": "ibm-148256",
