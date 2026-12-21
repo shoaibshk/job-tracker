@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A personal job-search dashboard for organizing opportunities, applications and role-specific résumés.">
 <meta name="theme-color" content="#f4f5fb"><title>Job Tracker | Application Workspace</title>
-<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=landing2">
-<script src="model.js?v=tracker-feedback1" defer></script><script src="app.js?v=landing2" defer></script>
+<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=dashboard3">
+<script src="model.js?v=tracker-feedback1" defer></script><script src="analytics.js?v=dashboard3" defer></script><script src="app.js?v=dashboard3" defer></script>
 <script src="resize.js?v=tracker-resize1" defer></script>
 </head>
 <body>
@@ -40,12 +40,31 @@
 <section id="workspace" class="workspace" aria-labelledby="workspace-title">
  <div class="section-caption"><div><div class="eyebrow">THE WORKSPACE</div><h2 id="workspace-title">Your applications</h2></div><span class="badge" id="sync-badge"><span>●</span> Loading listings…</span></div>
  <nav class="tabbar" aria-label="Workspace views"><div role="tablist" aria-label="Application tracker">
-  <button id="overview-tab" type="button" role="tab" aria-controls="overview-panel" aria-selected="true"><span aria-hidden="true">◉</span> Overview</button>
+  <button id="overview-tab" type="button" role="tab" aria-controls="overview-panel" aria-selected="true"><span aria-hidden="true">◉</span> Dashboard</button>
   <button id="jobs-tab" type="button" role="tab" aria-controls="jobs-panel" aria-selected="false" tabindex="-1"><span aria-hidden="true">▤</span> Jobs <span class="tab-count" id="tab-count">0</span></button>
  </div><button type="button" class="btn small primary" data-add><span aria-hidden="true">+</span> Add job</button></nav>
  <section role="tabpanel" id="overview-panel" aria-labelledby="overview-tab" tabindex="0">
+  <section class="analytics" aria-labelledby="analytics-title">
+    <header class="analytics-header"><div><div class="eyebrow">SEARCH ANALYTICS</div><h3 id="analytics-title">See where your search stands</h3><p>Filter the dashboard, then click any bar or day to see the matching jobs.</p></div><button type="button" class="btn soft small" id="dash-attention">Needs attention</button></header>
+    <div class="analytics-filters" aria-label="Dashboard filters">
+      <label>Added in<select id="dash-period"><option value="">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="60">Last 60 days</option></select></label>
+      <label>Track<select id="dash-track"><option value="">All tracks</option></select></label>
+      <label>Source<select id="dash-source"><option value="">All sources</option><option>Indeed</option><option>LinkedIn</option><option>Employer / other</option><option>Unknown</option></select></label>
+      <label>Status<select id="dash-status"><option value="">All statuses</option><option value="submitted">Confirmed submissions</option></select></label>
+      <label>Saved view<select id="dash-view"><option value="">Custom filters</option><option value="print">Print &amp; production</option><option value="recent">Added this week</option><option value="saved" id="dash-saved-option" hidden>My saved view</option></select></label>
+      <div class="dashboard-tools"><button id="dash-save" type="button" class="btn soft small">Save view</button><button id="dash-reset" type="button" class="btn soft small">Reset</button></div>
+    </div>
+    <p id="dash-scope" class="analytics-scope" aria-live="polite"></p>
+    <div class="analytics-grid">
+      <article class="surface chart-card"><div class="eyebrow">ACTIVITY</div><h4>Jobs added each week</h4><p>Last eight weeks, based on the date added to the tracker.</p><div id="dash-weeks" class="chart-bars"></div><p class="chart-note">Application and interview dates aren’t tracked consistently yet, so they aren’t plotted here.</p></article>
+      <article class="surface chart-card"><div class="chart-top"><div><div class="eyebrow">PIPELINE</div><h4>Results breakdown</h4></div><label>Group by<select id="dash-group"><option value="track">Track</option><option value="source">Source</option></select></label></div>
+      <div class="chart-key"><span>Tracked</span><span>Submitted</span><span>Interview / offer</span></div><div id="dash-groups" class="group-bars"></div><p class="chart-note">Interview / offer reflects current statuses, not a historical response rate.</p></article>
+      <article class="surface chart-card"><div class="eyebrow">DEADLINES</div><h4>Closes in the next 7 days</h4><p>Active jobs with a listed deadline (Toronto time).</p><div id="dash-deadlines" class="chart-calendar"></div></article>
+      <article class="surface chart-card"><div class="eyebrow">BACKLOG</div><h4>Age of your Ready jobs</h4><p>Days since the job was added, not since it became Ready.</p><div id="dash-ages" class="chart-bars"></div></article>
+    </div>
+  </section>
   <div class="overview-grid">
-   <article class="surface panel"><div class="panel-head"><div><div class="eyebrow">STATUS BREAKDOWN</div><h3>Application pipeline</h3></div><span class="badge">All tracked roles</span></div><div class="chart-content"><div id="donut" class="donut" role="img" aria-label="Application status chart"><div class="donut-hole"><strong id="donut-total">0</strong><span>tracked jobs</span></div></div><div class="legend" id="legend"></div></div><p class="panel-foot">Applied includes interviews, offers and rejections if you’ve recorded a submission. Irrelevant, closed and skipped roles aren’t in the active queue.</p></article>
+   <article class="surface panel"><div class="panel-head"><div><div class="eyebrow">STATUS BREAKDOWN</div><h3>Application pipeline</h3></div><span class="badge" id="donut-scope">All tracked roles</span></div><div class="chart-content"><div id="donut" class="donut" role="img" aria-label="Application status chart"><div class="donut-hole"><strong id="donut-total">0</strong><span>tracked jobs</span></div></div><div class="legend" id="legend"></div></div><p class="panel-foot">Applied includes interviews, offers and rejections if you’ve recorded a submission. Irrelevant, closed and skipped roles aren’t in the active queue.</p></article>
 
   </div>
  </section>
@@ -60,6 +79,7 @@
        <button type="button" data-view="all" aria-pressed="false">All jobs <span id="all-count">0</span></button>
      </div>
      <div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search companies or roles" aria-label="Search companies or roles"></label><label><span class="sr-only">Filter by status</span><select id="status-filter"><option value="">All statuses</option><option value="remaining">Remaining queue</option></select></label><label><span class="sr-only">Filter by track</span><select id="track-filter"><option value="">All tracks</option></select></label><button class="btn soft small" id="refresh-shared" type="button">Refresh sync</button></div></div>
+   <div class="chart-selection" id="chart-selection" hidden><span id="chart-selection-text"></span><button type="button" class="btn soft small" id="clear-chart-selection">Clear chart filter</button></div>
    <p id="feedback-hint" class="feedback-hint" hidden>Mark a role Irrelevant to remove it from Active. Sync that feedback so Squeegy can use it in future searches.</p>
    <div class="scroll-caption"><span aria-hidden="true">↕</span> Five listings by default. Scroll inside the list to see the rest.</div>
    <div class="table-wrap" role="region" aria-label="Scrollable job list" id="resizable-jobs" tabindex="0"><table><thead><tr><th scope="col">Company</th><th scope="col">Job link</th><th scope="col">Résumé</th><th scope="col">Cover Letter</th><th scope="col">Hiring contact</th><th scope="col">Status</th></tr></thead><tbody id="rows"></tbody></table></div>

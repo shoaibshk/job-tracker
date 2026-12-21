@@ -148,3 +148,42 @@ html.resizing-jobs{cursor:ns-resize;user-select:none;scroll-behavior:auto}
  .priority-actions a,.priority-actions button{min-height:35px}
 }
 @media(max-width:380px){.landing-metrics .metric{padding-inline:6px;gap:4px}.landing-metrics .metric-arrow{display:none}.priority-heading>span{font-size:.66rem}}
+
+/* Analytics is derived from the same effective records, never a second data store. */
+.analytics{padding:16px;margin:0 0 15px;border:1px solid #dfd5f5;border-radius:18px;background:linear-gradient(125deg,#f3efff,#f9f7ff)}
+.analytics-header,.chart-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.analytics-header h3{margin:4px 0 2px;font-size:clamp(1.25rem,2.7vw,1.65rem);letter-spacing:-.025em}
+.analytics-header p,.chart-card p{color:var(--muted);font-size:.82rem;line-height:1.45;margin:3px 0 8px}
+.analytics-filters{display:flex;gap:8px;align-items:end;flex-wrap:wrap;margin:8px 0}
+.analytics-filters label,.chart-top label{display:grid;gap:3px;font-size:.72rem;font-weight:730;color:var(--muted)}
+.analytics-filters select,.chart-top select{min-height:36px;max-width:100%;min-width:0;background:#fff;border:1px solid #d9ccee;border-radius:8px;color:var(--ink);padding:5px 6px;font:inherit;font-size:.8rem}
+.dashboard-tools{display:flex;gap:4px}
+.analytics-scope{font-size:.76rem;color:var(--muted);margin:2px 0 10px}
+.analytics-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.chart-card{padding:12px;min-width:0;border-radius:14px}
+.chart-card h4{font-size:1rem;line-height:1.25;margin:4px 0 0}
+.chart-card .chart-note{font-size:.72rem;margin:7px 0 0}
+.chart-bars,.group-bars{display:grid;gap:2px}
+.chart-btn{font:inherit;cursor:pointer;background:#fff;border:1px solid transparent;color:var(--ink);border-radius:7px;min-width:0}
+.chart-btn:hover:not(:disabled){background:#f5f0ff;border-color:#e6dcfa}
+.chart-btn:disabled{cursor:default;color:#625774}
+.chart-bars .chart-btn{display:grid;grid-template-columns:minmax(5rem,9rem) minmax(2rem,1fr) 2rem;align-items:center;gap:6px;text-align:left;min-height:28px;font-size:.77rem;padding:2px 5px}
+.chart-bars strong{text-align:right}
+.bar-track{background:#f0ebfa;border-radius:4px;height:10px;display:block;overflow:hidden}
+.bar-fill{display:block;height:100%;background:#7854db;border-radius:4px}
+.chart-key{display:flex;gap:6px 10px;flex-wrap:wrap;font-size:.69rem;color:var(--muted);margin:7px 0}
+.chart-key span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:100%;margin-right:4px;background:#b8a0ec}
+.chart-key span:nth-child(2)::before{background:#724fc8}.chart-key span:nth-child(3)::before{background:#257968}
+.group-row{padding:4px 0;border-top:1px solid var(--line);font-size:.76rem}
+.group-series{display:grid;gap:0;margin-top:1px}
+.series-btn{display:flex;align-items:center;position:relative;text-align:left;min-height:22px;isolation:isolate}
+.series-btn::before{position:absolute;content:"";left:3px;top:5px;height:12px;width:clamp(0px,var(--bar-w),calc(100% - 25px));z-index:-1;background:#b8a0ec;border-radius:3px}
+.series-btn.sent::before{background:#724fc8}.series-btn.interview::before{background:#257968}
+.series-btn span{margin-left:auto;margin-right:5px;font-weight:700}
+.chart-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.day-btn{display:grid;place-items:center;text-align:center;gap:2px;background:#f3edff;border-color:#e7ddf7;padding:5px 1px;min-height:63px}
+.day-btn span,.day-btn small{font-size:.66rem}.day-btn strong{font-size:1.05rem}
+.day-btn:disabled{background:#f9f7fd}
+.chart-selection{display:flex;justify-content:space-between;align-items:center;gap:7px;background:#f2eafd;border:1px solid #ddd0f2;border-radius:9px;padding:6px 8px;margin:8px 0;color:#4b2f8a;font-size:.8rem}
+@media(max-width:770px){.analytics-grid{grid-template-columns:1fr}.analytics-header{flex-wrap:wrap}.analytics-filters label{flex:1 1 100px}.analytics-filters .dashboard-tools{margin-top:6px}}
+@media(max-width:390px){.analytics{padding:9px}.chart-card{padding:9px}.chart-calendar{grid-template-columns:repeat(4,minmax(0,1fr))}}

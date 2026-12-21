@@ -9,6 +9,76 @@ let shared=[],over=Object.create(null),editing=null,timer,booted=false,revision=
 const blank=Object.freeze({company:"",role:"",url:"",contact:"",email:"",resumeUrl:"",status:"queued",track:M.tracks[0],localPdf:false,submitted:false});
 const colors={queued:"#b6a3f4",ready:"#724fe1",applied:"#248d7a",interview:"#2783bb",offer:"#5e6abe",rejected:"#ae5872",closed:"#80728e",skipped:"#d2cadf",irrelevant:"#aa734f"};
 const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
+const A=TrackerAnalytics;
+const dashKey=key+":analytics";
+const dashFields=["period","track","source","status","group"];
+let chartSelection=null,savedChart=null;
+try{savedChart=JSON.parse(localStorage.getItem(dashKey)||"null");}catch{}
+function dashParams(){return Object.fromEntries(dashFields.map(k=>[k,$("#dash-"+k).value]));}
+function chartJobs(label,jobs){
+ $("#search").value="";$("#track-filter").value="";
+ selectTab("jobs",true);setView("all");
+ chartSelection={label,ids:new Set(jobs.map(j=>j.id))};renderTable();workspace.scrollIntoView({block:"start"});
+}
+function chartDate(date,fields={month:"short",day:"numeric"}){
+ return new Intl.DateTimeFormat("en-CA",{...fields,timeZone:"UTC"}).format(new Date(date+"T00:00:00Z"));
+}
+function chartButton(label,n,fn,classes=""){
+ const b=button(label,fn,"chart-btn "+classes);
+ b.disabled=n===0;return b;
+}
+function bars(target,items){
+ const max=Math.max(1,...items.map(x=>x.jobs.length));
+ $(target).replaceChildren(...items.map(({label,jobs})=>{
+   const b=chartButton(label,jobs.length,()=>chartJobs(label,jobs));
+   const line=node("i",null,"bar-track"),fill=node("i",null,"bar-fill");
+   line.setAttribute("aria-hidden","true");fill.style.width=(jobs.length/max*100)+"%";
+   line.append(fill);b.replaceChildren(node("span",label),line,node("strong",jobs.length));return b;
+ }));
+}
+function renderAnalytics(jobs){
+ const f=dashParams(),a=A.analyze(jobs,f),t=M.totals(a.scoped);
+ $("#dash-scope").textContent=a.scoped.length+" of "+jobs.length+" jobs in this dashboard view"+(a.undated?" · "+a.undated+" without a date added":"");
+ const needs=$("#dash-attention");needs.textContent="Needs attention · "+a.attention.length;needs.disabled=!a.attention.length;
+ needs.onclick=()=>chartJobs("Needs attention",a.attention);
+ bars("#dash-weeks",a.weeks.map(w=>({label:"Week of "+chartDate(w.start),jobs:w.jobs})));
+ bars("#dash-ages",a.ages);
+ const max=Math.max(1,...a.groups.map(g=>g.list.length));
+ $("#dash-groups").replaceChildren(...(a.groups.length?a.groups.map(g=>{
+   const el=node("section",null,"group-row");el.append(node("strong",g.label));
+   const stack=node("div",null,"group-series");
+   for(const [label,list,kind] of [["Tracked",g.list,"tracked"],["Submitted",g.submitted,"sent"],["Interview / offer",g.interview,"interview"]]){
+     const b=chartButton(g.label+" · "+label,list.length,()=>chartJobs(g.label+" · "+label,list),"series-btn "+kind);
+     b.setAttribute("aria-label",g.label+", "+label+": "+list.length);
+     b.style.setProperty("--bar-w",list.length/max*100+"%");
+     b.replaceChildren(node("span",String(list.length))); stack.append(b);
+   }
+   el.append(stack);return el;
+ }):[node("p","No jobs match these dashboard filters.","empty")]));
+ $("#dash-deadlines").replaceChildren(...a.deadlines.map((w,i)=>{
+    const label=i===0?"Today":chartDate(w.date,{weekday:"short"}), d=chartDate(w.date);
+    const b=chartButton(label,w.jobs.length,()=>chartJobs("Closes "+d,w.jobs),"day-btn");
+    b.setAttribute("aria-label",label+" "+d+": "+w.jobs.length+" closing");
+    b.replaceChildren(node("span",label),node("strong",w.jobs.length),node("small",d));return b;
+ }));
+ const meaningful=Object.entries(t.status).filter(([,n])=>n>0);
+ let offset=0;const stops=meaningful.map(([s,n])=>{const end=offset+100*n/(t.total||1),v=colors[s]+" "+offset+"% "+end+"%";offset=end;return v;});
+ $("#donut").style.background=stops.length?"conic-gradient("+stops.join(",")+")":"#eeeaf6";
+ $("#donut").setAttribute("aria-label",t.total?meaningful.map(([s,n])=>M.states[s]+": "+n).join(", "):"No jobs match these filters");
+ $("#donut-total").textContent=t.total;$("#donut-scope").textContent=t.total===jobs.length?"All tracked roles":"Filtered jobs";
+ $("#legend").replaceChildren(...meaningful.map(([s,n])=>{
+   const b=button(M.states[s],()=>chartJobs(M.states[s]+" jobs",a.scoped.filter(j=>j.status===s)),"");
+   const dot=node("i");dot.style.background=colors[s];dot.setAttribute("aria-hidden","true");
+   b.replaceChildren(dot,node("span",M.states[s]),node("b",n));return b;
+ }));
+}
+function applyDashboard(settings={}){
+ for(const k of dashFields){
+   const input=$("#dash-"+k), v=settings[k]??(k==="group"?"track":"");
+   input.value=[...input.options].some(o=>o.value===v)?v:(k==="group"?"track":"");
+ }
+ renderAnalytics(all());
+}
 function tell(s){$("#toast").textContent=s;clearTimeout(timer);timer=setTimeout(()=>$("#toast").textContent="",4500);}
 function getLocal(){try{const d=JSON.parse(localStorage.getItem(key)||"{}");for(const [id,p] of Object.entries(d)){if(/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$/.test(id))over[id]=p;}}catch{storageOK=false;}}
 function saveLocal(){try{localStorage.setItem(key,JSON.stringify(over));return true;}catch{storageOK=false;tell("Browser storage is unavailable. Changes may not survive a refresh.");return false;}}
@@ -73,10 +143,11 @@ function selectTab(id,focus=false){
   for(const t of tabs){const on=t.id===id+"-tab";t.setAttribute("aria-selected",String(on));t.tabIndex=on?0:-1;document.getElementById(t.getAttribute("aria-controls")).hidden=!on;if(on&&focus)t.focus();}
   $("#page-scroll").hidden=id!=="jobs";
   if(id==="jobs")renderTable();
+  else renderAnalytics(all());
   const pane=$("#"+id+"-panel");pane.classList.remove("reveal");requestAnimationFrame(()=>pane.classList.add("reveal"));
 }
 function setView(next,updateHash=true){
- view=next;
+ view=next;chartSelection=null;
  $("#status-filter").value="";
  $("#feedback-hint").hidden=next!=="irrelevant";
  $("#status-filter").closest("label").hidden=next==="irrelevant";
@@ -107,13 +178,7 @@ function render(){
   const tiles=[["Ready",counts("ready"),"Open ready jobs","ready"],["Queued",counts("queued"),"Open queued jobs","queued"],["Applied",t.applied,"Open submitted jobs","submitted"]];
   $("#metric-grid").replaceChildren(...tiles.map(([name,n,label,status])=>{const b=node("button",null,"metric metric-"+status);b.type="button";b.setAttribute("aria-label",label+": "+n);b.append(node("b",String(n)),node("strong",name),node("span","→","metric-arrow"));b.onclick=()=>jump(status);return b;}));
   renderFreshness();
-  let offset=0;const stops=[];
-  const meaningful=Object.entries(t.status).filter(([,n])=>n>0);
-  for(const [s,n] of meaningful){const v=offset+100*n/(t.total||1);stops.push(colors[s]+" "+offset+"% "+v+"%");offset=v;}
-  $("#donut").style.background=stops.length?"conic-gradient("+stops.join(",")+")":"#eeeaf6";
-  $("#donut").setAttribute("aria-label",t.total?meaningful.map(([s,n])=>M.states[s]+": "+n).join(", "):"No tracked jobs");
-  $("#donut-total").textContent=t.total;
-  $("#legend").replaceChildren(...Object.entries(t.status).filter(([s,n])=>n>0||["queued","ready","applied"].includes(s)).map(([s,n])=>{const b=node("button");b.type="button";const i=node("i");i.style.background=colors[s];i.setAttribute("aria-hidden","true");b.append(i,node("span",M.states[s]),node("b",n));b.onclick=()=>jump(s);return b;}));
+  if(!$("#overview-panel").hidden)renderAnalytics(jobs);
   const day=torontoDay(), now=Date.now();
   const ends=j=>j.deadline&&(j.deadline.length===10?j.deadline<day:Date.parse(j.deadline)<now);
   const due=j=>j.verificationStatus==="verified"&&j.deadline?Date.parse(j.deadline):Infinity;
@@ -141,7 +206,9 @@ function resumeCell(j){
 }
 function renderTable(){
  const active=document.activeElement?.dataset?.jobstatus;
- const jobs=all(), scope=jobs.filter(j=>M.inView(j,view));
+ const jobs=all(), scope=jobs.filter(j=>M.inView(j,view)&&(!chartSelection||chartSelection.ids.has(j.id)));
+ $("#chart-selection").hidden=!chartSelection;
+ $("#chart-selection-text").textContent=chartSelection?"Dashboard: "+chartSelection.label+" ("+scope.length+")":"";
  const rows=scope.filter(j=>M.matches(j,$("#search").value,shortStatus(),$("#track-filter").value)).sort(M.viewSort(view));
  const els=rows.map(j=>{
    const tr=node("tr");tr.dataset.jobid=j.id;
@@ -275,6 +342,20 @@ $("#status-filter").add(new Option("Confirmed submissions","submitted"));
 for(const t of M.tracks){$("#track-filter").add(new Option(t,t));field("track").add(new Option(t,t));}
 for(const s of ["#search","#status-filter","#track-filter"])$(s).addEventListener(s==="#search"?"input":"change",()=>{jobList.scrollTop=0;renderTable();});
 for(const t of tabs){t.onclick=()=>selectTab(t.id.split("-")[0]);t.onkeydown=e=>{const k=e.key;if(!["ArrowLeft","ArrowRight","Home","End"].includes(k))return;e.preventDefault();const next=k==="Home"?0:k==="End"?tabs.length-1:(tabs.indexOf(t)+(k==="ArrowLeft"?-1:1)+tabs.length)%tabs.length;selectTab(tabs[next].id.split("-")[0],true);};}
+for(const t of M.tracks)$("#dash-track").add(new Option(t,t));
+for(const [st,label] of Object.entries(M.states))$("#dash-status").add(new Option(label,st));
+for(const k of dashFields)$("#dash-"+k).onchange=()=>{$("#dash-view").value="";renderAnalytics(all());};
+$("#dash-saved-option").hidden=!savedChart;
+$("#dash-view").onchange=e=>{
+ const presets={print:{track:"Print & production"},recent:{period:"7"},saved:savedChart};
+ if(e.target.value)applyDashboard(presets[e.target.value]||{});
+};
+$("#dash-save").onclick=()=>{
+ try{savedChart=dashParams();localStorage.setItem(dashKey,JSON.stringify(savedChart));$("#dash-saved-option").hidden=false;$("#dash-view").value="saved";tell("Dashboard filters saved on this device.");}
+ catch{tell("Could not save dashboard filters on this device.");}
+};
+$("#dash-reset").onclick=()=>{$("#dash-view").value="";applyDashboard();};
+$("#clear-chart-selection").onclick=()=>{chartSelection=null;renderTable();};
 const dayParts=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"America/Toronto"});
 function torontoDay(){const p=Object.fromEntries(dayParts.formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+"-"+p.month+"-"+p.day;}
 function renderFreshness(){
