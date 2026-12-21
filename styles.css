@@ -105,3 +105,46 @@
 html.resizing-jobs{cursor:ns-resize;user-select:none;scroll-behavior:auto}
 .resize-panel[hidden]{display:none!important}
 @media(max-width:780px){.scroll-caption{font-size:11px}}
+
+/* Landing: the daily queue, independent of the existing Jobs table. */
+.landing{display:grid;grid-template-columns:minmax(0,1fr);gap:13px;padding:23px 0 15px}
+.landing-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.landing-intro h1{font-size:clamp(1.72rem,3.4vw,2.85rem);line-height:1.06;letter-spacing:-.04em;margin:4px 0 5px}
+.landing-intro h1 em{font-style:normal;color:var(--deep)}
+.landing-intro p{margin:0;color:var(--muted);font-size:.92rem}
+.landing-actions{display:flex;flex-wrap:wrap;gap:8px}
+.landing-actions .btn{min-height:40px;padding:0 13px;white-space:nowrap}
+.landing-meta{display:flex;flex-wrap:wrap;column-gap:22px;row-gap:4px;margin:0;padding:0;color:var(--muted);font-size:.76rem}
+.landing-meta div{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px}
+.landing-meta dt{color:var(--ink);font-weight:700}
+.landing-meta dt::after{content:":"}
+.landing-meta dd{margin:0}
+.landing-priority{padding:13px 15px;background:linear-gradient(110deg,#f1ebff,#ede8fc);border:1px solid #dfd3f7;border-radius:19px}
+.priority-heading{display:flex;justify-content:space-between;align-items:end;gap:8px;margin-bottom:9px}
+.priority-heading h2{margin:2px 0 0;font-size:1.15rem}
+.priority-heading>span{font-size:.74rem;color:var(--muted)}
+.priority-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.priority-grid>.empty{grid-column:1/-1;margin:5px 0}
+.priority-card{display:flex;flex-direction:column;gap:4px;min-width:0;padding:10px 11px;background:#fff;border:1px solid #dfd4f3;border-radius:12px}
+.priority-company{color:var(--deep);font-size:.75rem;font-weight:750;overflow-wrap:anywhere}
+.priority-card h3{font-size:.92rem;margin:0;line-height:1.25;overflow-wrap:anywhere}
+.priority-pay,.priority-deadline{color:var(--muted);margin:0;font-size:.75rem;line-height:1.3}
+.priority-deadline{color:#6642a5;font-weight:650}
+.priority-actions{display:flex;flex-wrap:wrap;gap:6px 13px;margin-top:auto;padding-top:2px}
+.priority-actions a,.priority-actions button{font-weight:700;color:var(--deep);font-size:.78rem;padding:0;text-underline-offset:3px}
+.priority-actions a{display:inline-flex;align-items:center;min-height:32px;text-decoration:underline}
+.landing-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:0}
+.landing-metrics .metric{display:flex;align-items:center;gap:7px;min-height:47px;padding:7px 11px;border-radius:12px}
+.landing-metrics .metric b{font-size:1.31rem;line-height:1;margin:0}
+.landing-metrics .metric strong{font-size:.81rem;margin:0}
+.landing-metrics .metric-arrow{margin-left:auto;color:var(--deep)}
+#overview-panel .overview-grid{grid-template-columns:minmax(0,1fr)}
+.about-flow{display:flex;gap:6px 24px;flex-wrap:wrap;padding-left:19px;font-size:.86rem;font-weight:650;color:var(--deep);margin:8px 0 13px}
+@media(max-width:700px){
+ .landing{gap:11px;padding-top:14px}
+ .landing-intro{align-items:flex-start;flex-direction:column;gap:9px}
+ .priority-grid{grid-template-columns:1fr}
+ .priority-card{padding:8px 10px}
+ .priority-actions a,.priority-actions button{min-height:35px}
+}
+@media(max-width:380px){.landing-metrics .metric{padding-inline:6px;gap:4px}.landing-metrics .metric-arrow{display:none}.priority-heading>span{font-size:.66rem}}

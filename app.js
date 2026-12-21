@@ -4,7 +4,7 @@ const workspace=$("#workspace"), jobList=$(".jobs .table-wrap");
 const key="shoaib-job-tracker-v2:"+location.pathname.replace(/index\.html$/,"");
 const remoteJobs="https://raw.githubusercontent.com/shoaibshk/job-tracker/main/jobs.json";
 const deployed=["shoaibshk.com","www.shoaibshk.com","shoaibshk.github.io"].includes(location.hostname)&&location.pathname.startsWith("/job-tracker");
-let view="active", awaiting=null, checking=false;
+let view="active", awaiting=null, checking=false, scanState=null;
 let shared=[],over=Object.create(null),editing=null,timer,booted=false,revision="",storageOK=true;
 const blank=Object.freeze({company:"",role:"",url:"",contact:"",email:"",resumeUrl:"",status:"queued",track:M.tracks[0],localPdf:false,submitted:false});
 const colors={queued:"#b6a3f4",ready:"#724fe1",applied:"#248d7a",interview:"#2783bb",offer:"#5e6abe",rejected:"#ae5872",closed:"#80728e",skipped:"#d2cadf",irrelevant:"#aa734f"};
@@ -92,7 +92,9 @@ function jump(status){
  selectTab("jobs",true);
  setView(status==="submitted"||status==="applied"?"applied":M.remaining.has(status)||status==="remaining"?"active":status==="irrelevant"?"irrelevant":"all");
  $("#status-filter").value=["submitted","irrelevant"].includes(status)?"":status;
- renderTable();$("#workspace").scrollIntoView({block:"start"});
+ renderTable();
+ if(status==="ready"||status==="queued")history.replaceState(null,"","#"+status);
+ workspace.scrollIntoView({block:"start"});
 }
 function render(){
   const jobs=all(), t=M.totals(jobs);
@@ -101,8 +103,10 @@ function render(){
   $("#applied-count").textContent=t.applied;
   $("#irrelevant-count").textContent=t.status.irrelevant;
   $("#all-count").textContent=t.total;
-  const tiles=[["Tracked jobs",t.total,"All records","▦",""],["Applied",t.applied,"Confirmed submissions","↗","submitted"],["Remaining",t.remaining,t.status.queued+" queued · "+t.status.ready+" ready","→","remaining"]];
-  $("#metric-grid").replaceChildren(...tiles.map(([name,n,note,icon,status])=>{const b=node("button",null,"metric");b.type="button";const i=node("span",icon,"mi");i.setAttribute("aria-hidden","true");b.append(node("b",n),node("strong",name),node("small",note),i);b.onclick=()=>jump(status);return b;}));
+  const counts=state=>jobs.filter(j=>j.status===state&&M.inView(j,"active")).length;
+  const tiles=[["Ready",counts("ready"),"Open ready jobs","ready"],["Queued",counts("queued"),"Open queued jobs","queued"],["Applied",t.applied,"Open submitted jobs","submitted"]];
+  $("#metric-grid").replaceChildren(...tiles.map(([name,n,label,status])=>{const b=node("button",null,"metric metric-"+status);b.type="button";b.setAttribute("aria-label",label+": "+n);b.append(node("b",String(n)),node("strong",name),node("span","→","metric-arrow"));b.onclick=()=>jump(status);return b;}));
+  renderFreshness();
   let offset=0;const stops=[];
   const meaningful=Object.entries(t.status).filter(([,n])=>n>0);
   for(const [s,n] of meaningful){const v=offset+100*n/(t.total||1);stops.push(colors[s]+" "+offset+"% "+v+"%");offset=v;}
@@ -110,8 +114,22 @@ function render(){
   $("#donut").setAttribute("aria-label",t.total?meaningful.map(([s,n])=>M.states[s]+": "+n).join(", "):"No tracked jobs");
   $("#donut-total").textContent=t.total;
   $("#legend").replaceChildren(...Object.entries(t.status).filter(([s,n])=>n>0||["queued","ready","applied"].includes(s)).map(([s,n])=>{const b=node("button");b.type="button";const i=node("i");i.style.background=colors[s];i.setAttribute("aria-hidden","true");b.append(i,node("span",M.states[s]),node("b",n));b.onclick=()=>jump(s);return b;}));
-  const ready=jobs.filter(M.readyForNext).sort(M.freshness).slice(0,4);
-  $("#ready-list").replaceChildren(...(ready.length?ready.map(j=>{const row=node("div",null,"next-row");const wrap=node("div");wrap.append(node("strong",j.company),node("small",j.role));if(j.deadline)wrap.append(node("small","Closes "+formatDate(j.deadline),"job-meta"));const referral=badgeLabels.referralStatus[j.referralStatus];if(referral)wrap.append(node("span",referral,"job-tag referralStatus"));row.append(wrap);const link=j.applicationUrl||j.url||j.originalUrl;if(link)row.append(anchor("Job ↗",link));return row;}):[node("p","No applications with a résumé attached yet.","empty")]));
+  const day=torontoDay(), now=Date.now();
+  const ends=j=>j.deadline&&(j.deadline.length===10?j.deadline<day:Date.parse(j.deadline)<now);
+  const due=j=>j.verificationStatus==="verified"&&j.deadline?Date.parse(j.deadline):Infinity;
+  const recency=j=>Math.max(...[j.postedAt,j.repostedAt].filter(Boolean).map(Date.parse));
+  const ready=jobs.filter(j=>M.inView(j,"active")&&M.readyForNext(j)&&!ends(j)&&(j.applicationUrl||j.url||j.originalUrl)).sort((a,b)=>(due(a)-due(b))||(recency(b)-recency(a))||((b.fit??-1)-(a.fit??-1))||a.id.localeCompare(b.id)).slice(0,3);
+  $("#ready-list").replaceChildren(...(ready.length?ready.map(j=>{
+    const row=node("article",null,"priority-card");
+    row.append(node("div",j.company,"priority-company"),node("h3",j.role));
+    if(j.pay)row.append(node("p",j.pay,"priority-pay"));
+    if(j.verificationStatus==="verified"&&j.deadline)row.append(node("small","Closes "+formatDate(j.deadline),"priority-deadline"));
+    const actions=node("div",null,"priority-actions"), job=anchor("View job ↗",j.applicationUrl||j.url||j.originalUrl);
+    const resume=j.localPdf?button("Résumé PDF ↓",()=>readPdf(j)):anchor("Résumé PDF ↗",j.resumeUrl);
+    job.setAttribute("aria-label","View posting: "+j.company+" "+j.role);
+    resume.setAttribute("aria-label","Open résumé PDF: "+j.company+" "+j.role);
+    actions.append(job,resume); row.append(actions); return row;
+  }):[node("p",revision?"No open jobs with a résumé ready to show.":"Published listings are unavailable.","empty")]));
   if(!$("#jobs-panel").hidden)renderTable();
 }
 function cell(label,...children){const c=node("td");c.dataset.label=label;c.append(...children);return c;}
@@ -196,11 +214,11 @@ $("#open-workflow").onclick=()=>{
  awaiting={id:syncDialog.dataset.id,action:syncDialog.dataset.action,until:Date.now()+180000};
  syncDialog.close();renderTable();setTimeout(()=>refresh(true),4000);
 };
-$("#refresh-shared").onclick=()=>refresh(false);
-window.addEventListener("focus",()=>{if(booted)refresh(true);});
+$("#refresh-shared").onclick=()=>{refresh(false);refreshScan();};
+window.addEventListener("focus",()=>{if(booted){refresh(true);refreshScan();}});
 document.addEventListener("keydown",e=>{
  if(e.key!=="/"||e.metaKey||e.ctrlKey||e.altKey||e.target.matches("input,select,textarea,[contenteditable]")||document.querySelector("dialog[open]"))return;
- e.preventDefault();selectTab("jobs");$("#search").focus();
+ e.preventDefault();goSearch();
 });
 const dialog=$("#job-dialog"),form=$("#job-form"),field=n=>form.elements.namedItem(n);
 function openForm(j){
@@ -257,7 +275,38 @@ $("#status-filter").add(new Option("Confirmed submissions","submitted"));
 for(const t of M.tracks){$("#track-filter").add(new Option(t,t));field("track").add(new Option(t,t));}
 for(const s of ["#search","#status-filter","#track-filter"])$(s).addEventListener(s==="#search"?"input":"change",()=>{jobList.scrollTop=0;renderTable();});
 for(const t of tabs){t.onclick=()=>selectTab(t.id.split("-")[0]);t.onkeydown=e=>{const k=e.key;if(!["ArrowLeft","ArrowRight","Home","End"].includes(k))return;e.preventDefault();const next=k==="Home"?0:k==="End"?tabs.length-1:(tabs.indexOf(t)+(k==="ArrowLeft"?-1:1)+tabs.length)%tabs.length;selectTab(tabs[next].id.split("-")[0],true);};}
-$("#view-queue").onclick=()=>jump("remaining");
+const dayParts=new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"America/Toronto"});
+function torontoDay(){const p=Object.fromEntries(dayParts.formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+"-"+p.month+"-"+p.day;}
+function renderFreshness(){
+ const scan=$("#last-scan"), updated=$("#last-tracker-update");
+ updated.textContent=revision&&Number.isFinite(Date.parse(revision))?formatDate(revision):"Unavailable";
+ if(!scanState)return;
+ if(!scanState.completedAt){scan.textContent="No scan recorded";return;}
+ const summary=scanState.coverage==="partial"?"Partial search":scanState.newMatches===0?"No new matches":scanState.newMatches+" new "+(scanState.newMatches===1?"match":"matches");
+ scan.textContent=formatDate(scanState.completedAt)+" · "+summary;
+ if(Date.now()-Date.parse(scanState.completedAt)>14*60*60*1000)scan.textContent+=" · No recent scan logged";
+}
+async function refreshScan(){
+ const sources=deployed?[remoteJobs.replace(/jobs\.json$/,"scan-status.json")+"?refresh="+Math.floor(Date.now()/10000),"./scan-status.json"]:["./scan-status.json"];
+ for(const url of sources){
+   try{
+     const res=await fetch(url,{cache:"no-store",signal:AbortSignal.timeout(4500)});
+     if(!res.ok)continue;
+     const d=await res.json(), when=typeof d?.completedAt==="string"?Date.parse(d.completedAt):NaN;
+     if(d?.schemaVersion!==1||!Number.isFinite(when)||when>Date.now()+300000||!Number.isInteger(d.newMatches)||d.newMatches<0||!["completed","partial"].includes(d.coverage))continue;
+     if(!scanState?.completedAt||when>=Date.parse(scanState.completedAt))scanState=d;
+     renderFreshness();return;
+   }catch{}
+ }
+ if(!scanState)scanState={};renderFreshness();
+}
+function goSearch(){
+ $("#search").value="";$("#track-filter").value="";
+ selectTab("jobs");setView("active",false);history.replaceState(null,"","#search-jobs");
+ workspace.scrollIntoView({block:"start"});$("#search").focus({preventScroll:true});
+}
+$("#open-ready").onclick=e=>{e.preventDefault();jump("ready");};
+$("#open-search").onclick=e=>{e.preventDefault();goSearch();};
 async function getPublished(){
  const sources=deployed?[remoteJobs,"./jobs.json"]:["./jobs.json"];
  for(const url of sources){
@@ -295,8 +344,11 @@ async function boot(){
  getLocal();
  const target=location.hash.slice(1);
  if(target==="overview")selectTab("overview");
+ else if(["ready","queued"].includes(target))jump(target);
+ else if(target==="search-jobs")goSearch();
  else{selectTab("jobs");setView(["active","applied","irrelevant","all"].includes(target)?target:"active",false);}
  if(["active","applied","irrelevant","all","overview"].includes(target))$("#workspace").scrollIntoView({block:"start"});
+ refreshScan();
  await refresh(true);booted=true;render();
  if("IntersectionObserver" in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("reveal");o.unobserve(e.target);}}));for(const d of [$("#workspace"),$("#about")])o.observe(d);}
 }
