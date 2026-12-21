@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A personal job-search dashboard for organizing opportunities, applications and role-specific résumés.">
+<meta name="theme-color" content="#f4f5fb"><title>Job Tracker | Application Workspace</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="sync-preview.css?v=1">
+<script src="model.js?v=tracker-feedback1" defer></script><script src="analytics.js?v=dashboard3" defer></script><script src="vendor/supabase.js" defer></script><script src="cloud-sync.js" defer></script><script src="sync-preview-app.js?v=1" defer></script>
+<script src="resize.js?v=tracker-resize1" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to tracker</a>
+<header class="mast"><div class="frame mast-inner">
+  <a class="brand" href="#top"><img src="mark.svg" alt="" width="38" height="38"><span>Job Tracker<small>APPLICATION WORKSPACE</small></span></a>
+  <div class="mast-right"><span class="private"><i></i> Public tracker</span><a class="quiet-link" href="#about">How I built this <span aria-hidden="true">↓</span></a></div>
+</div></header>
+<main id="top" class="frame">
+<section class="landing" aria-labelledby="welcome">
+  <div class="landing-intro">
+    <div>
+      <div class="eyebrow">APPLICATION WORKSPACE</div>
+      <h1 id="welcome">Welcome to the <em>tracker.</em></h1>
+      <p>Find your next application and open the right résumé.</p>
+    </div>
+    <div class="landing-actions">
+      <a class="btn primary" href="#ready" id="open-ready">Ready to apply <span aria-hidden="true">↓</span></a>
+      <a class="btn soft" href="#search-jobs" id="open-search">Search jobs</a>
+    </div>
+  </div>
+  <dl class="landing-meta" aria-label="Tracker freshness">
+    <div><dt>Last scan</dt><dd id="last-scan">Checking…</dd></div>
+    <div><dt>Last tracker update</dt><dd id="last-tracker-update">Checking…</dd></div>
+  </dl>
+  <section class="landing-priority" aria-labelledby="priority-title">
+    <div class="priority-heading"><div><div class="eyebrow">NEXT UP</div><h2 id="priority-title">Ready to apply</h2></div><span>Upcoming deadlines first</span></div>
+    <div id="ready-list" class="priority-grid"><p class="empty">Loading job listings…</p></div>
+  </section>
+  <div class="metric-grid landing-metrics" id="metric-grid" aria-label="Filter jobs by status"></div>
+</section>
+<section id="workspace" class="workspace" aria-labelledby="workspace-title">
+ <div class="section-caption"><div><div class="eyebrow">THE WORKSPACE</div><h2 id="workspace-title">Your applications</h2></div><span class="badge" id="sync-badge"><span>●</span> Loading listings…</span></div>
+ <p><strong>Owner sync preview:</strong> Try the example job named “Sync check.” Real listings and the main tracker will not be edited here.</p>
+ <section id="cloud-sync" class="sync-controls" hidden aria-label="Owner status sync">
+  <form><label for="cloud-email">Tracker owner email</label> <input id="cloud-email" name="email" type="email" autocomplete="email" required><button type="submit" class="btn soft small">Send sign-in link</button></form>
+  <button type="button" class="btn soft small" data-signout hidden>Sign out</button>
+  <output aria-live="polite">Checking status sync…</output>
+ </section>
+ <nav class="tabbar" aria-label="Workspace views"><div role="tablist" aria-label="Application tracker">
+  <button id="overview-tab" type="button" role="tab" aria-controls="overview-panel" aria-selected="true"><span aria-hidden="true">◉</span> Dashboard</button>
+  <button id="jobs-tab" type="button" role="tab" aria-controls="jobs-panel" aria-selected="false" tabindex="-1"><span aria-hidden="true">▤</span> Jobs <span class="tab-count" id="tab-count">0</span></button>
+ </div><button type="button" class="btn small primary" data-add><span aria-hidden="true">+</span> Add job</button></nav>
+ <section role="tabpanel" id="overview-panel" aria-labelledby="overview-tab" tabindex="0">
+  <section class="analytics" aria-labelledby="analytics-title">
+    <header class="analytics-header"><div><div class="eyebrow">SEARCH ANALYTICS</div><h3 id="analytics-title">See where your search stands</h3><p>Filter the dashboard, then click any bar or day to see the matching jobs.</p></div><button type="button" class="btn soft small" id="dash-attention">Needs attention</button></header>
+    <div class="analytics-filters" aria-label="Dashboard filters">
+      <label>Added in<select id="dash-period"><option value="">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="60">Last 60 days</option></select></label>
+      <label>Track<select id="dash-track"><option value="">All tracks</option></select></label>
+      <label>Source<select id="dash-source"><option value="">All sources</option><option>Indeed</option><option>LinkedIn</option><option>Employer / other</option><option>Unknown</option></select></label>
+      <label>Status<select id="dash-status"><option value="">All statuses</option><option value="submitted">Confirmed submissions</option></select></label>
+      <label>Saved view<select id="dash-view"><option value="">Custom filters</option><option value="print">Print &amp; production</option><option value="recent">Added this week</option><option value="saved" id="dash-saved-option" hidden>My saved view</option></select></label>
+      <div class="dashboard-tools"><button id="dash-save" type="button" class="btn soft small">Save view</button><button id="dash-reset" type="button" class="btn soft small">Reset</button></div>
+    </div>
+    <p id="dash-scope" class="analytics-scope" aria-live="polite"></p>
+    <div class="analytics-grid">
+      <article class="surface chart-card"><div class="eyebrow">ACTIVITY</div><h4>Jobs added each week</h4><p>Last eight weeks, based on the date added to the tracker.</p><div id="dash-weeks" class="chart-bars"></div><p class="chart-note">Application and interview dates aren’t tracked consistently yet, so they aren’t plotted here.</p></article>
+      <article class="surface chart-card"><div class="chart-top"><div><div class="eyebrow">PIPELINE</div><h4>Results breakdown</h4></div><label>Group by<select id="dash-group"><option value="track">Track</option><option value="source">Source</option></select></label></div>
+      <div class="chart-key"><span>Tracked</span><span>Submitted</span><span>Interview / offer</span></div><div id="dash-groups" class="group-bars"></div><p class="chart-note">Interview / offer reflects current statuses, not a historical response rate.</p></article>
+      <article class="surface chart-card"><div class="eyebrow">DEADLINES</div><h4>Closes in the next 7 days</h4><p>Active jobs with a listed deadline (Toronto time).</p><div id="dash-deadlines" class="chart-calendar"></div></article>
+      <article class="surface chart-card"><div class="eyebrow">BACKLOG</div><h4>Age of your Ready jobs</h4><p>Days since the job was added, not since it became Ready.</p><div id="dash-ages" class="chart-bars"></div></article>
+    </div>
+  </section>
+  <div class="overview-grid">
+   <article class="surface panel"><div class="panel-head"><div><div class="eyebrow">STATUS BREAKDOWN</div><h3>Application pipeline</h3></div><span class="badge" id="donut-scope">All tracked roles</span></div><div class="chart-content"><div id="donut" class="donut" role="img" aria-label="Application status chart"><div class="donut-hole"><strong id="donut-total">0</strong><span>tracked jobs</span></div></div><div class="legend" id="legend"></div></div><p class="panel-foot">Applied includes interviews, offers and rejections if you’ve recorded a submission. Irrelevant, closed and skipped roles aren’t in the active queue.</p></article>
+
+  </div>
+ </section>
+ <section role="tabpanel" id="jobs-panel" aria-labelledby="jobs-tab" tabindex="0" hidden>
+  <article class="surface jobs">
+   <div class="panel-head"><div><div class="eyebrow">OPPORTUNITY LIST</div><h3>Jobs</h3></div><div class="tools"><button class="btn soft small" id="import" type="button">Import JSON</button><button class="btn soft small" id="export" type="button">Export JSON</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></div>
+   <div class="quick-tools">
+     <div class="job-views" role="group" aria-label="Job views">
+       <button type="button" data-view="active" aria-pressed="true">Active <span id="active-count">0</span></button>
+       <button type="button" data-view="applied" aria-pressed="false">Applied <span id="applied-count">0</span></button>
+       <button type="button" data-view="irrelevant" aria-pressed="false">Irrelevant <span id="irrelevant-count">0</span></button>
+       <button type="button" data-view="all" aria-pressed="false">All jobs <span id="all-count">0</span></button>
+     </div>
+     <div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search companies or roles" aria-label="Search companies or roles"></label><label><span class="sr-only">Filter by status</span><select id="status-filter"><option value="">All statuses</option><option value="remaining">Remaining queue</option></select></label><label><span class="sr-only">Filter by track</span><select id="track-filter"><option value="">All tracks</option></select></label><button class="btn soft small" id="refresh-shared" type="button">Refresh sync</button></div></div>
+   <div class="chart-selection" id="chart-selection" hidden><span id="chart-selection-text"></span><button type="button" class="btn soft small" id="clear-chart-selection">Clear chart filter</button></div>
+   <p id="feedback-hint" class="feedback-hint" hidden>Mark a role Irrelevant to remove it from Active. Sync that feedback so Squeegy can use it in future searches.</p>
+   <div class="scroll-caption"><span aria-hidden="true">↕</span> Five listings by default. Scroll inside the list to see the rest.</div>
+   <div class="table-wrap" role="region" aria-label="Scrollable job list" id="resizable-jobs" tabindex="0"><table><thead><tr><th scope="col">Company</th><th scope="col">Job link</th><th scope="col">Résumé</th><th scope="col">Cover Letter</th><th scope="col">Hiring contact</th><th scope="col">Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+   <div class="resize-panel" hidden><div class="resize-handle" role="separator" aria-label="Resize job list" aria-orientation="horizontal" aria-controls="resizable-jobs" tabindex="0" aria-valuemin="160" aria-valuemax="3600"><span aria-hidden="true">↕</span> Drag up or down to resize</div></div>
+   <div class="table-foot"><span id="results-count"></span><span>Scroll inside the job list. Unsynced edits and local PDFs stay on this device.</span></div>
+  </article>
+ </section>
+</section>
+<div class="outside-scroll-hint" id="page-scroll"><strong>↕ Page scroll</strong> Scroll outside the job list to move up to the overview or down to About.</div>
+<section id="about" class="about surface defer-render" aria-labelledby="about-title"><div><div class="eyebrow">PORTFOLIO PROJECT</div><h2 id="about-title">How I built this</h2><p>I built this with AI to make my own job search easier to run.</p><ol class="about-flow"><li>AI shortlists roles</li><li>I review and apply</li><li>The tracker records the outcome</li></ol><p>The dashboard runs in the browser. It does not send emails or submit applications.</p></div><div class="about-spec"><strong>Built by <a href="https://shoaibshk.com/">Shoaib Shaikh</a></strong><span>HTML · CSS · JavaScript</span><strong>Data controls</strong><span>Owner-confirmed status sync · JSON backup · Local PDFs</span></div></section>
+</main>
+<footer class="frame footer"><span>Job Tracker · Personal application workspace</span><button class="link-btn" type="button" id="reset">Clear local changes</button></footer>
+<dialog id="job-dialog" aria-labelledby="dialog-title">
+<form id="job-form">
+ <div class="dialog-head"><div><div class="eyebrow">APPLICATION RECORD</div><h2 id="dialog-title">Add a job</h2></div><button type="button" class="icon-btn" data-close aria-label="Close dialog">×</button></div>
+ <div class="fields">
+ <label>Company <input name="company" required maxlength="100"></label><label>Role title <input name="role" required maxlength="150"></label>
+ <label class="wide">Public job link <input name="url" type="url" placeholder="https://…" maxlength="800"></label>
+ <label>Track <select name="track" required></select></label><label>Status <select name="status" required></select></label>
+ <label>Hiring contact (optional) <input name="contact" maxlength="100"></label><label>Public hiring email (optional) <input name="email" type="email" maxlength="160"></label>
+ <label class="wide">Résumé link (optional) <input name="resumeUrl" type="text" placeholder="https://…" maxlength="800"></label>
+ <label class="wide">Or attach a PDF on this device <input name="resumeFile" type="file" accept=".pdf,application/pdf"><small id="file-hint">PDF up to 10 MB. Files are never uploaded.</small></label>
+ <label id="clear-file-wrap" class="wide check" hidden><input type="checkbox" name="clearFile"> Remove current local PDF</label>
+ </div>
+ <p id="form-error" role="alert"></p>
+ <div class="dialog-actions"><button type="button" class="btn danger" id="delete-job" hidden>Remove job</button><button type="button" class="btn soft" data-close>Cancel</button><button type="submit" class="btn primary">Save job</button></div>
+</form>
+</dialog>
+<dialog id="sync-dialog" class="sync-dialog" aria-labelledby="sync-title">
+ <div class="dialog-head"><div><div class="eyebrow">SHORTLIST FEEDBACK</div><h2 id="sync-title">Sync Irrelevant feedback</h2></div><button type="button" class="icon-btn" id="close-sync" aria-label="Close dialog">×</button></div>
+ <div class="sync-body">
+  <p id="sync-job"></p><p id="sync-choice">Copy the command, open GitHub and choose <strong>Run workflow</strong>. Paste it into the command field, then confirm <strong>Run workflow</strong>. GitHub verifies that you own this tracker.</p>
+  <label>Job status command <input id="sync-command" type="text" readonly></label>
+  <p id="sync-help">This publishes the status on your tracker so Squeegy can read it. It does not send anything to the employer.</p>
+ </div>
+ <div class="dialog-actions"><button class="btn soft" id="close-feedback" type="button">Not now</button><button class="btn soft" id="copy-command" type="button">Copy command</button><a class="btn primary" id="open-workflow" href="https://github.com/shoaibshk/job-tracker/actions/workflows/sync-application.yml" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a></div>
+</dialog>
+<div role="status" id="toast" class="toast"></div>
+<noscript><p class="frame">Enable JavaScript to use the tracker.</p></noscript>
+</body></html>
