@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T22:09:45.482Z",
+  "updatedAt": "2026-12-23T22:12:07.233Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -4021,11 +4021,12 @@
       "pay": "CAD $70,000–$90,000 base",
       "postedAt": "2026-12-23T21:47:57.62Z",
       "fit": 92,
-      "verificationStatus": "unverified",
-      "documentStatus": "pending",
-      "status": "queued",
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "status": "ready",
       "submitted": false,
-      "discoveredAt": "2026-12-23"
+      "discoveredAt": "2026-12-23",
+      "resumeUrl": "resumes/ShoaibShaikhResumeSKYGRiDJuniorBusinessAnalyst.pdf"
     },
     {
       "id": "gtt-26-22412",
@@ -4039,12 +4040,13 @@
       "pay": "CAD $40–$45/hour; annualized equivalent $78,000–$87,750",
       "postedAt": "2026-12-23T18:20:58.99Z",
       "fit": 95,
-      "verificationStatus": "unverified",
-      "documentStatus": "pending",
-      "status": "queued",
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "status": "ready",
       "submitted": false,
       "discoveredAt": "2026-12-23",
-      "requisitionId": "26-22412"
+      "requisitionId": "26-22412",
+      "resumeUrl": "resumes/ShoaibShaikhResumeGTTProjectFinancialSpecialist2622412.pdf"
     }
   ]
 }
