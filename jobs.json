@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T22:08:32.890Z",
+  "updatedAt": "2026-12-23T22:09:45.482Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3628,11 +3628,12 @@
       "postedAt": "2026-12-21",
       "deadline": "2027-01-11",
       "fit": 88,
-      "documentStatus": "pending",
+      "documentStatus": "ready",
       "verificationStatus": "unverified",
       "status": "queued",
       "submitted": false,
-      "discoveredAt": "2026-12-22"
+      "discoveredAt": "2026-12-22",
+      "resumeUrl": "resumes/ShoaibShaikhResumeFalconTransfersProductionSupervisor3747829.pdf"
     },
     {
       "id": "edward-jones-4503614954",
@@ -3686,9 +3687,10 @@
       "submitted": false,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "unverified",
-      "documentStatus": "pending",
+      "documentStatus": "ready",
       "requisitionId": "234950",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=c3c26579179ab580"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=c3c26579179ab580",
+      "resumeUrl": "resumes/ShoaibShaikhResumeBGISProjectCoordinator234950.pdf"
     },
     {
       "id": "uhn-744000168246015",
@@ -3726,9 +3728,10 @@
       "submitted": false,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "unverified",
-      "documentStatus": "pending",
+      "documentStatus": "ready",
       "requisitionId": "R10256",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=bb6a12a7f2e206d0"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=bb6a12a7f2e206d0",
+      "resumeUrl": "resumes/ShoaibShaikhResumeCorpayManagerStrategicInitiatives.pdf"
     },
     {
       "id": "nobelia-f3e55e667d72494e",
@@ -3764,9 +3767,10 @@
       "submitted": false,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "unverified",
-      "documentStatus": "pending",
+      "documentStatus": "ready",
       "requisitionId": "744000168582389",
-      "originalUrl": "https://www.linkedin.com/jobs/view/4504491131/"
+      "originalUrl": "https://www.linkedin.com/jobs/view/4504491131/",
+      "resumeUrl": "resumes/ShoaibShaikhResumeTurnerTownsendAssistantProjectManager744000168582389.pdf"
     },
     {
       "id": "hitachi-R0151653",
@@ -3780,13 +3784,14 @@
       "pay": "CAD $62,124.12–$81,528.76 base",
       "postedAt": "2026-12-22",
       "fit": 91,
-      "status": "queued",
+      "status": "ready",
       "submitted": false,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "verified",
-      "documentStatus": "pending",
+      "documentStatus": "ready",
       "requisitionId": "R0151653",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=a020fc7f5773e1ba"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=a020fc7f5773e1ba",
+      "resumeUrl": "resumes/ShoaibShaikhResumeHitachiRailProjectCoordinatorR0151653.pdf"
     },
     {
       "id": "hitachi-R0151175",
@@ -3820,13 +3825,14 @@
       "pay": "CAD $64,700–$88,990 advertised",
       "postedAt": "2026-12-23T01:15:01.838Z",
       "fit": 91,
-      "status": "queued",
+      "status": "ready",
       "submitted": false,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "verified",
-      "documentStatus": "pending",
+      "documentStatus": "ready",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=563a18856b4d63cb",
-      "requisitionId": "R-2712743"
+      "requisitionId": "R-2712743",
+      "resumeUrl": "resumes/ShoaibShaikhResumeWalmartCanadaProductAnalyst.pdf"
     },
     {
       "id": "klick-63f161aabf9e0482",
@@ -3877,12 +3883,13 @@
       "postedAt": "2026-12-22",
       "fit": 86,
       "verificationStatus": "verified",
-      "documentStatus": "pending",
-      "status": "queued",
+      "documentStatus": "ready",
+      "status": "ready",
       "submitted": false,
       "discoveredAt": "2026-12-23",
       "requisitionId": "R-2742192",
-      "originalUrl": "https://www.linkedin.com/jobs/view/4505602195/"
+      "originalUrl": "https://www.linkedin.com/jobs/view/4505602195/",
+      "resumeUrl": "resumes/ShoaibShaikhResumeWalmartCanadaManagerProjectManagementR2742192.pdf"
     },
     {
       "id": "hm-744000168606760",
@@ -3994,12 +4001,13 @@
       "postedAt": "2026-12-23T18:57:30.419Z",
       "fit": 93,
       "verificationStatus": "verified",
-      "documentStatus": "pending",
-      "status": "queued",
+      "documentStatus": "ready",
+      "status": "ready",
       "submitted": false,
       "discoveredAt": "2026-12-23",
       "requisitionId": "283025",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=2be075aadbbebe1f"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=2be075aadbbebe1f",
+      "resumeUrl": "resumes/ShoaibShaikhResumeScotiabankJuniorBusinessAnalyst283025.pdf"
     },
     {
       "id": "skygrid-d32a93a3090a6ce5",
