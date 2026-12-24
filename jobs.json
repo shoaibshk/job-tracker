@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T22:12:07.233Z",
+  "updatedAt": "2026-12-24T02:06:54.182Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3923,11 +3923,12 @@
       "pay": "CAD $55,000–$65,000 base",
       "postedAt": "2026-12-21T21:42:15.444Z",
       "fit": 86,
-      "verificationStatus": "unverified",
-      "documentStatus": "pending",
-      "status": "queued",
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "status": "ready",
       "submitted": false,
-      "discoveredAt": "2026-12-23"
+      "discoveredAt": "2026-12-23",
+      "resumeUrl": "resumes/ShoaibShaikhResumeSmithAndLongServiceCoordinatorNational.pdf"
     },
     {
       "id": "voyant-339b8670d03c2740",
@@ -3961,7 +3962,7 @@
       "fit": 76,
       "verificationStatus": "unverified",
       "documentStatus": "awaiting_confirmation",
-      "status": "queued",
+      "status": "closed",
       "submitted": false,
       "discoveredAt": "2026-12-23",
       "requisitionId": "REQ182289",
@@ -4047,6 +4048,65 @@
       "discoveredAt": "2026-12-23",
       "requisitionId": "26-22412",
       "resumeUrl": "resumes/ShoaibShaikhResumeGTTProjectFinancialSpecialist2622412.pdf"
+    },
+    {
+      "id": "benevity-d3a24eba-0952-4100-991f-c7a17fa23711",
+      "company": "Benevity",
+      "role": "Project Manager I (Professional Services – Grants)",
+      "track": "Tech delivery / PMO",
+      "url": "https://jobs.ashbyhq.com/benevity/d3a24eba-0952-4100-991f-c7a17fa23711",
+      "applicationUrl": "https://jobs.ashbyhq.com/benevity/d3a24eba-0952-4100-991f-c7a17fa23711/application",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4504944324/",
+      "location": "Toronto, ON",
+      "workArrangement": "Full-time, flexible hybrid; Toronto listed as an eligible office",
+      "pay": "Salary undisclosed; confirm CAD $55,000+ base",
+      "postedAt": "2026-12-23T19:43:59.937Z",
+      "requisitionId": "d3a24eba-0952-4100-991f-c7a17fa23711",
+      "fit": 96,
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "status": "ready",
+      "submitted": false,
+      "discoveredAt": "2026-12-23",
+      "resumeUrl": "resumes/ShoaibShaikhResumeBenevityProjectManagerI.pdf"
+    },
+    {
+      "id": "sobeys-0e9086a8d16e737f",
+      "company": "Sobeys",
+      "role": "Specialist, Store Fulfillment Systems (9-Month Contract)",
+      "track": "Tech delivery / PMO",
+      "url": "https://ca.indeed.com/viewjob?jk=0e9086a8d16e737f",
+      "applicationUrl": "https://ca.indeed.com/viewjob?jk=0e9086a8d16e737f",
+      "location": "Mississauga, ON",
+      "workArrangement": "Full-time 9-month contract; hybrid",
+      "pay": "CAD $69,000–$103,000 indicated by Indeed; employer base/range not confirmed",
+      "postedAt": "2026-12-23T22:15:47.734Z",
+      "fit": 94,
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "status": "ready",
+      "submitted": false,
+      "discoveredAt": "2026-12-23",
+      "resumeUrl": "resumes/ShoaibShaikhResumeSobeysStoreFulfillmentSystems.pdf"
+    },
+    {
+      "id": "hcltech-657a6278ad49a048",
+      "company": "HCLTech",
+      "role": "Project Manager – Scrum Master",
+      "track": "Tech delivery / PMO",
+      "url": "https://ca.indeed.com/viewjob?jk=657a6278ad49a048",
+      "applicationUrl": "https://ca.indeed.com/viewjob?jk=657a6278ad49a048",
+      "location": "Toronto, ON",
+      "workArrangement": "Employment type and office cadence to confirm",
+      "pay": "Salary undisclosed; confirm CAD $55,000+ base",
+      "postedAt": "2026-12-23T22:11:57.032Z",
+      "fit": 87,
+      "verificationStatus": "unverified",
+      "documentStatus": "ready",
+      "status": "queued",
+      "submitted": false,
+      "discoveredAt": "2026-12-23",
+      "resumeUrl": "resumes/ShoaibShaikhResumeHCLTechProjectManagerScrumMaster.pdf"
     }
   ]
 }
