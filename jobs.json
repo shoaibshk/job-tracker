@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T02:10:15.951Z",
+  "updatedAt": "2026-12-25T14:08:08.392Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -4370,6 +4370,47 @@
       "resumeUrl": "resumes/ShoaibShaikhResumeCorpayStrategicInitiativesAnalystR10495.pdf",
       "requisitionId": "R10495",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=6beb4e8fb2312cd3"
+    },
+    {
+      "id": "canadiantire-JR168714",
+      "company": "Canadian Tire Corporation",
+      "role": "Associate Manager, Business Optimization (18 Month Contract)",
+      "track": "AI adoption",
+      "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Associate-Manager--Business-Optimization--18-Month-Contract-_JR168714",
+      "applicationUrl": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Associate-Manager--Business-Optimization--18-Month-Contract-_JR168714",
+      "location": "Toronto, ON",
+      "workArrangement": "18-month full-time contract; four office days per week; occasional Canada travel",
+      "pay": "CAD $33–$54/hour advertised; confirm guaranteed weekly hours and annual base ≥$55,000",
+      "postedAt": "2026-12-22T19:06:30.444Z",
+      "deadline": "2027-01-05",
+      "fit": 90,
+      "verificationStatus": "unverified",
+      "documentStatus": "ready",
+      "status": "queued",
+      "submitted": false,
+      "discoveredAt": "2026-12-25",
+      "resumeUrl": "resumes/ShoaibShaikhResumeCanadianTireAssociateManagerBusinessOptimizationJR168714.pdf",
+      "requisitionId": "JR168714",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=5dfdd671ac7c2685"
+    },
+    {
+      "id": "craver-0eb3efc24595c580",
+      "company": "Craver",
+      "role": "Onboarding Specialist (Remote)",
+      "track": "Tech delivery / PMO",
+      "url": "https://ca.indeed.com/viewjob?jk=0eb3efc24595c580",
+      "applicationUrl": "https://ca.indeed.com/viewjob?jk=0eb3efc24595c580",
+      "location": "Canada (remote)",
+      "workArrangement": "Remote; full-time",
+      "pay": "CAD $50,000–$70,000 advertised; confirm base ≥$55,000",
+      "postedAt": "2026-12-24T16:54:38.519Z",
+      "fit": 88,
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "status": "ready",
+      "submitted": false,
+      "discoveredAt": "2026-12-25",
+      "resumeUrl": "resumes/ShoaibShaikhResumeCraverOnboardingSpecialist.pdf"
     }
   ]
 }
