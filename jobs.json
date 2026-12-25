@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:08:08.392Z",
+  "updatedAt": "2026-12-25T22:12:28.743Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2357,9 +2357,10 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-17T14:40:25.937Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "landmark-f331cd55ffa56060",
@@ -2461,10 +2462,11 @@
       "track": "Other",
       "postedAt": "2026-12-17T17:10:05.057Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
-      "email": "resumes@jlref.com"
+      "email": "resumes@jlref.com",
+      "submitted": true
     },
     {
       "id": "ey-1760129",
@@ -2696,13 +2698,14 @@
       "pay": "CAD $83,897.04–$97,259.67",
       "fit": 82,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "requisitionId": "J1226-0450",
       "deadline": "2026-12-29",
       "workArrangement": "Permanent · full-time",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=20602cf379e7c1eb"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=20602cf379e7c1eb",
+      "submitted": true
     },
     {
       "id": "jll-req555228",
@@ -2838,7 +2841,7 @@
       "pay": "Base not posted; confirm CAD $55,000+",
       "fit": 88,
       "track": "Print & production",
-      "status": "ready",
+      "status": "closed",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "requisitionId": "P25-405074-1",
@@ -2946,9 +2949,10 @@
       "pay": "CAD $50,000–$70,000; confirm $55,000+",
       "fit": 77,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "awaiting_confirmation"
+      "documentStatus": "awaiting_confirmation",
+      "submitted": true
     },
     {
       "id": "opentext-54551",
@@ -3017,11 +3021,12 @@
       "pay": "CAD $58,000–$75,000",
       "fit": 84,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=ffd9ae51289c110e",
-      "workArrangement": "Hybrid · full-time"
+      "workArrangement": "Hybrid · full-time",
+      "submitted": true
     },
     {
       "id": "blackmcdonald-58acabc9189701",
@@ -3082,9 +3087,10 @@
       "pay": "CAD $55,000–$60,000 base",
       "fit": 91,
       "track": "AI adoption",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "aimsio-8c63b888be5be52d",
@@ -3112,11 +3118,12 @@
       "pay": "CAD $50,000–$63,000; verify $55,000+",
       "fit": 84,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "requisitionId": "53059",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=ff7f3603da9317c8"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=ff7f3603da9317c8",
+      "submitted": true
     },
     {
       "id": "guillevin-d93db69a5e659a02",
@@ -3163,9 +3170,10 @@
       "pay": "CAD $58,000–$68,400",
       "fit": 83,
       "track": "Other",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "paramed-39b3171f9b76d85b",
@@ -3234,10 +3242,11 @@
       "pay": "CAD $81,500–$108,600 base",
       "fit": 75,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
-      "requisitionId": "JR0159220"
+      "requisitionId": "JR0159220",
+      "submitted": true
     },
     {
       "id": "granite-829cb497377307fe",
@@ -3354,12 +3363,13 @@
       "pay": "CAD $85,000–$125,000 base",
       "fit": 90,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "ready",
       "workArrangement": "Hybrid; 3 days in office; 12-month+ fixed term",
       "resumeUrl": "resumes/ShoaibShaikhResumeFourSeasonsManagerProjectDelivery.pdf",
-      "discoveredAt": "2026-12-19"
+      "discoveredAt": "2026-12-19",
+      "submitted": true
     },
     {
       "id": "tcs-4502951007",
@@ -3572,8 +3582,8 @@
       "requisitionId": "744000168245124",
       "resumeUrl": "resumes/ShoaibShaikhResumeUHNProjectBusinessProcessAnalyst.pdf",
       "fit": 87,
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "verificationStatus": "verified",
       "discoveredAt": "2026-12-21"
     },
@@ -3587,8 +3597,8 @@
       "location": "Markham, ON",
       "pay": "CAD $50,000–$70,000; confirm at least $55,000 base",
       "workArrangement": "On-site",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "documentStatus": "pending",
       "verificationStatus": "unverified",
       "fit": 83,
@@ -3825,8 +3835,8 @@
       "pay": "CAD $64,700–$88,990 advertised",
       "postedAt": "2026-12-23T01:15:01.838Z",
       "fit": 91,
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "verified",
       "documentStatus": "ready",
@@ -3884,8 +3894,8 @@
       "fit": 86,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
       "requisitionId": "R-2742192",
       "originalUrl": "https://www.linkedin.com/jobs/view/4505602195/",
@@ -3926,8 +3936,8 @@
       "fit": 86,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
       "resumeUrl": "resumes/ShoaibShaikhResumeSmithAndLongServiceCoordinatorNational.pdf"
     },
@@ -4182,8 +4192,8 @@
       "fit": 94,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
       "resumeUrl": "resumes/ShoaibShaikhResumeStaplesCanadaProductSpecialistPrivateLabel79130.pdf",
       "requisitionId": "79130",
@@ -4225,8 +4235,8 @@
       "fit": 89,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
       "resumeUrl": "resumes/ShoaibShaikhResumeEYPeopleAdvisoryServicesTaxProgramManager1773331.pdf",
       "requisitionId": "1773331",
@@ -4324,8 +4334,8 @@
       "fit": 86,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
       "resumeUrl": "resumes/ShoaibShaikhResumeScotiabankAssistantManagerBusinessInitiatives280775.pdf",
       "requisitionId": "280775",
@@ -4411,6 +4421,47 @@
       "submitted": false,
       "discoveredAt": "2026-12-25",
       "resumeUrl": "resumes/ShoaibShaikhResumeCraverOnboardingSpecialist.pdf"
+    },
+    {
+      "id": "gip-d22bc15d53674305",
+      "company": "Green Infrastructure Partners",
+      "role": "Business Data Specialist",
+      "track": "AI adoption",
+      "url": "https://ca.indeed.com/viewjob?jk=d22bc15d53674305",
+      "applicationUrl": "https://ca.indeed.com/viewjob?jk=d22bc15d53674305",
+      "location": "Markham, ON",
+      "workArrangement": "Full-time; confirm office cadence",
+      "pay": "CAD $65,000 expected base",
+      "postedAt": "2026-12-23T19:37:39.107Z",
+      "fit": 91,
+      "verificationStatus": "unverified",
+      "documentStatus": "ready",
+      "status": "queued",
+      "submitted": false,
+      "discoveredAt": "2026-12-25",
+      "resumeUrl": "resumes/ShoaibShaikhResumeGreenInfrastructurePartnersBusinessDataSpecialist.pdf"
+    },
+    {
+      "id": "bmo-R260034988",
+      "company": "BMO Financial Group",
+      "role": "Manager, AI Product Enablement",
+      "track": "AI adoption",
+      "url": "https://www.linkedin.com/jobs/view/4504935626/",
+      "applicationUrl": "https://jobs.bmo.com/global/en/job/R260034988/Manager-AI-Product-Enablement",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=9da7b6be57a82f45",
+      "location": "Toronto, ON",
+      "workArrangement": "One-year contract; hybrid, 3 days in office",
+      "pay": "CAD $70,000–$150,000 advertised salary",
+      "postedAt": "2026-12-23T22:39:38.402Z",
+      "deadline": "2027-01-19",
+      "fit": 79,
+      "verificationStatus": "unverified",
+      "documentStatus": "ready",
+      "status": "queued",
+      "submitted": false,
+      "discoveredAt": "2026-12-25",
+      "resumeUrl": "resumes/ShoaibShaikhResumeBMOAIProductEnablementR260034988.pdf",
+      "requisitionId": "R260034988"
     }
   ]
 }
