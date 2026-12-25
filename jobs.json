@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T22:12:28.743Z",
+  "updatedAt": "2026-12-25T23:28:29.202Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2822,13 +2822,14 @@
       "pay": "Base not posted; confirm CAD $55,000+",
       "fit": 92,
       "track": "AI adoption",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "requisitionId": "6301434004",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=5b4aa3cf57612eff",
       "workArrangement": "Remote",
-      "resumeUrl": "resumes/ShoaibShaikhResumeAppspaceImplementationSpecialist.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeAppspaceImplementationSpecialist.pdf",
+      "submitted": true
     },
     {
       "id": "fedex-p25-405074-1",
@@ -3511,8 +3512,9 @@
       "documentStatus": "ready",
       "verificationStatus": "verified",
       "resumeUrl": "resumes/ShoaibShaikhResumeAECOMStakeholderCabinetCoordinator.pdf",
-      "status": "queued",
-      "discoveredAt": "2026-12-20"
+      "status": "applied",
+      "discoveredAt": "2026-12-20",
+      "submitted": true
     },
     {
       "id": "adecco-4502450708",
