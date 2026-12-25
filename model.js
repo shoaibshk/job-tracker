@@ -84,7 +84,9 @@
     return Object.fromEntries(Object.entries(job).filter(([k,v])=>k!=="id"&&shared[k]!==v));
   }
   const inView=(j,view)=>view==="active"?remaining.has(j.status)&&!j.submitted:view==="applied"?j.submitted:view==="irrelevant"?j.status==="irrelevant":true;
-  const viewSort=(view)=>(a,b)=>(view==="active"?(Number(b.status==="ready")-Number(a.status==="ready")):0)||freshness(a,b);
+  // Put the most recently discovered vacancies first. Ready-only remains a separate filter.
+  const discoveryTime=j=>dateValue(j.discoveredAt,publication(j));
+  const viewSort=(view)=>(a,b)=>((view==="active"||view==="all")?(discoveryTime(b)-discoveryTime(a)||0):0)||freshness(a,b)||(view==="active"?(Number(b.status==="ready")-Number(a.status==="ready")):0);
   const api={inView,viewSort,states,tracks,remaining,canMarkIrrelevant,url,record,dataset,effective,totals,matches,change,patch,freshness,readyForNext,metadataKeys};
   if(typeof module!=="undefined") module.exports=api;else root.TrackerModel=api;
 })(globalThis);
