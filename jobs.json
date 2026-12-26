@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:05:38.348Z",
+  "updatedAt": "2026-12-26T14:08:54.311Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -4468,6 +4468,26 @@
       "discoveredAt": "2026-12-25",
       "resumeUrl": "resumes/ShoaibShaikhResumeBMOAIProductEnablementR260034988.pdf",
       "requisitionId": "R260034988"
+    },
+    {
+      "id": "able-innovations-opg2612",
+      "company": "Able Innovations",
+      "role": "Operations Generalist",
+      "track": "AI adoption",
+      "url": "https://ca.indeed.com/viewjob?jk=cb6c7cf235f764cb",
+      "applicationUrl": "https://ca.indeed.com/viewjob?jk=cb6c7cf235f764cb",
+      "location": "Toronto, ON",
+      "workArrangement": "Full-time; 100% in-office; internal AI workflow automation alongside finance/HR/grants operations",
+      "pay": "CAD $55,000–$70,000 employer careers board; Indeed JD $65,000–$80,000; confirm base",
+      "postedAt": "2026-12-24T16:07:38.114Z",
+      "fit": 88,
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "status": "ready",
+      "submitted": false,
+      "discoveredAt": "2026-12-26",
+      "requisitionId": "OPG2612",
+      "resumeUrl": "resumes/ShoaibShaikhResumeAbleInnovationsOperationsGeneralist.pdf"
     }
   ]
 }
