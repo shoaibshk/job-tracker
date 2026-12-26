@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T23:58:56.639Z",
+  "updatedAt": "2026-12-26T01:13:45.018Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -315,7 +315,7 @@
       "track": "Print & production",
       "fit": 87,
       "verificationStatus": "verified",
-      "status": "ready",
+      "status": "irrelevant",
       "requisitionId": "77943",
       "referralStatus": "potential",
       "resumeUrl": "resumes/ShoaibShaikhStaplesCanadaProductDevelopment.pdf"
@@ -1757,11 +1757,11 @@
       "id": "hillsdale-4502717284",
       "company": "Hillsdale Investment Management",
       "role": "Associate, Operations and Project Management",
-      "url": "https://www.linkedin.com/jobs/view/4502717284/",
+      "url": "https://www.hillsdaleinv.com/about/careers/associate-operations-project-management-private-client-investment-services-january-2027",
       "location": "Toronto, ON",
       "workArrangement": "Full-time; flexible working environment, confirm office cadence",
       "pay": "CAD $80,000–$120,000 estimated pay; confirm base",
-      "deadline": "2026-12-31",
+      "deadline": "2027-01-31",
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
       "status": "ready",
@@ -1769,7 +1769,8 @@
       "postedAt": "2026-12-15T17:03:10Z",
       "resumeUrl": "resumes/ShoaibShaikhResumeHillsdaleOperationsProjectManagement.pdf",
       "email": "careers@hillsdaleinv.com",
-      "contact": "Hillsdale Careers"
+      "contact": "Hillsdale Careers",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4502717284/"
     },
     {
       "id": "kpmg-40262",
