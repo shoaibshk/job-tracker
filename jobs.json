@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T15:45:35.298Z",
+  "updatedAt": "2026-12-26T22:08:40.945Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -4489,6 +4489,25 @@
       "discoveredAt": "2026-12-26",
       "requisitionId": "OPG2612",
       "resumeUrl": "resumes/ShoaibShaikhResumeAbleInnovationsOperationsGeneralist.pdf"
+    },
+    {
+      "id": "indeed-7e58acf43c0a9c18",
+      "company": "AprosSyber",
+      "role": "PMO Reporting & Operations Analyst",
+      "track": "Tech delivery / PMO",
+      "url": "https://ca.indeed.com/viewjob?jk=7e58acf43c0a9c18",
+      "applicationUrl": "https://ca.indeed.com/viewjob?jk=7e58acf43c0a9c18",
+      "location": "Toronto, ON",
+      "workArrangement": "Remote Ontario · full-time 12-month contract; occasional evening coverage",
+      "pay": "CAD $60,000–$70,000 base",
+      "postedAt": "2026-12-26T19:27:48.702Z",
+      "discoveredAt": "2026-12-26",
+      "fit": 89,
+      "status": "ready",
+      "verificationStatus": "verified",
+      "documentStatus": "ready",
+      "submitted": false,
+      "resumeUrl": "resumes/ShoaibShaikhResumeAprosSyberPMOReportingOperationsAnalyst.pdf"
     }
   ]
 }
