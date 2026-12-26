@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T01:13:45.018Z",
+  "updatedAt": "2026-12-26T02:05:38.348Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -779,7 +779,7 @@
       "role": "Publishing Operations Coordinator",
       "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166291329-publishing-operations-coordinator",
       "track": "Print & production",
-      "status": "ready",
+      "status": "closed",
       "resumeUrl": "resumes/ShoaibShaikhPenguinRandomHouseCanada.pdf",
       "location": "Toronto, ON",
       "pay": "Starts at CAD $51,425; upper range not stated, confirm $55,000+",
@@ -2936,10 +2936,11 @@
       "pay": "CAD $51,000–$76,500; confirm $55,000+",
       "fit": 82,
       "track": "AI adoption",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "workArrangement": "Remote"
+      "workArrangement": "Remote",
+      "submitted": true
     },
     {
       "id": "mnp-3dd98d4d329f17c9",
@@ -3075,9 +3076,10 @@
       "pay": "CAD $64,674–$75,453",
       "fit": 82,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true
     },
     {
       "id": "markstone-ebaef4ee3d022a6b",
@@ -3622,8 +3624,8 @@
       "requisitionId": "4562301009",
       "postedAt": "2026-12-21",
       "discoveredAt": "2026-12-21",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "fit": 83
@@ -3759,8 +3761,8 @@
       "pay": "CAD $70,000–$90,000 base",
       "postedAt": "2026-12-21T18:28:09.525Z",
       "fit": 78,
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "unverified",
       "documentStatus": "pending"
@@ -3777,8 +3779,8 @@
       "pay": "CAD $80,000–$110,000 base",
       "postedAt": "2026-12-22T17:11:24.854Z",
       "fit": 76,
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "unverified",
       "documentStatus": "ready",
@@ -3819,8 +3821,8 @@
       "pay": "CAD $62,000–$81,000 base",
       "postedAt": "2026-12-22",
       "fit": 86,
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "verified",
       "documentStatus": "pending",
@@ -3959,8 +3961,8 @@
       "fit": 75,
       "verificationStatus": "unverified",
       "documentStatus": "awaiting_confirmation",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23"
     },
     {
@@ -4218,8 +4220,8 @@
       "fit": 90,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
       "resumeUrl": "resumes/ShoaibShaikhResumeModernNiagaraControlsServiceProjectCoordinatorCONTR004664.pdf",
       "requisitionId": "CONTR004664",
