@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T22:08:40.945Z",
+  "updatedAt": "2026-12-26T22:10:12.239Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -3794,8 +3794,8 @@
       "company": "Hitachi Rail",
       "role": "Project Coordinator",
       "track": "Tech delivery / PMO",
-      "url": "https://careers.hitachi.com/project-coordinator/job/R0151653",
-      "applicationUrl": "https://careers.hitachi.com/project-coordinator/job/R0151653",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Project-Coordinator_R0151653",
+      "applicationUrl": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Project-Coordinator_R0151653",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid; full-time",
       "pay": "CAD $62,124.12–$81,528.76 base",
@@ -3804,11 +3804,12 @@
       "status": "ready",
       "submitted": false,
       "discoveredAt": "2026-12-22",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "documentStatus": "ready",
       "requisitionId": "R0151653",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=a020fc7f5773e1ba",
-      "resumeUrl": "resumes/ShoaibShaikhResumeHitachiRailProjectCoordinatorR0151653.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeHitachiRailProjectCoordinatorR0151653.pdf",
+      "deadline": "2026-12-26"
     },
     {
       "id": "hitachi-R0151175",
