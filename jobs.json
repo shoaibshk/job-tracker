@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T14:08:54.311Z",
+  "updatedAt": "2026-12-26T15:45:35.298Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -2969,12 +2969,13 @@
       "pay": "CAD $60,000–$90,000",
       "fit": 72,
       "track": "Other",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "awaiting_confirmation",
       "requisitionId": "54551",
       "workArrangement": "Remote",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=e49f14df7e983ab6"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=e49f14df7e983ab6",
+      "submitted": true
     },
     {
       "id": "citi-261015612",
