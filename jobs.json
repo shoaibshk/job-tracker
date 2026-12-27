@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:13:00.285Z",
+  "updatedAt": "2026-12-27T22:06:28.626Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -187,7 +187,7 @@
       "company": "BGIS",
       "role": "Tenant Services Coordinator",
       "url": "https://ca.indeed.com/viewjob?jk=357996e9a84ac087",
-      "status": "queued",
+      "status": "closed",
       "track": "Other",
       "location": "Toronto, ON",
       "workArrangement": "On-site; regular full-time",
