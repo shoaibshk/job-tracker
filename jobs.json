@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:06:28.626Z",
+  "updatedAt": "2026-12-28T02:05:37.589Z",
   "jobs": [
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -1833,15 +1833,15 @@
       "url": "https://jobs.dayforcehcm.com/en-CA/sobeys/SobeysBackstageExternalSite/jobs/28270",
       "location": "Mississauga, ON",
       "workArrangement": "Confirm office cadence",
-      "pay": "CAD $69,000–$103,000 listed on Indeed; confirm employer base",
+      "pay": "CAD $69,000–$103,000 employer-listed salary",
       "fit": 87,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
       "status": "queued",
       "verificationStatus": "verified",
-      "postedAt": "2026-12-15T06:00:00Z",
+      "postedAt": "2026-12-15T05:00:00Z",
       "requisitionId": "5617",
-      "deadline": "2026-12-30",
+      "deadline": "2027-01-08",
       "documentStatus": "pending"
     },
     {
@@ -4095,19 +4095,22 @@
       "company": "Sobeys",
       "role": "Specialist, Store Fulfillment Systems (9-Month Contract)",
       "track": "Tech delivery / PMO",
-      "url": "https://ca.indeed.com/viewjob?jk=0e9086a8d16e737f",
-      "applicationUrl": "https://ca.indeed.com/viewjob?jk=0e9086a8d16e737f",
+      "url": "https://jobs.dayforcehcm.com/en-CA/sobeys/SobeysBackstageExternalSite/jobs/29083",
+      "applicationUrl": "https://jobs.dayforcehcm.com/en-CA/sobeys/SobeysBackstageExternalSite/jobs/29083",
       "location": "Mississauga, ON",
       "workArrangement": "Full-time 9-month contract; hybrid",
-      "pay": "CAD $69,000–$103,000 indicated by Indeed; employer base/range not confirmed",
-      "postedAt": "2026-12-23T22:15:47.734Z",
+      "pay": "CAD $69,000–$103,000 employer-listed salary",
+      "postedAt": "2026-12-23T05:00:00Z",
       "fit": 94,
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "status": "ready",
       "submitted": false,
       "discoveredAt": "2026-12-23",
-      "resumeUrl": "resumes/ShoaibShaikhResumeSobeysStoreFulfillmentSystems.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSobeysStoreFulfillmentSystems.pdf",
+      "requisitionId": "5952",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=0e9086a8d16e737f",
+      "deadline": "2027-01-08"
     },
     {
       "id": "hcltech-657a6278ad49a048",
