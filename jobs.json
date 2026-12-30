@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T22:08:42.231Z",
+  "updatedAt": "2026-12-30T02:04:12.198Z",
   "jobs": [
     {
       "id": "wawanesa-10640",
@@ -53,12 +53,12 @@
       "pay": "Not posted; confirm CAD $55,000+ base",
       "fit": 88,
       "postedAt": "2026-12-28T16:28:36.131Z",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "resumeUrl": "resumes/ShoaibShaikhResumeAlanOperationsExpertCanadianMarket.pdf",
       "discoveredAt": "2026-12-29",
-      "submitted": false
+      "submitted": true
     },
     {
       "id": "diageo-JR1133762",
@@ -4105,8 +4105,8 @@
       "fit": 93,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
       "requisitionId": "554",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=741d12bf3d4abd7b",
@@ -4510,8 +4510,8 @@
       "fit": 90,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-25",
       "resumeUrl": "resumes/ShoaibShaikhResumeCanadianTireAssociateManagerBusinessOptimizationJR168714.pdf",
       "requisitionId": "JR168714",
@@ -4571,8 +4571,8 @@
       "fit": 79,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-25",
       "resumeUrl": "resumes/ShoaibShaikhResumeBMOAIProductEnablementR260034988.pdf",
       "requisitionId": "R260034988"
@@ -4591,8 +4591,8 @@
       "fit": 88,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-26",
       "requisitionId": "OPG2612",
       "resumeUrl": "resumes/ShoaibShaikhResumeAbleInnovationsOperationsGeneralist.pdf"
@@ -4610,10 +4610,10 @@
       "postedAt": "2026-12-26T19:27:48.702Z",
       "discoveredAt": "2026-12-26",
       "fit": 89,
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
+      "submitted": true,
       "resumeUrl": "resumes/ShoaibShaikhResumeAprosSyberPMOReportingOperationsAnalyst.pdf"
     },
     {
@@ -4673,10 +4673,10 @@
       "fit": 91,
       "postedAt": "2026-12-28T20:14:30.28Z",
       "discoveredAt": "2026-12-28",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
+      "submitted": true,
       "resumeUrl": "resumes/ShoaibShaikhResumeWorkEDCurriculumProjectManager.pdf"
     }
   ]
