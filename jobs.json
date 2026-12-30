@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:04:12.198Z",
+  "updatedAt": "2026-12-30T05:47:49.515Z",
   "jobs": [
     {
       "id": "wawanesa-10640",
@@ -4287,8 +4287,8 @@
       "fit": 87,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
       "resumeUrl": "resumes/ShoaibShaikhResumeBDOBizAppsBusinessAnalystMaySeptember2027.pdf"
     },
