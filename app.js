@@ -95,12 +95,15 @@ const all=()=>M.effective(shared,over);
 function reconcileStatus(oldRows,newRows){
  const previous=new Map(oldRows.map(j=>[j.id,j]));
  let changed=false;
+ const original=JSON.stringify(over);
  for(const j of newRows){
    const prior=previous.get(j.id), local=over[j.id];
    if(!local)continue;
    // An intake or shortlist update must not erase a submission recorded on this device.
    if(local.submitted===true&&!j.submitted)continue;
-   const changedSharedStatus=j.trackerSyncedAt&&(!prior||prior.trackerSyncedAt!==j.trackerSyncedAt);
+   // The initial fetch has no prior server snapshot. An historical sync
+   // timestamp is not evidence that the local edit was superseded.
+   const changedSharedStatus=!!prior&&j.trackerSyncedAt&&prior.trackerSyncedAt!==j.trackerSyncedAt;
    const feedbackPending=local.status==="irrelevant";
    if(feedbackPending ? (j.status!=="irrelevant"&&!j.submitted) : !changedSharedStatus)continue;
    if(Object.hasOwn(local,"status")||Object.hasOwn(local,"submitted")){
@@ -109,7 +112,11 @@ function reconcileStatus(oldRows,newRows){
       changed=true;
    }
  }
- if(changed)saveLocal();
+ if(changed){
+   // Save the pre-reconciliation state before overwriting local edits.
+   try{localStorage.setItem(key+":reconcile-backup",original);}catch{over=JSON.parse(original);return;}
+   saveLocal();
+ }
 }
 function persist(job){const delta=M.patch(shared.find(j=>j.id===job.id),job);if(Object.keys(delta).length)over[job.id]=delta;else delete over[job.id];return saveLocal();}
 function anchor(name,href){const a=node("a",name);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a;}
@@ -283,6 +290,7 @@ $("#open-workflow").onclick=()=>{
 };
 $("#refresh-shared").onclick=()=>{refresh(false);refreshScan();};
 window.addEventListener("focus",()=>{if(booted){refresh(true);refreshScan();}});
+setInterval(()=>{if(booted&&!document.hidden&&!document.querySelector("dialog[open]")){refresh(true);refreshScan();}},60000);
 document.addEventListener("keydown",e=>{
  if(e.key!=="/"||e.metaKey||e.ctrlKey||e.altKey||e.target.matches("input,select,textarea,[contenteditable]")||document.querySelector("dialog[open]"))return;
  e.preventDefault();goSearch();
@@ -363,7 +371,8 @@ function renderFreshness(){
  updated.textContent=revision&&Number.isFinite(Date.parse(revision))?formatDate(revision):"Unavailable";
  if(!scanState)return;
  if(!scanState.completedAt){scan.textContent="No scan recorded";return;}
- const summary=scanState.coverage==="partial"?"Partial search":scanState.newMatches===0?"No new matches":scanState.newMatches+" new "+(scanState.newMatches===1?"match":"matches");
+ const matches=scanState.newMatches===0?"No new matches":scanState.newMatches+" new "+(scanState.newMatches===1?"match":"matches");
+ const summary=matches+(scanState.coverage==="partial"?" · Partial search":"");
  scan.textContent=formatDate(scanState.completedAt)+" · "+summary;
  if(Date.now()-Date.parse(scanState.completedAt)>14*60*60*1000)scan.textContent+=" · No recent scan logged";
 }
@@ -406,6 +415,7 @@ async function refresh(quiet){
    const {data,latest}=await getPublished();
    // Do not overwrite a fresher in-memory snapshot with a cached Pages deployment.
    if(!latest&&shared.length&&revision>=data.updatedAt){if(!quiet)tell("Live GitHub sync is temporarily unavailable.");return;}
+   if(quiet&&shared.length&&revision===data.updatedAt&&!awaiting)return;
    reconcileStatus(shared,data.jobs);
    shared=data.jobs.map(j=>({...j,localPdf:false}));revision=data.updatedAt;
    $("#sync-badge").textContent=latest?"Listings updated "+(revision.slice(0,10)||"recently"):"Showing last published copy";
