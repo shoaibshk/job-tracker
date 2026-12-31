@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:17:12.332Z",
+  "updatedAt": "2026-12-31T14:20:50.506Z",
   "jobs": [
     {
       "id": "cibc-963dd81a1bfcf8fc",
@@ -18,8 +18,9 @@
       "status": "queued",
       "referralStatus": "potential",
       "verificationStatus": "unverified",
-      "documentStatus": "awaiting_confirmation",
-      "submitted": false
+      "documentStatus": "ready",
+      "submitted": false,
+      "resumeUrl": "resumes/ShoaibShaikhResumeCIBCBusinessSystemsAnalystIntermediate.pdf"
     },
     {
       "id": "bayshore-26007671",
@@ -196,11 +197,12 @@
       "pay": "CAD $85,000–$110,000 base",
       "fit": 83,
       "postedAt": "2026-12-29T15:49:54.389Z",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
+      "documentStatus": "ready",
       "discoveredAt": "2026-12-29",
-      "submitted": false
+      "submitted": false,
+      "resumeUrl": "resumes/ShoaibShaikhResumeWawanesaSolutionAnalystII.pdf"
     },
     {
       "id": "flynn-82d3a1382acbcf28",
