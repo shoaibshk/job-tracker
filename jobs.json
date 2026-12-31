@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:07:20.488542Z",
+  "updatedAt": "2026-12-31T14:17:12.332Z",
   "jobs": [
     {
       "id": "cibc-963dd81a1bfcf8fc",
@@ -35,9 +35,8 @@
       "fit": 77,
       "postedAt": "2026-12-31T00:03:40.946Z",
       "discoveredAt": "2026-12-31",
-      "status": "queued",
+      "status": "skipped",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
       "submitted": false
     },
     {
