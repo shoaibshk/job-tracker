@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:20:50.506Z",
+  "updatedAt": "2026-12-31T22:01:34.961659+00:00",
   "jobs": [
+    {
+      "id": "amico-16886143",
+      "company": "Amico Corporation",
+      "role": "Junior AI & Automation Engineer",
+      "track": "AI adoption",
+      "url": "https://amico.catsone.com/careers/78578/jobs/16886143-Junior-AI-and-Automation-Engineer-Amico-Corporation",
+      "applicationUrl": "https://amico.catsone.com/careers/78578/jobs/16886143-Junior-AI-and-Automation-Engineer-Amico-Corporation",
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=e82e3f45d617fb2c",
+      "location": "Richmond Hill, ON",
+      "workArrangement": "Full-time; on-site Monday–Friday",
+      "pay": "CAD $60,000 base; dependent on qualifications",
+      "fit": 82,
+      "postedAt": "2026-12-31T21:13:37.91Z",
+      "discoveredAt": "2026-12-31",
+      "status": "queued",
+      "requisitionId": "16886143",
+      "verificationStatus": "verified",
+      "documentStatus": "awaiting_confirmation",
+      "submitted": false
+    },
     {
       "id": "cibc-963dd81a1bfcf8fc",
       "company": "CIBC",
