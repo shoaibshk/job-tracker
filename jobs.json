@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T22:05:24.544Z",
+  "updatedAt": "2027-01-01T22:10:57.460Z",
   "jobs": [
     {
       "id": "curbex-89917af0918ae3dd",
@@ -13,13 +13,14 @@
       "location": "Bolton, ON",
       "workArrangement": "Full-time, on-site; Monday–Friday, 4 p.m.–midnight, 40 hours/week",
       "pay": "CAD $28+/hour, $58,240+ annualized at 40 hours/week",
-      "fit": 83,
+      "fit": 91,
       "postedAt": "2026-12-30T22:12:15.808Z",
       "discoveredAt": "2027-01-01",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "submitted": false
+      "documentStatus": "ready",
+      "submitted": false,
+      "resumeUrl": "resumes/ShoaibShaikhResumeCurbexPrintProductionTeamLead.pdf"
     },
     {
       "id": "bmo-R260035130",
@@ -53,15 +54,16 @@
       "location": "Toronto, ON (277 Front Street West)",
       "workArrangement": "Full-time; non-contract; confirm on-site arrangement",
       "pay": "CAD $82,683–$112,734 employer pay range",
-      "fit": 79,
+      "fit": 86,
       "postedAt": "2026-12-31T18:15:12Z",
       "discoveredAt": "2027-01-01",
       "deadline": "2027-01-16T04:55:00Z",
-      "status": "queued",
+      "status": "ready",
       "requisitionId": "117932",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "submitted": false
+      "documentStatus": "ready",
+      "submitted": false,
+      "resumeUrl": "resumes/ShoaibShaikhResumeMetrolinxBusinessAnalyst117932.pdf"
     },
     {
       "id": "bgis-235008",
