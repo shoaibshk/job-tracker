@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T22:10:57.460Z",
+  "updatedAt": "2027-01-01T22:25:57.296Z",
   "jobs": [
     {
       "id": "curbex-89917af0918ae3dd",
@@ -181,11 +181,13 @@
       "discoveredAt": "2026-12-30",
       "deadline": "2027-01-06",
       "requisitionId": "ae2e2f03-cc96-44f6-a4a9-cae101c8d37d",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeLightspeedImplementationConsultant.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeLightspeedImplementationConsultant.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "ghs-D9-77F",
@@ -241,11 +243,13 @@
       "fit": 87,
       "postedAt": "2026-12-30T16:58:18.185Z",
       "discoveredAt": "2026-12-30",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeNorthernLevelConstructionProjectCoordinator.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeNorthernLevelConstructionProjectCoordinator.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "aquila-fk0zgzz",
@@ -262,10 +266,12 @@
       "fit": 78,
       "postedAt": "2026-12-29",
       "discoveredAt": "2026-12-30",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "awaiting_confirmation",
-      "submitted": false
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "cooperators-CHANG007355",
@@ -282,11 +288,13 @@
       "fit": 91,
       "postedAt": "2026-12-29T21:05:07.762Z",
       "discoveredAt": "2026-12-30",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeCooperatorsChangeManagementConsultant.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeCooperatorsChangeManagementConsultant.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "wawanesa-10640",
@@ -301,12 +309,14 @@
       "pay": "CAD $85,000–$110,000 base",
       "fit": 83,
       "postedAt": "2026-12-29T15:49:54.389Z",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "discoveredAt": "2026-12-29",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeWawanesaSolutionAnalystII.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeWawanesaSolutionAnalystII.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "flynn-82d3a1382acbcf28",
@@ -364,12 +374,14 @@
       "fit": 82,
       "postedAt": "2026-12-28",
       "deadline": "2027-01-11",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "ready",
       "resumeUrl": "resumes/ShoaibShaikhResumeDiageoCommercialInnovationAssociate.pdf",
       "discoveredAt": "2026-12-29",
-      "submitted": false
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "goc-c6eedf1d9d76f1a9",
@@ -385,13 +397,15 @@
       "fit": 85,
       "postedAt": "2026-12-28T14:38:49.459Z",
       "discoveredAt": "2026-12-29",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
+      "submitted": true,
       "contact": "Cidalia Sluce, Executive Director",
       "email": "csluce@gyneoncology.ca",
-      "resumeUrl": "resumes/ShoaibShaikhResumeGOCProjectAdministrativeAssistant.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeGOCProjectAdministrativeAssistant.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "shyftlabs-d9dbbd8b",
@@ -399,7 +413,7 @@
       "role": "Technical Project Manager",
       "url": "https://jobs.lever.co/shyftlabs/d9dbbd8b-a5f1-406a-85c8-2552b3304963",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=16e97ce21fe90daf",
-      "status": "ready",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid; 3 office days/week",
@@ -409,14 +423,17 @@
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
       "requisitionId": "d9dbbd8b-a5f1-406a-85c8-2552b3304963",
-      "resumeUrl": "resumes/ShoaibShaikhResumeShyftLabs.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeShyftLabs.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "arbor-8f0ed25bf7a1c766",
       "company": "Arbor Memorial",
       "role": "Business Analyst",
       "url": "https://ca.indeed.com/viewjob?jk=8f0ed25bf7a1c766",
-      "status": "ready",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "On-site 5 days/week; full-time 6-month contract",
@@ -425,7 +442,10 @@
       "postedAt": "2026-12-15T01:00:19.253Z",
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeArborMemorial.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeArborMemorial.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "highliner-85169687e414a9b0",
@@ -449,7 +469,7 @@
       "company": "Diamond Schmitt Architects",
       "role": "Administrative Project Coordinator / Document Control",
       "url": "https://ca.indeed.com/viewjob?jk=99f36b2243b70d7a",
-      "status": "ready",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "Office cadence not stated",
@@ -458,7 +478,10 @@
       "postedAt": "2026-12-14T17:58:35.473Z",
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeDiamondSchmitt.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeDiamondSchmitt.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "atkinsrealis-R-173496",
@@ -484,7 +507,7 @@
       "role": "Data Quality & Integration Analyst, Credit Product & Data Management",
       "url": "https://morningstar.wd5.myworkdayjobs.com/MorningstarDBRS/job/Toronto/Data-Research-Analyst_AP-24150125",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=5cb2d79deee3021e",
-      "status": "ready",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid",
@@ -494,7 +517,10 @@
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
       "requisitionId": "AP-24150125",
-      "resumeUrl": "resumes/ShoaibShaikhResumeMorningstarDBRS.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeMorningstarDBRS.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "burns-mcdonnell-265768",
@@ -632,7 +658,7 @@
       "role": "Specialist, Operations and Workforce Management",
       "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Specialist%2C-Operations-and-Workforce-Management-ON-M5H-0A9/136165-en_US/",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "location": "Toronto, ON; other Canadian locations eligible",
       "workArrangement": "Hybrid; Eastern Time hours",
       "pay": "CAD $58,000–$96,000 base; may be bonus-eligible",
@@ -641,7 +667,10 @@
       "discoveredAt": "2026-12-14",
       "verificationStatus": "verified",
       "requisitionId": "136165",
-      "resumeUrl": "resumes/ShoaibShaikhResumeDeloitte.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeDeloitte.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "mettler-toledo-24178",
@@ -649,7 +678,7 @@
       "role": "Project Manager, Product Inspection",
       "url": "https://jobs.mt.com/en/job/mississauga/project-manager/36870/104488480544",
       "track": "Print & production",
-      "status": "queued",
+      "status": "applied",
       "location": "Mississauga, ON",
       "pay": "CAD $80,000–$95,000 advertised",
       "workArrangement": "Travel within Canada and the U.S. required",
@@ -658,7 +687,10 @@
       "discoveredAt": "2026-12-14",
       "requisitionId": "24178",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation"
+      "documentStatus": "awaiting_confirmation",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "livenation-JR-94603",
@@ -839,9 +871,12 @@
       "track": "Print & production",
       "documentStatus": "pending",
       "verificationStatus": "unverified",
-      "status": "queued",
+      "status": "applied",
       "coverLetterUrl": "cover-letters/alphapoly-4500538338.pdf",
-      "resumeUrl": "resumes/ShoaibShaikhAlphaPoly4500538338.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhAlphaPoly4500538338.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "greenhouse-supply-chain-planner-236",
@@ -867,7 +902,7 @@
       "company": "Citi",
       "role": "IT Project Analyst",
       "url": "https://jobs.citi.com/job/mississauga/it-project-analyst/287/104434845680",
-      "status": "ready",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Mississauga, ON",
       "pay": "CAD $79,320–$110,680",
@@ -878,7 +913,10 @@
       "workArrangement": "Hybrid",
       "postedAt": "2026-12-10",
       "resumeUrl": "resumes/ShoaibShaikhCiti.pdf",
-      "coverLetterUrl": "cover-letters/citi-261015017.pdf"
+      "coverLetterUrl": "cover-letters/citi-261015017.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "avanade-R00380428",
@@ -963,7 +1001,7 @@
       "company": "Pizza Hut Canada",
       "role": "Marketing Coordinator",
       "url": "https://jobs.pizzahut.com/job/marketing-coordinator/remote/14196/",
-      "status": "ready",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "location": "Vaughan, ON",
       "pay": "CAD $66,100–$74,250",
@@ -976,7 +1014,10 @@
       "referralStatus": "potential",
       "applicationUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=931b0842-1be6-43d9-9649-f7c49d151ad6&jobId=14196",
       "resumeUrl": "resumes/ShoaibShaikhPizzaHutCanada.pdf",
-      "coverLetterUrl": "cover-letters/pizzahut-5586.pdf"
+      "coverLetterUrl": "cover-letters/pizzahut-5586.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "scotiabank-608832017",
@@ -1071,12 +1112,15 @@
       "role": "Project Manager",
       "url": "https://job-boards.greenhouse.io/bgbx/jobs/8468681?gh_src=agencyroles",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhBGBx.pdf",
       "location": "GTA, ON",
       "pay": "CAD $70,000–$100,000",
       "fit": 81,
-      "coverLetterUrl": "cover-letters/bgbx-8468681.pdf"
+      "coverLetterUrl": "cover-letters/bgbx-8468681.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "bell-433629",
@@ -1129,12 +1173,15 @@
       "role": "Print Project Manager",
       "url": "https://ca.linkedin.com/jobs/view/print-project-manager-at-tc-transcontinental-4446874876",
       "track": "Print & production",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhTCTranscontinental.pdf",
       "location": "Aurora, ON",
       "pay": "CAD $60,000–$63,000",
       "fit": 91,
-      "coverLetterUrl": "cover-letters/tc-4446874876.pdf"
+      "coverLetterUrl": "cover-letters/tc-4446874876.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "onxpress-607866817",
@@ -1200,13 +1247,16 @@
       "role": "Junior Project Manager",
       "url": "https://djeholdings.wd5.myworkdayjobs.com/en-US/edelman-careers-e200/job/Toronto-Ontario-Canada/Junior-Project-Manager_JR103799",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhEdelman.pdf",
       "location": "Toronto, ON",
       "workArrangement": "Hybrid",
       "pay": "CAD $50,000–$65,000 (confirm $55,000+ base)",
       "fit": 84,
-      "coverLetterUrl": "cover-letters/edelman-JR103799.pdf"
+      "coverLetterUrl": "cover-letters/edelman-JR103799.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "clio-REQ-5701",
@@ -1230,12 +1280,15 @@
       "role": "Associate Manager, Business Operations",
       "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6215874004",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "resumeUrl": "resumes/ShoaibShaikhZynga.pdf",
       "location": "Toronto, ON",
       "pay": "CAD $71,400–$105,660",
       "fit": 81,
-      "coverLetterUrl": "cover-letters/zynga-6215874004.pdf"
+      "coverLetterUrl": "cover-letters/zynga-6215874004.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "EliseAI",
@@ -1264,10 +1317,13 @@
       "role": "Production Project Manager",
       "url": "https://pclgraphics.applytojob.com/apply/ez2U27CIyu/Production-Project-Manager",
       "track": "Print & production",
-      "status": "ready",
+      "status": "applied",
       "id": "jazzhr-ez2U27CIyu",
       "resumeUrl": "resumes/ShoaibShaikhPCLGraphics.pdf",
-      "coverLetterUrl": "cover-letters/jazzhr-ez2U27CIyu.pdf"
+      "coverLetterUrl": "cover-letters/jazzhr-ez2U27CIyu.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "CIBC",
@@ -1316,10 +1372,13 @@
       "role": "Technology Value & Adoption Specialist",
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/AI-Enablement-Specialist-Senior_JR_15335",
       "track": "AI adoption",
-      "status": "ready",
+      "status": "applied",
       "id": "guidewire-JR_15335",
       "resumeUrl": "resumes/ShoaibShaikhGuidewire.pdf",
-      "coverLetterUrl": "cover-letters/guidewire-JR_15335.pdf"
+      "coverLetterUrl": "cover-letters/guidewire-JR_15335.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "Upshop",
@@ -1337,10 +1396,13 @@
       "role": "ERP Program Coordinator",
       "url": "https://ca.indeed.com/m/viewjob?jk=9f0060e9238aa696",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "id": "indeed-9f0060e9238aa696",
       "resumeUrl": "resumes/ShoaibShaikhGreenfieldGlobal.pdf",
-      "coverLetterUrl": "cover-letters/indeed-9f0060e9238aa696.pdf"
+      "coverLetterUrl": "cover-letters/indeed-9f0060e9238aa696.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "Foodtastic",
@@ -1358,10 +1420,13 @@
       "role": "Specialist, Agency Operations",
       "url": "https://careers.loblaw.ca/specialist-agency-operations/job/R2000739091",
       "track": "Print & production",
-      "status": "ready",
+      "status": "applied",
       "id": "loblaw-R2000739091",
       "resumeUrl": "resumes/ShoaibShaikhLoblaw.pdf",
-      "coverLetterUrl": "cover-letters/loblaw-R2000739091.pdf"
+      "coverLetterUrl": "cover-letters/loblaw-R2000739091.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "Scotiabank",
@@ -1379,10 +1444,13 @@
       "role": "Continuous Improvement Project Coordinator",
       "url": "https://spinmaster.wd3.myworkdayjobs.com/en-US/SpinMaster_Careers/job/Continuous-Improvement-Project-Coordinator_R5136",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "id": "role-spin-master-tinuous-Improvement-Project-Coordinator_R5136",
       "resumeUrl": "resumes/ShoaibShaikhSpinMaster.pdf",
-      "coverLetterUrl": "cover-letters/role-spin-master-tinuous-Improvement-Project-Coordinator_R5136.pdf"
+      "coverLetterUrl": "cover-letters/role-spin-master-tinuous-Improvement-Project-Coordinator_R5136.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "First National",
@@ -1432,20 +1500,26 @@
       "role": "AI Enablement Specialist",
       "url": "https://ca.linkedin.com/jobs/view/ai-enablement-specialist-at-simon-kucher-4433982673",
       "track": "AI adoption",
-      "status": "ready",
+      "status": "applied",
       "id": "role-simon-kucher-blement-specialist-at-simon-kucher-4433982673",
       "resumeUrl": "resumes/ShoaibShaikhSimonKucher.pdf",
-      "coverLetterUrl": "cover-letters/role-simon-kucher-blement-specialist-at-simon-kucher-4433982673.pdf"
+      "coverLetterUrl": "cover-letters/role-simon-kucher-blement-specialist-at-simon-kucher-4433982673.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "Adyen",
       "role": "Project Operations Specialist",
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8383647",
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "id": "role-adyen-8383647",
       "resumeUrl": "resumes/ShoaibShaikhAdyen.pdf",
-      "coverLetterUrl": "cover-letters/role-adyen-8383647.pdf"
+      "coverLetterUrl": "cover-letters/role-adyen-8383647.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "Global Payments",
@@ -1482,9 +1556,12 @@
       "role": "Production Coordinator",
       "url": "https://www.randstad.ca/jobs/production-coordinator_toronto_47863973/",
       "track": "Print & production",
-      "status": "ready",
+      "status": "applied",
       "id": "role-cella-randstad-production-coordinator_toronto_47863973",
-      "resumeUrl": "resumes/ShoaibShaikhCellaRandstad.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhCellaRandstad.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "Reliance Home Comfort",
@@ -1532,18 +1609,24 @@
       "role": "Project Coordinator, Banking",
       "url": "https://ca.indeed.com/viewjob?jk=882ee7ac7fb4acf6",
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "id": "role-corgta-882ee7ac7fb4acf6",
-      "resumeUrl": "resumes/ShoaibShaikhCorGTA.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhCorGTA.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "SimCorp",
       "role": "PMO Analyst",
       "url": "https://ca.indeed.com/viewjob?jk=b4c9cb5a2fcda573",
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "id": "role-simcorp-b4c9cb5a2fcda573",
-      "resumeUrl": "resumes/ShoaibShaikhSimCorp.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhSimCorp.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "company": "Kyndryl",
@@ -1827,10 +1910,13 @@
       "fit": 89,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "requisitionId": "608980517",
-      "resumeUrl": "resumes/ShoaibShaikhResumeAeconONxpressProjectAdmin.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeAeconONxpressProjectAdmin.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "ey-1770125",
@@ -1862,9 +1948,12 @@
       "fit": 87,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeJMGroupCreativePM.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeJMGroupCreativePM.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "trophy-6a8cad671f60643f",
@@ -1895,9 +1984,12 @@
       "fit": 86,
       "track": "Print & production",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "tokeet-d6c2079229d3b0aa",
@@ -1947,10 +2039,13 @@
       "fit": 83,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "requisitionId": "JR0156784",
-      "resumeUrl": "resumes/ShoaibShaikhResumeMcKessonSrAssociateITPM.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeMcKessonSrAssociateITPM.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "mayhew-12b7369d1898b52e",
@@ -2002,11 +2097,14 @@
       "fit": 89,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15",
       "requisitionId": "145",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "bmo-R260034034",
@@ -2019,11 +2117,14 @@
       "fit": 82,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "postedAt": "2026-12-15T22:39:03.753Z",
       "requisitionId": "R260034034",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "atkinsrealis-R-173816",
@@ -2036,11 +2137,14 @@
       "fit": 77,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "postedAt": "2026-12-15T22:40:17.228Z",
       "requisitionId": "R-173816",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "altis-31619",
@@ -2106,11 +2210,14 @@
       "fit": 73,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-15",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "postedAt": "2026-12-16T01:45:01.166Z",
       "requisitionId": "234811",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "unitedservices-ebd1d9f2fb13c14b",
@@ -2155,13 +2262,16 @@
       "deadline": "2027-01-31",
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15T17:03:10Z",
       "resumeUrl": "resumes/ShoaibShaikhResumeHillsdaleOperationsProjectManagement.pdf",
       "email": "careers@hillsdaleinv.com",
       "contact": "Hillsdale Careers",
-      "originalUrl": "https://www.linkedin.com/jobs/view/4502717284/"
+      "originalUrl": "https://www.linkedin.com/jobs/view/4502717284/",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "kpmg-40262",
@@ -2174,11 +2284,14 @@
       "fit": 87,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15T20:40:00Z",
       "requisitionId": "40262",
-      "resumeUrl": "resumes/ShoaibShaikhResumeKPMGBusinessReadinessLead.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeKPMGBusinessReadinessLead.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "sportinglife-10685",
@@ -2211,11 +2324,14 @@
       "fit": 83,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15",
       "requisitionId": "JR1389",
-      "resumeUrl": "resumes/ShoaibShaikhResumeWoodbineDevelopmentOperationsAssociate.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeWoodbineDevelopmentOperationsAssociate.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "sobeys-28270",
@@ -2228,12 +2344,15 @@
       "fit": 87,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15T05:00:00Z",
       "requisitionId": "5617",
       "deadline": "2027-01-08",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "egg-farmers-a449ec63fd33980d",
@@ -2246,10 +2365,13 @@
       "fit": 86,
       "track": "Print & production",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-15T14:18:41.048Z",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "loblaw-R2000736924",
@@ -2262,11 +2384,14 @@
       "fit": 73,
       "track": "Other",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "postedAt": "2026-12-16T05:26:53.244Z",
       "requisitionId": "R2000736924",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "vega-23dfd04b66b9279b",
@@ -2296,10 +2421,13 @@
       "fit": 84,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "postedAt": "2026-12-14T11:59:36Z",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "sentrex-PROGR003382",
@@ -2331,9 +2459,12 @@
       "track": "AI adoption",
       "postedAt": "2026-12-16T20:01:20.045Z",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeSmithAndLongERPProcessSpecialist.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSmithAndLongERPProcessSpecialist.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "plangroup-a156a543fd5325f1",
@@ -2364,10 +2495,13 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-16T20:50:05.966Z",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "requisitionId": "3100995",
-      "resumeUrl": "resumes/ShoaibShaikhResumeQualcommSeniorProgramAnalyst.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeQualcommSeniorProgramAnalyst.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "deighton-a6502e31858abc19",
@@ -2453,10 +2587,13 @@
       "fit": 87,
       "track": "Tech delivery / PMO",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "originalUrl": "https://www.linkedin.com/jobs/view/4503278554/"
+      "originalUrl": "https://www.linkedin.com/jobs/view/4503278554/",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "sobeys-0d20996793cb3076",
@@ -2488,9 +2625,12 @@
       "fit": 87,
       "track": "Print & production",
       "discoveredAt": "2026-12-16",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
-      "resumeUrl": "resumes/ShoaibShaikhResumeSchawkProofreader.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSchawkProofreader.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "whitecap-38ea365508002403",
@@ -2542,9 +2682,12 @@
       "fit": 77,
       "track": "Other",
       "discoveredAt": "2026-12-16",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "ey-1770605",
@@ -2572,11 +2715,14 @@
       "discoveredAt": "2026-12-17",
       "pay": "CAD $85,000–$105,000 base",
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "documentStatus": "pending",
       "verificationStatus": "verified",
       "requisitionId": "R-176653",
-      "originalUrl": "https://ca.linkedin.com/jobs/view/associate-project-manager-at-aviva-canada-4502311233"
+      "originalUrl": "https://ca.linkedin.com/jobs/view/associate-project-manager-at-aviva-canada-4502311233",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "heartstroke-MNSr1XcoR2",
@@ -2590,11 +2736,14 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-16",
       "discoveredAt": "2026-12-17",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "requisitionId": "MNSr1XcoR2",
       "deadline": "2027-01-08",
-      "resumeUrl": "resumes/ShoaibShaikhResumeHeartStrokeProjectManager.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeHeartStrokeProjectManager.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "freseniuskabi-95900f602b49f509",
@@ -2644,9 +2793,12 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-17T05:27:36.194Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "ottpay-52b06bc465b2340e",
@@ -2660,9 +2812,12 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-17T03:12:41.542Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "awaiting_confirmation"
+      "documentStatus": "awaiting_confirmation",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "protemps-0eb11d963ea88baa",
@@ -2734,10 +2889,13 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-17T18:57:35.307Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "requisitionId": "281383"
+      "requisitionId": "281383",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "cmsgroup-268b00b216a90a68",
@@ -2768,9 +2926,12 @@
       "track": "Tech delivery / PMO",
       "postedAt": "2026-12-17T16:20:12.648Z",
       "discoveredAt": "2026-12-17",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "rennai-7f8737e8c615f153",
@@ -2993,12 +3154,15 @@
       "pay": "CAD $58,965–$74,574",
       "fit": 80,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "awaiting_confirmation",
       "requisitionId": "2026-5732",
       "originalUrl": "https://www.linkedin.com/jobs/view/4503295495/",
-      "workArrangement": "Full-time"
+      "workArrangement": "Full-time",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "reliance-c6c71cdab44081b0",
@@ -3112,11 +3276,14 @@
       "pay": "CAD $65,000–$70,000",
       "fit": 77,
       "track": "Other",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
       "requisitionId": "REQ555228",
-      "workArrangement": "On-site · full-time"
+      "workArrangement": "On-site · full-time",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "cogir-r18160",
@@ -3129,11 +3296,14 @@
       "pay": "CAD $60,000–$65,000",
       "fit": 79,
       "track": "Print & production",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
       "requisitionId": "R18160",
-      "workArrangement": "Hybrid · full-time"
+      "workArrangement": "Hybrid · full-time",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "dayross-7d9259ff55d15c4e",
@@ -3185,9 +3355,12 @@
       "pay": "CAD $56,900–$66,500",
       "fit": 80,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "cpus-26-119",
@@ -3276,10 +3449,13 @@
       "pay": "CAD $50,000–$55,000 base; confirm $55,000",
       "fit": 86,
       "track": "AI adoption",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "workArrangement": "Remote · full-time"
+      "workArrangement": "Remote · full-time",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "clarington-fcabf92bf5d45296",
@@ -3292,11 +3468,14 @@
       "pay": "CAD $85,350–$98,035",
       "fit": 82,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
       "workArrangement": "Hybrid · up to 18 months",
-      "deadline": "2027-01-08"
+      "deadline": "2027-01-08",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "ontariotech-req2384",
@@ -3380,13 +3559,16 @@
       "pay": "CAD $79,320–$110,680",
       "fit": 87,
       "track": "AI adoption",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "requisitionId": "261015612",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=683e8efcf1c72ac9",
       "workArrangement": "Full-time",
-      "resumeUrl": "resumes/ShoaibShaikhResumeCitiProductEngineerAnalyst.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeCitiProductEngineerAnalyst.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "intact-r157215",
@@ -3399,13 +3581,16 @@
       "pay": "CAD $74,800–$91,400",
       "fit": 90,
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "requisitionId": "R157215",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=efc0e9900b8c79a6",
       "workArrangement": "Hybrid · full-time · 35 hr/week",
-      "resumeUrl": "resumes/ShoaibShaikhResumeIntactBusinessAnalystOperationsPlanning.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeIntactBusinessAnalystOperationsPlanning.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "blackmcdonald-68ba1aa60eaf01",
@@ -3436,11 +3621,14 @@
       "pay": "CAD $70,000–$95,000",
       "fit": 88,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=d893ef738ee70f15",
-      "workArrangement": "Hybrid · full-time"
+      "workArrangement": "Hybrid · full-time",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "atlascopco-659d5792b44f89a1",
@@ -3453,10 +3641,13 @@
       "pay": "CAD $60,000–$70,000 base",
       "fit": 84,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "workArrangement": "On-site"
+      "workArrangement": "On-site",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "imax-a88d7c10ce1ca919",
@@ -3501,9 +3692,12 @@
       "pay": "CAD $60,000–$70,000",
       "fit": 86,
       "track": "AI adoption",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
-      "documentStatus": "pending"
+      "documentStatus": "pending",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "unleashd-53059",
@@ -3604,13 +3798,16 @@
       "pay": "CAD $60,000–$82,500 base",
       "fit": 87,
       "track": "Print & production",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "resumeUrl": "resumes/ShoaibShaikhResumeLoblawPromotionalPlanningAnalyst.pdf",
       "requisitionId": "R2000743955",
       "workArrangement": "Full-time",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=e48468b620ebe424"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=e48468b620ebe424",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "igm-888c8ffaf24faace",
@@ -3623,11 +3820,14 @@
       "pay": "CAD $58,000–$87,000 base",
       "fit": 86,
       "track": "AI adoption",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "awaiting_confirmation",
       "workArrangement": "Hybrid; 3 days in office",
-      "deadline": "2027-01-05"
+      "deadline": "2027-01-05",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "mckesson-JR0159220",
@@ -3657,10 +3857,13 @@
       "pay": "CAD $50,000–$55,000; only top meets floor",
       "fit": 84,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "workArrangement": "Full-time; 12-month contract"
+      "workArrangement": "Full-time; 12-month contract",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "galaxy-9c7d1ec05bf0065d",
@@ -3673,10 +3876,13 @@
       "pay": "CAD $60,000–$75,000",
       "fit": 72,
       "track": "Print & production",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
-      "workArrangement": "On-site"
+      "workArrangement": "On-site",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "ramudden-2844eaf122b03a2e",
@@ -3707,10 +3913,13 @@
       "pay": "CAD $50,000–$55,000; only top meets floor",
       "fit": 79,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "pending",
-      "workArrangement": "Regional office; frequent dealership travel"
+      "workArrangement": "Regional office; frequent dealership travel",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "atlascopco-179652",
@@ -3724,11 +3933,14 @@
       "pay": "CAD $50,000–$60,000 base; confirm at least $55,000",
       "fit": 91,
       "track": "Tech delivery / PMO",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "resumeUrl": "resumes/ShoaibShaikhResumeAtlasCopcoDocumentController.pdf",
-      "discoveredAt": "2026-12-19"
+      "discoveredAt": "2026-12-19",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "millerwaste-ef8a3b0f6c177bab",
@@ -3779,10 +3991,13 @@
       "pay": "CAD $90,000–$110,000 annually",
       "fit": 74,
       "track": "Tech delivery / PMO",
-      "status": "queued",
+      "status": "applied",
       "verificationStatus": "unverified",
       "documentStatus": "awaiting_confirmation",
-      "discoveredAt": "2026-12-19"
+      "discoveredAt": "2026-12-19",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "loblaw-r2000739717",
@@ -3796,12 +4011,15 @@
       "pay": "CAD $80,000–$110,000 base",
       "postedAt": "2026-12-17T09:31:55.801938Z",
       "fit": 82,
-      "status": "ready",
+      "status": "applied",
       "track": "AI adoption",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "resumeUrl": "resumes/ShoaibShaikhResumeLoblawProductManagerStoreOperationsTechnology.pdf",
-      "discoveredAt": "2026-12-19"
+      "discoveredAt": "2026-12-19",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "fidelity-j73410",
@@ -3815,12 +4033,15 @@
       "pay": "CAD $71,000–$81,000 cash incl. bonus; confirm $55,000+ base",
       "postedAt": "2026-12-18T08:38:58.807Z",
       "fit": 77,
-      "status": "queued",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "referralStatus": "potential",
       "verificationStatus": "unverified",
       "documentStatus": "awaiting_confirmation",
-      "discoveredAt": "2026-12-19"
+      "discoveredAt": "2026-12-19",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "central1-r1783",
@@ -3834,11 +4055,14 @@
       "pay": "CAD $100,000–$115,000 listed",
       "postedAt": "2026-12-19T01:57:19.106Z",
       "fit": 73,
-      "status": "queued",
+      "status": "applied",
       "track": "AI adoption",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "discoveredAt": "2026-12-19"
+      "discoveredAt": "2026-12-19",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "aquicon-bc04478c815174c0",
@@ -3850,11 +4074,14 @@
       "pay": "Not posted; confirm CAD $55,000+ base",
       "postedAt": "2026-12-17T16:28:13.893Z",
       "fit": 75,
-      "status": "queued",
+      "status": "applied",
       "track": "Tech delivery / PMO",
       "verificationStatus": "unverified",
       "documentStatus": "pending",
-      "discoveredAt": "2026-12-19"
+      "discoveredAt": "2026-12-19",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "sgx-f68a1327974680d5",
@@ -3866,14 +4093,17 @@
       "pay": "CAD $30.00–$31.64/hr (40 hrs/week; approx. $62,400–$65,811 base annualized)",
       "postedAt": "2026-12-17T16:54:09.386Z",
       "fit": 79,
-      "status": "queued",
+      "status": "applied",
       "track": "Print / production",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "discoveredAt": "2026-12-19",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=f68a1327974680d5",
       "requisitionId": "PREPR008097",
-      "resumeUrl": "resumes/ShoaibShaikhResumeSGXPrepressProoferPREPR008097.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSGXPrepressProoferPREPR008097.pdf",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "ibm-148256",
@@ -3890,8 +4120,11 @@
       "documentStatus": "ready",
       "verificationStatus": "unverified",
       "resumeUrl": "resumes/ShoaibShaikhResumeIBMTechnicalProgramManager148256.pdf",
-      "status": "queued",
-      "discoveredAt": "2026-12-20"
+      "status": "applied",
+      "discoveredAt": "2026-12-20",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "aecom-j10165279",
@@ -3926,11 +4159,12 @@
       "postedAt": "2026-12-17T17:25:18Z",
       "documentStatus": "ready",
       "verificationStatus": "verified",
-      "status": "ready",
+      "status": "applied",
       "discoveredAt": "2026-12-20",
       "resumeUrl": "resumes/ShoaibShaikhResumeAdeccoProjectCoordinatorTechnicalServices.pdf",
-      "trackerSyncPreviousStatus": "queued",
-      "trackerSyncedAt": "2026-12-20T22:04:15.499Z"
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z",
+      "submitted": true
     },
     {
       "id": "prodigy-4503768583",
@@ -3945,8 +4179,11 @@
       "postedAt": "2026-12-17T21:00:03Z",
       "documentStatus": "awaiting_confirmation",
       "verificationStatus": "unverified",
-      "status": "queued",
-      "discoveredAt": "2026-12-20"
+      "status": "applied",
+      "discoveredAt": "2026-12-20",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "atkinsrealis-R-174183",
@@ -3958,13 +4195,15 @@
       "applicationUrl": "https://slihrms.wd3.myworkdayjobs.com/Careers/job/CAONMississauga2251-Speakman-Drive/Engineering-Coordinator_R-174183",
       "originalUrl": "https://ca.linkedin.com/jobs/view/engineering-coordinator-at-atkinsr%C3%A9alis-4503317989",
       "requisitionId": "R-174183",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-21",
       "verificationStatus": "unverified",
       "fit": 77,
       "pay": "Base pay not published; confirm CAD $55,000+",
-      "resumeUrl": "resumes/ShoaibShaikhResumeAtkinsRealisEngineeringCoordinatorR174183.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeAtkinsRealisEngineeringCoordinatorR174183.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "uhn-744000168245124",
@@ -4039,10 +4278,12 @@
       "fit": 88,
       "documentStatus": "ready",
       "verificationStatus": "unverified",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
-      "resumeUrl": "resumes/ShoaibShaikhResumeFalconTransfersProductionSupervisor3747829.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeFalconTransfersProductionSupervisor3747829.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "edward-jones-4503614954",
@@ -4058,9 +4299,11 @@
       "fit": 77,
       "documentStatus": "pending",
       "verificationStatus": "unverified",
-      "status": "queued",
-      "submitted": false,
-      "discoveredAt": "2026-12-22"
+      "status": "applied",
+      "submitted": true,
+      "discoveredAt": "2026-12-22",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "hyundai-mobis-4504896402",
@@ -4076,9 +4319,11 @@
       "fit": 81,
       "documentStatus": "pending",
       "verificationStatus": "unverified",
-      "status": "queued",
-      "submitted": false,
-      "discoveredAt": "2026-12-22"
+      "status": "applied",
+      "submitted": true,
+      "discoveredAt": "2026-12-22",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "bgis-234950",
@@ -4113,13 +4358,15 @@
       "pay": "CAD $81,816–$104,000",
       "postedAt": "2026-12-21T14:38:42.374Z",
       "fit": 76,
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "verified",
       "documentStatus": "awaiting_confirmation",
       "requisitionId": "744000168246015",
-      "deadline": "2027-01-17"
+      "deadline": "2027-01-17",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "corpay-R10256",
@@ -4133,14 +4380,16 @@
       "pay": "CAD $90,000–$100,000",
       "postedAt": "2026-12-22T04:08:15.278Z",
       "fit": 86,
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "unverified",
       "documentStatus": "ready",
       "requisitionId": "R10256",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=bb6a12a7f2e206d0",
-      "resumeUrl": "resumes/ShoaibShaikhResumeCorpayManagerStrategicInitiatives.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeCorpayManagerStrategicInitiatives.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "nobelia-f3e55e667d72494e",
@@ -4256,11 +4505,13 @@
       "pay": "CAD $140,000–$170,000 base",
       "postedAt": "2026-12-22T15:25:36.772Z",
       "fit": 76,
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "unverified",
-      "documentStatus": "awaiting_confirmation"
+      "documentStatus": "awaiting_confirmation",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "kobold-cf9ed66551a95eeb",
@@ -4274,11 +4525,13 @@
       "pay": "Undisclosed; confirm Canadian employment and ≥ CAD $55,000 base",
       "postedAt": "2026-12-22T20:43:22.018Z",
       "fit": 75,
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-22",
       "verificationStatus": "unverified",
-      "documentStatus": "awaiting_confirmation"
+      "documentStatus": "awaiting_confirmation",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "walmart-R-2742192",
@@ -4315,12 +4568,14 @@
       "fit": 78,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
       "requisitionId": "744000168606760",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=cdec0943196f4c77",
-      "resumeUrl": "resumes/ShoaibShaikhResumeHMGroupContentProductionManager.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeHMGroupContentProductionManager.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "smithlong-538b3ae3c2353a04",
@@ -4415,12 +4670,14 @@
       "fit": 93,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
       "requisitionId": "283025",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=2be075aadbbebe1f",
-      "resumeUrl": "resumes/ShoaibShaikhResumeScotiabankJuniorBusinessAnalyst283025.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeScotiabankJuniorBusinessAnalyst283025.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "skygrid-d32a93a3090a6ce5",
@@ -4436,10 +4693,12 @@
       "fit": 92,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
-      "resumeUrl": "resumes/ShoaibShaikhResumeSKYGRiDJuniorBusinessAnalyst.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeSKYGRiDJuniorBusinessAnalyst.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "gtt-26-22412",
@@ -4455,11 +4714,13 @@
       "fit": 95,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
       "requisitionId": "26-22412",
-      "resumeUrl": "resumes/ShoaibShaikhResumeGTTProjectFinancialSpecialist2622412.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeGTTProjectFinancialSpecialist2622412.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "benevity-d3a24eba-0952-4100-991f-c7a17fa23711",
@@ -4477,10 +4738,12 @@
       "fit": 96,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
-      "resumeUrl": "resumes/ShoaibShaikhResumeBenevityProjectManagerI.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeBenevityProjectManagerI.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "sobeys-0e9086a8d16e737f",
@@ -4496,13 +4759,15 @@
       "fit": 94,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
       "resumeUrl": "resumes/ShoaibShaikhResumeSobeysStoreFulfillmentSystems.pdf",
       "requisitionId": "5952",
       "originalUrl": "https://ca.indeed.com/viewjob?jk=0e9086a8d16e737f",
-      "deadline": "2027-01-08"
+      "deadline": "2027-01-08",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "hcltech-657a6278ad49a048",
@@ -4518,10 +4783,12 @@
       "fit": 87,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-23",
-      "resumeUrl": "resumes/ShoaibShaikhResumeHCLTechProjectManagerScrumMaster.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeHCLTechProjectManagerScrumMaster.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "epam-1162725733",
@@ -4538,10 +4805,12 @@
       "fit": 92,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
-      "resumeUrl": "resumes/ShoaibShaikhResumeEPAMTechnicalProgramManager1162725733.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeEPAMTechnicalProgramManager1162725733.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "canpower-b6abbe8049124906",
@@ -4557,10 +4826,12 @@
       "fit": 88,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
-      "resumeUrl": "resumes/ShoaibShaikhResumeCanpowerGlobalProjectDeliveryCoordinator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeCanpowerGlobalProjectDeliveryCoordinator.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "bdo-257b635befd02bd7",
@@ -4659,10 +4930,12 @@
       "fit": 89,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
-      "resumeUrl": "resumes/ShoaibShaikhResumeAquazenSystemsProjectOperationsCoordinator.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeAquazenSystemsProjectOperationsCoordinator.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "osler-50c511fed8c25ef9",
@@ -4678,10 +4951,12 @@
       "fit": 84,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
-      "resumeUrl": "resumes/ShoaibShaikhResumeOslerDataAndKnowledgeSolutionsAnalyst.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeOslerDataAndKnowledgeSolutionsAnalyst.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "bmo-0867092fa301811f",
@@ -4697,11 +4972,13 @@
       "fit": 82,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
       "resumeUrl": "resumes/ShoaibShaikhResumeBMOKnowledgeManagementAIReadiness.pdf",
-      "deadline": "2027-01-30"
+      "deadline": "2027-01-30",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "doane-gt-2d3635e8a624443b",
@@ -4717,11 +4994,13 @@
       "fit": 91,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
       "resumeUrl": "resumes/ShoaibShaikhResumeDoaneGrantThorntonResourcePlanningSpecialist.pdf",
-      "originalUrl": "https://www.linkedin.com/jobs/view/4505489740/"
+      "originalUrl": "https://www.linkedin.com/jobs/view/4505489740/",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "scotiabank-280775",
@@ -4758,10 +5037,12 @@
       "fit": 89,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
-      "resumeUrl": "resumes/ShoaibShaikhResumeRelianceHomeComfortCISAnalyst.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeRelianceHomeComfortCISAnalyst.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "corpay-R10495",
@@ -4777,12 +5058,14 @@
       "fit": 86,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-24",
       "resumeUrl": "resumes/ShoaibShaikhResumeCorpayStrategicInitiativesAnalystR10495.pdf",
       "requisitionId": "R10495",
-      "originalUrl": "https://ca.indeed.com/viewjob?jk=6beb4e8fb2312cd3"
+      "originalUrl": "https://ca.indeed.com/viewjob?jk=6beb4e8fb2312cd3",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "canadiantire-JR168714",
@@ -4820,10 +5103,12 @@
       "fit": 88,
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "status": "ready",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-25",
-      "resumeUrl": "resumes/ShoaibShaikhResumeCraverOnboardingSpecialist.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeCraverOnboardingSpecialist.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "gip-d22bc15d53674305",
@@ -4839,10 +5124,12 @@
       "fit": 91,
       "verificationStatus": "unverified",
       "documentStatus": "ready",
-      "status": "queued",
-      "submitted": false,
+      "status": "applied",
+      "submitted": true,
       "discoveredAt": "2026-12-25",
-      "resumeUrl": "resumes/ShoaibShaikhResumeGreenInfrastructurePartnersBusinessDataSpecialist.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeGreenInfrastructurePartnersBusinessDataSpecialist.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "bmo-R260034988",
@@ -4922,11 +5209,13 @@
       "requisitionId": "2626360",
       "deadline": "2027-01-11",
       "referralStatus": "potential",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeCIBCConsultantBusinessSystemsAnalysis2626360.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeCIBCConsultantBusinessSystemsAnalysis2626360.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "gtaconcepts-bc259389648941ea",
@@ -4942,11 +5231,13 @@
       "fit": 86,
       "postedAt": "2026-12-28T17:39:16.894Z",
       "discoveredAt": "2026-12-28",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeGTAConceptsOperationsAssociate.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeGTAConceptsOperationsAssociate.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-01T22:25:57.296Z"
     },
     {
       "id": "worked-54981a5549611757",
