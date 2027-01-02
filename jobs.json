@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T20:40:30.194Z",
+  "updatedAt": "2027-01-02T21:06:52.127Z",
   "jobs": [
     {
       "id": "ey-1756932",
@@ -16,13 +16,13 @@
       "postedAt": "2026-12-25",
       "discoveredAt": "2027-01-02",
       "requisitionId": "1756932",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
+      "submitted": true,
       "resumeUrl": "resumes/ShoaibShaikhResumeEYParthenonDealTechnology1756932.pdf",
-      "trackerSyncPreviousStatus": "queued",
-      "trackerSyncedAt": "2027-01-02T20:40:30.194Z"
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-02T21:06:52.127Z"
     },
     {
       "id": "ey-1677408",
@@ -38,13 +38,13 @@
       "postedAt": "2026-12-18",
       "discoveredAt": "2027-01-02",
       "requisitionId": "1677408",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
+      "submitted": true,
       "resumeUrl": "resumes/ShoaibShaikhResumeEYParthenonDealManagement1677408.pdf",
-      "trackerSyncPreviousStatus": "queued",
-      "trackerSyncedAt": "2027-01-02T20:40:30.194Z"
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-02T21:06:52.127Z"
     },
     {
       "id": "ey-1759087",
@@ -60,11 +60,13 @@
       "postedAt": "2027-01-02",
       "discoveredAt": "2027-01-02",
       "requisitionId": "1759087",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeEYTaxEngagementOperationsLead1759087.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeEYTaxEngagementOperationsLead1759087.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-02T21:06:52.127Z"
     },
     {
       "id": "ey-1765249",
@@ -80,11 +82,13 @@
       "postedAt": "2026-12-30",
       "discoveredAt": "2027-01-02",
       "requisitionId": "1765249",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeEYDeploymentLearningCoordinator1765249.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeEYDeploymentLearningCoordinator1765249.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-02T21:06:52.127Z"
     },
     {
       "id": "ashby-165ff363-c18a-4484-95cb-3530214153c3",
