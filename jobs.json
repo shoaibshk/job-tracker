@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T19:33:23.804Z",
+  "updatedAt": "2027-01-02T19:55:59.443Z",
   "jobs": [
     {
       "id": "ashby-165ff363-c18a-4484-95cb-3530214153c3",
@@ -83,12 +83,12 @@
       "discoveredAt": "2027-01-01",
       "deadline": "2027-01-14",
       "requisitionId": "R260035130",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "trackerSyncPreviousStatus": "queued",
-      "trackerSyncedAt": "2027-01-02T19:33:23.804Z",
+      "submitted": true,
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-02T19:55:59.443Z",
       "resumeUrl": "resumes/ShoaibShaikhResumeBMODataScienceAnalystAuditAI.pdf"
     },
     {
