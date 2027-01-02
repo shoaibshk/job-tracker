@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T18:19:36.905Z",
+  "updatedAt": "2027-01-02T19:21:16.570Z",
   "jobs": [
     {
       "id": "ashby-165ff363-c18a-4484-95cb-3530214153c3",
@@ -16,11 +16,13 @@
       "postedAt": "2027-01-01T18:32:23.748Z",
       "discoveredAt": "2027-01-02",
       "requisitionId": "165ff363-c18a-4484-95cb-3530214153c3",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeEliseAISeniorAssociateProductStrategy.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeEliseAISeniorAssociateProductStrategy.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-02T19:21:16.570Z"
     },
     {
       "id": "ashby-c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a",
