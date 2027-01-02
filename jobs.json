@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T20:40:04.258Z",
+  "updatedAt": "2027-01-02T20:40:30.194Z",
   "jobs": [
     {
       "id": "ey-1756932",
@@ -16,11 +16,13 @@
       "postedAt": "2026-12-25",
       "discoveredAt": "2027-01-02",
       "requisitionId": "1756932",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeEYParthenonDealTechnology1756932.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeEYParthenonDealTechnology1756932.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-02T20:40:30.194Z"
     },
     {
       "id": "ey-1677408",
@@ -36,11 +38,13 @@
       "postedAt": "2026-12-18",
       "discoveredAt": "2027-01-02",
       "requisitionId": "1677408",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
       "documentStatus": "ready",
       "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeEYParthenonDealManagement1677408.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeEYParthenonDealManagement1677408.pdf",
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-02T20:40:30.194Z"
     },
     {
       "id": "ey-1759087",
