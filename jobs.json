@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T22:25:57.296Z",
+  "updatedAt": "2027-01-02T18:09:30.301Z",
   "jobs": [
     {
       "id": "curbex-89917af0918ae3dd",
@@ -121,10 +121,13 @@
       "discoveredAt": "2026-12-31",
       "status": "queued",
       "referralStatus": "potential",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "documentStatus": "ready",
       "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeCIBCBusinessSystemsAnalystIntermediate.pdf"
+      "resumeUrl": "resumes/ShoaibShaikhResumeCIBCBusinessSystemsAnalystIntermediate.pdf",
+      "applicationUrl": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Business-Systems-Analyst--Intermediate_2627028-1",
+      "requisitionId": "2627028",
+      "deadline": "2027-01-08"
     },
     {
       "id": "bayshore-26007671",
