@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T19:22:48.655Z",
+  "updatedAt": "2027-01-02T19:33:23.804Z",
   "jobs": [
     {
       "id": "ashby-165ff363-c18a-4484-95cb-3530214153c3",
@@ -83,10 +83,13 @@
       "discoveredAt": "2027-01-01",
       "deadline": "2027-01-14",
       "requisitionId": "R260035130",
-      "status": "queued",
+      "status": "ready",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "submitted": false
+      "documentStatus": "ready",
+      "submitted": false,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-02T19:33:23.804Z",
+      "resumeUrl": "resumes/ShoaibShaikhResumeBMODataScienceAnalystAuditAI.pdf"
     },
     {
       "id": "metrolinx-117932",
@@ -145,11 +148,12 @@
       "fit": 82,
       "postedAt": "2026-12-31T21:13:37.91Z",
       "discoveredAt": "2026-12-31",
-      "status": "queued",
+      "status": "skipped",
       "requisitionId": "16886143",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "submitted": false
+      "submitted": false,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-02T19:33:23.804Z"
     },
     {
       "id": "cibc-963dd81a1bfcf8fc",
@@ -277,10 +281,11 @@
       "postedAt": "2026-12-30T19:21:56.055Z",
       "discoveredAt": "2026-12-30",
       "deadline": "2027-01-15",
-      "status": "queued",
+      "status": "skipped",
       "verificationStatus": "verified",
-      "documentStatus": "awaiting_confirmation",
-      "submitted": false
+      "submitted": false,
+      "trackerSyncPreviousStatus": "queued",
+      "trackerSyncedAt": "2027-01-02T19:33:23.804Z"
     },
     {
       "id": "northernlevel-c099e09f45865a01",
