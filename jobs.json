@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T19:55:59.443Z",
+  "updatedAt": "2027-01-02T20:02:14.138Z",
   "jobs": [
     {
       "id": "ashby-165ff363-c18a-4484-95cb-3530214153c3",
@@ -61,11 +61,13 @@
       "fit": 91,
       "postedAt": "2026-12-30T22:12:15.808Z",
       "discoveredAt": "2027-01-01",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeCurbexPrintProductionTeamLead.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeCurbexPrintProductionTeamLead.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-02T20:02:14.138Z"
     },
     {
       "id": "bmo-R260035130",
