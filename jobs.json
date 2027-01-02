@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T18:12:51.347Z",
+  "updatedAt": "2027-01-02T18:14:04.559Z",
   "jobs": [
     {
       "id": "curbex-89917af0918ae3dd",
@@ -164,11 +164,13 @@
       "postedAt": "2026-12-30T21:25:05.007Z",
       "discoveredAt": "2026-12-30",
       "requisitionId": "d0d90e66-882a-43c0-a7a6-643b21c9a4e3",
-      "status": "ready",
+      "status": "applied",
       "verificationStatus": "verified",
       "documentStatus": "ready",
-      "submitted": false,
-      "resumeUrl": "resumes/ShoaibShaikhResumeLongViewSystemsProductAnalyst.pdf"
+      "submitted": true,
+      "resumeUrl": "resumes/ShoaibShaikhResumeLongViewSystemsProductAnalyst.pdf",
+      "trackerSyncPreviousStatus": "ready",
+      "trackerSyncedAt": "2027-01-02T18:14:04.559Z"
     },
     {
       "id": "lightspeed-ae2e2f03-cc96-44f6-a4a9-cae101c8d37d",
